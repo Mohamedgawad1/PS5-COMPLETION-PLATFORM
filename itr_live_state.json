@@ -1,25 +1,25 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-01 10:11:07",
-  "total_tasks_ps5": 14082,
+  "updated": "2026-12-01 17:18:45",
+  "total_tasks_ps5": 14094,
   "eit_total": 10372,
   "eit_by_discipline": {
     "I": 4611,
     "E": 4683,
     "T": 1078
   },
-  "closed": 8488,
-  "open": 1884,
-  "today_closed": 6,
+  "closed": 8493,
+  "open": 1879,
+  "today_closed": 11,
   "closed_by_discipline": {
-    "I": 3987,
-    "E": 4156,
+    "I": 3988,
+    "E": 4160,
     "T": 345
   },
   "open_by_discipline": {
-    "I": 624,
-    "E": 527,
+    "I": 623,
+    "E": 523,
     "T": 733
   },
   "daily": [
@@ -228,23 +228,29 @@
     },
     {
       "label": "2026-12-01",
-      "E": 0,
-      "I": 6,
+      "E": 4,
+      "I": 7,
       "T": 0,
-      "Total": 6
+      "Total": 11
     }
   ],
-  "closed_this_week": 42,
-  "closed_this_month": 6,
+  "closed_this_week": 47,
+  "closed_this_month": 11,
   "today_milestone": [
     {
       "milestone": "Milestone E",
       "disc": "I",
       "discipline": "Instrumentation (I)",
-      "count": 6
+      "count": 7
+    },
+    {
+      "milestone": "Milestone G",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 4
     }
   ],
-  "today_milestone_total": 6,
+  "today_milestone_total": 11,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -291,14 +297,14 @@
     {
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
-      "total": 3461,
+      "total": 3473,
       "closed": 3011,
-      "remaining": 450,
-      "pct": 87.0,
+      "remaining": 462,
+      "pct": 86.7,
       "status": {
         "Closed": 3011,
         "Submitted": 0,
-        "To be completed": 448,
+        "To be completed": 460,
         "Other": 2
       }
     },
@@ -306,13 +312,13 @@
       "label": "Milestone E",
       "raw": "PS5 - Milestone E",
       "total": 1550,
-      "closed": 1489,
-      "remaining": 61,
+      "closed": 1490,
+      "remaining": 60,
       "pct": 96.1,
       "status": {
-        "Closed": 1489,
+        "Closed": 1490,
         "Submitted": 0,
-        "To be completed": 60,
+        "To be completed": 59,
         "Other": 1
       }
     },
@@ -334,13 +340,13 @@
       "label": "Milestone G",
       "raw": "PS5 - Milestone G",
       "total": 907,
-      "closed": 864,
-      "remaining": 43,
-      "pct": 95.3,
+      "closed": 868,
+      "remaining": 39,
+      "pct": 95.7,
       "status": {
-        "Closed": 864,
+        "Closed": 868,
         "Submitted": 0,
-        "To be completed": 43,
+        "To be completed": 39,
         "Other": 0
       }
     },
@@ -758,9 +764,9 @@
       "sid": "PS5-03-14",
       "name": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
       "total": 76,
-      "closed": 60,
-      "open": 16,
-      "pct": 78.9,
+      "closed": 61,
+      "open": 15,
+      "pct": 80.3,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 6,
@@ -769,7 +775,7 @@
       },
       "closed_by_discipline": {
         "E": 5,
-        "I": 53,
+        "I": 54,
         "T": 2
       }
     },
@@ -3760,9 +3766,9 @@
       "sid": "PS5-62-01",
       "name": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
       "total": 64,
-      "closed": 46,
-      "open": 18,
-      "pct": 71.9,
+      "closed": 50,
+      "open": 14,
+      "pct": 78.1,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 64,
@@ -3770,7 +3776,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 46,
+        "E": 50,
         "I": 0,
         "T": 0
       }
@@ -5431,7 +5437,7 @@
     "T-00083-0862": "Open",
     "T-00083-0863": "Open",
     "T-00083-0864": "Open",
-    "T-00083-0865": "Open",
+    "T-00083-0865": "Closed",
     "T-00083-0866": "Closed",
     "T-00083-0867": "Closed",
     "T-00083-0868": "Closed",
@@ -13285,10 +13291,10 @@
     "T-00031-1355": "Open",
     "T-00031-1356": "Closed",
     "T-00031-1357": "Open",
-    "T-00031-1358": "Open",
+    "T-00031-1358": "Closed",
     "T-00031-1359": "Open",
     "T-00031-1360": "Open",
-    "T-00031-1361": "Open",
+    "T-00031-1361": "Closed",
     "T-00031-1362": "Open",
     "T-00031-1363": "Closed",
     "T-00031-1364": "Closed",
@@ -13439,10 +13445,10 @@
     "T-00240-1355": "Open",
     "T-00240-1356": "Closed",
     "T-00240-1357": "Open",
-    "T-00240-1358": "Open",
+    "T-00240-1358": "Closed",
     "T-00240-1359": "Open",
     "T-00240-1360": "Open",
-    "T-00240-1361": "Open",
+    "T-00240-1361": "Closed",
     "T-00240-1362": "Open",
     "T-00240-1363": "Closed",
     "T-00240-1364": "Closed",
@@ -15596,6 +15602,51 @@
   },
   "recent_closed": [
     {
+      "tag": "",
+      "task": "T-00240-1358",
+      "system": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/1/2026 1:48:23 P"
+    },
+    {
+      "tag": "",
+      "task": "T-00240-1361",
+      "system": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/1/2026 1:48:15 P"
+    },
+    {
+      "tag": "",
+      "task": "T-00031-1361",
+      "system": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/1/2026 1:43:50 P"
+    },
+    {
+      "tag": "",
+      "task": "T-00031-1358",
+      "system": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/1/2026 1:43:45 P"
+    },
+    {
+      "tag": "PS5-03-RDOS-1401",
+      "task": "T-00083-0865",
+      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/1/2026 9:27:51 A"
+    },
+    {
       "tag": "PS5-03-RDOS-1402",
       "task": "T-00083-0866",
       "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
@@ -16629,51 +16680,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "11/27/2026 5:11:06 "
-    },
-    {
-      "tag": "PS5-09-FCU-8442G-CU02",
-      "task": "T-00069-11665",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/27/2026 2:34:44 "
-    },
-    {
-      "tag": "PS5-09-FCU-8442G-CU01",
-      "task": "T-00069-11664",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/27/2026 2:33:59 "
-    },
-    {
-      "tag": "PS5-09-FCU-8442H-CU01",
-      "task": "T-00069-11666",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/27/2026 2:33:11 "
-    },
-    {
-      "tag": "PS5-09-FCU-8442H-CU02",
-      "task": "T-00069-11667",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/27/2026 2:32:23 "
-    },
-    {
-      "tag": "PS5-09-FD-0027-CJ01",
-      "task": "T-00254-11695",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/27/2026 2:28:40 "
     }
   ]
 }
