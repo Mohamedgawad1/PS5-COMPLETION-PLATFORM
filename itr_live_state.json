@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-02 11:25:20",
+  "updated": "2026-12-02 11:30:30",
   "total_tasks_ps5": 14094,
   "eit_total": 10372,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1078
   },
-  "closed": 8527,
-  "open": 1845,
-  "today_closed": 19,
+  "closed": 8530,
+  "open": 1842,
+  "today_closed": 22,
   "closed_by_discipline": {
     "I": 4003,
     "E": 4166,
-    "T": 358
+    "T": 361
   },
   "open_by_discipline": {
     "I": 608,
     "E": 517,
-    "T": 720
+    "T": 717
   },
   "daily": [
     {
@@ -230,12 +230,12 @@
       "label": "2026-12-02",
       "E": 6,
       "I": 0,
-      "T": 13,
-      "Total": 19
+      "T": 16,
+      "Total": 22
     }
   ],
-  "closed_this_week": 81,
-  "closed_this_month": 45,
+  "closed_this_week": 84,
+  "closed_this_month": 48,
   "today_milestone": [
     {
       "milestone": "Milestone C",
@@ -247,7 +247,7 @@
       "milestone": "Milestone F",
       "disc": "T",
       "discipline": "Telecom (T)",
-      "count": 2
+      "count": 4
     },
     {
       "milestone": "Milestone I",
@@ -256,7 +256,7 @@
       "count": 6
     }
   ],
-  "today_milestone_total": 17,
+  "today_milestone_total": 19,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -332,14 +332,14 @@
       "label": "Milestone F",
       "raw": "PS5 - Milestone F",
       "total": 601,
-      "closed": 557,
-      "remaining": 44,
-      "pct": 92.7,
+      "closed": 559,
+      "remaining": 42,
+      "pct": 93.0,
       "status": {
-        "Closed": 557,
+        "Closed": 559,
         "Submitted": 0,
-        "To be completed": 43,
-        "Other": 1
+        "To be completed": 42,
+        "Other": 0
       }
     },
     {
@@ -1150,9 +1150,9 @@
       "sid": "PS5-08-03",
       "name": "PS5-08-03 - Telephone",
       "total": 18,
-      "closed": 6,
-      "open": 12,
-      "pct": 33.3,
+      "closed": 8,
+      "open": 10,
+      "pct": 44.4,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1162,7 +1162,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 6
+        "T": 8
       }
     },
     {
@@ -1340,9 +1340,9 @@
       "sid": "PS5-08-52a",
       "name": "PS5-08-52a - Process & Security CCTV (Required for SU)",
       "total": 51,
-      "closed": 12,
-      "open": 39,
-      "pct": 23.5,
+      "closed": 13,
+      "open": 38,
+      "pct": 25.5,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 1,
@@ -1352,7 +1352,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 12
+        "T": 13
       }
     },
     {
@@ -14616,8 +14616,8 @@
     "T-00621-3022": "Open",
     "T-00621-3023": "Open",
     "T-00621-3024": "Closed",
-    "T-00621-3025": "Open",
-    "T-00621-3026": "Open",
+    "T-00621-3025": "Closed",
+    "T-00621-3026": "Closed",
     "T-00621-3027": "Open",
     "T-00621-3028": "Open",
     "T-00621-3029": "Open",
@@ -14731,7 +14731,7 @@
     "T-00621-3137": "Open",
     "T-00621-3138": "Open",
     "T-00621-3139": "Open",
-    "T-00621-3140": "Open",
+    "T-00621-3140": "Closed",
     "T-00621-3141": "Open",
     "T-00621-3142": "Open",
     "T-00621-3143": "Open",
@@ -15607,6 +15607,33 @@
     "T-00284-0309": "Closed"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-08-52TK-0131-CC01",
+      "task": "T-00621-3140",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:29:22 A"
+    },
+    {
+      "tag": "PS5-08-03TP-0002-CJ01",
+      "task": "T-00621-3026",
+      "system": "PS5-08-03 - Telephone",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:27:57 A"
+    },
+    {
+      "tag": "PS5-08-03TP-0001-CJ02",
+      "task": "T-00621-3025",
+      "system": "PS5-08-03 - Telephone",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:26:27 A"
+    },
     {
       "tag": "PS5-08-01LS-0601-CR01",
       "task": "T-00621-2910",
@@ -16659,33 +16686,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "11/28/2026 12:00:25"
-    },
-    {
-      "tag": "PS5-08-01LS-0527-CR01",
-      "task": "T-00621-2905",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 11:58:07"
-    },
-    {
-      "tag": "PS5-08-01LS-0526-CR01",
-      "task": "T-00621-2904",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 11:49:31"
-    },
-    {
-      "tag": "PS5-08-01LS-0525-CR01",
-      "task": "T-00621-2903",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 11:48:01"
     }
   ]
 }
