@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-02 11:43:25",
+  "updated": "2026-12-02 11:48:38",
   "total_tasks_ps5": 14094,
   "eit_total": 10372,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1078
   },
-  "closed": 8541,
-  "open": 1831,
-  "today_closed": 33,
+  "closed": 8544,
+  "open": 1828,
+  "today_closed": 36,
   "closed_by_discipline": {
     "I": 4003,
     "E": 4166,
-    "T": 372
+    "T": 375
   },
   "open_by_discipline": {
     "I": 608,
     "E": 517,
-    "T": 706
+    "T": 703
   },
   "daily": [
     {
@@ -230,12 +230,12 @@
       "label": "2026-12-02",
       "E": 6,
       "I": 0,
-      "T": 27,
-      "Total": 33
+      "T": 30,
+      "Total": 36
     }
   ],
-  "closed_this_week": 95,
-  "closed_this_month": 59,
+  "closed_this_week": 98,
+  "closed_this_month": 62,
   "today_milestone": [
     {
       "milestone": "Milestone C",
@@ -1340,9 +1340,9 @@
       "sid": "PS5-08-52a",
       "name": "PS5-08-52a - Process & Security CCTV (Required for SU)",
       "total": 51,
-      "closed": 24,
-      "open": 27,
-      "pct": 47.1,
+      "closed": 27,
+      "open": 24,
+      "pct": 52.9,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 1,
@@ -1352,7 +1352,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 24
+        "T": 27
       }
     },
     {
@@ -14376,9 +14376,9 @@
     "T-00618-0240": "Open",
     "T-00618-0241": "Closed",
     "T-00618-0242": "Closed",
-    "T-00618-0243": "Open",
-    "T-00618-0244": "Open",
-    "T-00618-0245": "Open",
+    "T-00618-0243": "Closed",
+    "T-00618-0244": "Closed",
+    "T-00618-0245": "Closed",
     "T-00618-0246": "Open",
     "T-00618-0247": "Open",
     "T-00618-0248": "Open",
@@ -15608,6 +15608,33 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-08-52CM-0136-CX01",
+      "task": "T-00618-0245",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:46:45 A"
+    },
+    {
+      "tag": "PS5-08-52CM-0135-CX01",
+      "task": "T-00618-0244",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:45:57 A"
+    },
+    {
+      "tag": "PS5-08-52CM-0133-CX01",
+      "task": "T-00618-0243",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 8:44:59 A"
+    },
+    {
       "tag": "PS5-08-52CM-0132-CX01",
       "task": "T-00618-0242",
       "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
@@ -16659,33 +16686,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "11/28/2026 12:20:05"
-    },
-    {
-      "tag": "",
-      "task": "T-00240-1373",
-      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 12:18:37"
-    },
-    {
-      "tag": "",
-      "task": "T-00240-1372",
-      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 12:16:37"
-    },
-    {
-      "tag": "PS5-08-01OC-0002-CN02",
-      "task": "T-00621-3019",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 12:14:41"
     }
   ]
 }
