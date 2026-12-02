@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-02 09:33:24",
+  "updated": "2026-12-02 09:36:22",
   "total_tasks_ps5": 14094,
   "eit_total": 10372,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1078
   },
-  "closed": 8508,
-  "open": 1864,
-  "today_closed": 0,
+  "closed": 8510,
+  "open": 1862,
+  "today_closed": 2,
   "closed_by_discipline": {
     "I": 4003,
-    "E": 4160,
+    "E": 4162,
     "T": 345
   },
   "open_by_discipline": {
     "I": 608,
-    "E": 523,
+    "E": 521,
     "T": 733
   },
   "daily": [
@@ -228,16 +228,23 @@
     },
     {
       "label": "2026-12-02",
-      "E": 0,
+      "E": 2,
       "I": 0,
       "T": 0,
-      "Total": 0
+      "Total": 2
     }
   ],
-  "closed_this_week": 62,
-  "closed_this_month": 26,
-  "today_milestone": [],
-  "today_milestone_total": 0,
+  "closed_this_week": 64,
+  "closed_this_month": 28,
+  "today_milestone": [
+    {
+      "milestone": "Milestone I",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 2
+    }
+  ],
+  "today_milestone_total": 2,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -355,14 +362,14 @@
       "label": "Milestone I",
       "raw": "PS5 - Milestone I",
       "total": 788,
-      "closed": 205,
-      "remaining": 583,
-      "pct": 26.0,
+      "closed": 207,
+      "remaining": 581,
+      "pct": 26.3,
       "status": {
-        "Closed": 205,
+        "Closed": 207,
         "Submitted": 1,
         "To be completed": 572,
-        "Other": 10
+        "Other": 8
       }
     }
   ],
@@ -3563,17 +3570,17 @@
       "sid": "PS5-61-04",
       "name": "PS5-61-04 - 0.4kV Switchboard Office & Facilities Building (PS5-61-IK-0005)",
       "total": 23,
-      "closed": 0,
-      "open": 23,
-      "pct": 0.0,
-      "status": "OPEN",
+      "closed": 2,
+      "open": 21,
+      "pct": 8.7,
+      "status": "IN PROGRESS",
       "by_discipline": {
         "E": 23,
         "I": 0,
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 0,
+        "E": 2,
         "I": 0,
         "T": 0
       }
@@ -6729,8 +6736,8 @@
     "T-00232-1094": "Closed",
     "T-00232-1095": "Closed",
     "T-00232-1096": "Closed",
-    "T-00232-1097": "Open",
-    "T-00232-1098": "Open",
+    "T-00232-1097": "Closed",
+    "T-00232-1098": "Closed",
     "T-00232-1099": "Open",
     "T-00232-1100": "Open",
     "T-00232-1101": "Open",
@@ -15589,6 +15596,24 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-61-IV-0005A-CH02",
+      "task": "T-00232-1098",
+      "system": "PS5-61-04 - 0.4kV Switchboard Office & Facilities Building (PS5-61-IK-0005)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 6:35:47 A"
+    },
+    {
+      "tag": "PS5-61-IV-0005A-CH01",
+      "task": "T-00232-1097",
+      "system": "PS5-61-04 - 0.4kV Switchboard Office & Facilities Building (PS5-61-IK-0005)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/2/2026 6:35:21 A"
+    },
+    {
       "tag": "PS5-03-RMAC-0827-CJ01",
       "task": "T-00069-4537",
       "system": "PS5-03-08 - FZ-08 - Utilities - Power Generation Area - External",
@@ -16649,24 +16674,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "11/28/2026 4:49:04 "
-    },
-    {
-      "tag": "PS5-09-BI-8341A-B-CU01",
-      "task": "T-00069-11649",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 4:48:12 "
-    },
-    {
-      "tag": "PS5-09-BI-8341A-A-CU01",
-      "task": "T-00069-11648",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "11/28/2026 4:47:27 "
     }
   ]
 }
