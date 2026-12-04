@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-04 17:21:37",
+  "updated": "2026-12-04 17:31:06",
   "total_tasks_ps5": 14094,
   "eit_total": 10372,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1078
   },
-  "closed": 8629,
-  "open": 1743,
-  "today_closed": 34,
+  "closed": 8631,
+  "open": 1741,
+  "today_closed": 36,
   "closed_by_discipline": {
     "I": 4025,
-    "E": 4187,
+    "E": 4189,
     "T": 417
   },
   "open_by_discipline": {
     "I": 586,
-    "E": 496,
+    "E": 494,
     "T": 661
   },
   "daily": [
@@ -228,14 +228,14 @@
     },
     {
       "label": "2026-12-04",
-      "E": 0,
+      "E": 2,
       "I": 0,
       "T": 34,
-      "Total": 34
+      "Total": 36
     }
   ],
-  "closed_this_week": 183,
-  "closed_this_month": 147,
+  "closed_this_week": 185,
+  "closed_this_month": 149,
   "today_milestone": [
     {
       "milestone": "Milestone C",
@@ -248,9 +248,15 @@
       "disc": "T",
       "discipline": "Telecom (T)",
       "count": 13
+    },
+    {
+      "milestone": "Milestone G",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 2
     }
   ],
-  "today_milestone_total": 22,
+  "today_milestone_total": 24,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -340,13 +346,13 @@
       "label": "Milestone G",
       "raw": "PS5 - Milestone G",
       "total": 907,
-      "closed": 874,
-      "remaining": 33,
-      "pct": 96.4,
+      "closed": 876,
+      "remaining": 31,
+      "pct": 96.6,
       "status": {
-        "Closed": 874,
+        "Closed": 876,
         "Submitted": 0,
-        "To be completed": 33,
+        "To be completed": 31,
         "Other": 0
       }
     },
@@ -3766,9 +3772,9 @@
       "sid": "PS5-62-01",
       "name": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
       "total": 64,
-      "closed": 54,
-      "open": 10,
-      "pct": 84.4,
+      "closed": 56,
+      "open": 8,
+      "pct": 87.5,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 64,
@@ -3776,7 +3782,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 54,
+        "E": 56,
         "I": 0,
         "T": 0
       }
@@ -13288,7 +13294,7 @@
     "T-00031-1352": "Open",
     "T-00031-1353": "Closed",
     "T-00031-1354": "Closed",
-    "T-00031-1355": "Open",
+    "T-00031-1355": "Closed",
     "T-00031-1356": "Closed",
     "T-00031-1357": "Open",
     "T-00031-1358": "Closed",
@@ -13442,7 +13448,7 @@
     "T-00240-1352": "Open",
     "T-00240-1353": "Closed",
     "T-00240-1354": "Closed",
-    "T-00240-1355": "Open",
+    "T-00240-1355": "Closed",
     "T-00240-1356": "Closed",
     "T-00240-1357": "Open",
     "T-00240-1358": "Closed",
@@ -15602,6 +15608,24 @@
   },
   "recent_closed": [
     {
+      "tag": "",
+      "task": "T-00240-1355",
+      "system": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/4/2026 2:28:00 P"
+    },
+    {
+      "tag": "",
+      "task": "T-00031-1355",
+      "system": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/4/2026 2:23:53 P"
+    },
+    {
       "tag": "PS5-08-03TP-1904-CJ02",
       "task": "T-00621-3041",
       "system": "PS5-08-03 - Telephone",
@@ -16662,24 +16686,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/2/2026 6:36:38 A"
-    },
-    {
-      "tag": "PS5-61-IV-0005A-CH03",
-      "task": "T-00232-1099",
-      "system": "PS5-61-04 - 0.4kV Switchboard Office & Facilities Building (PS5-61-IK-0005)",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 6:36:04 A"
-    },
-    {
-      "tag": "PS5-61-IV-0005A-CH02",
-      "task": "T-00232-1098",
-      "system": "PS5-61-04 - 0.4kV Switchboard Office & Facilities Building (PS5-61-IK-0005)",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 6:35:47 A"
     }
   ]
 }
