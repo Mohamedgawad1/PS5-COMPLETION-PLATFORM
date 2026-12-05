@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-04 17:31:06",
+  "updated": "2026-12-05 07:28:57",
   "total_tasks_ps5": 14094,
   "eit_total": 10372,
   "eit_by_discipline": {
@@ -9,27 +9,20 @@
     "E": 4683,
     "T": 1078
   },
-  "closed": 8631,
-  "open": 1741,
-  "today_closed": 36,
+  "closed": 8637,
+  "open": 1735,
+  "today_closed": 0,
   "closed_by_discipline": {
-    "I": 4025,
+    "I": 4031,
     "E": 4189,
     "T": 417
   },
   "open_by_discipline": {
-    "I": 586,
+    "I": 580,
     "E": 494,
     "T": 661
   },
   "daily": [
-    {
-      "label": "2026-11-05",
-      "E": 35,
-      "I": 23,
-      "T": 0,
-      "Total": 58
-    },
     {
       "label": "2026-11-06",
       "E": 39,
@@ -229,34 +222,22 @@
     {
       "label": "2026-12-04",
       "E": 2,
-      "I": 0,
+      "I": 6,
       "T": 34,
-      "Total": 36
-    }
-  ],
-  "closed_this_week": 185,
-  "closed_this_month": 149,
-  "today_milestone": [
-    {
-      "milestone": "Milestone C",
-      "disc": "T",
-      "discipline": "Telecom (T)",
-      "count": 9
+      "Total": 42
     },
     {
-      "milestone": "Milestone F",
-      "disc": "T",
-      "discipline": "Telecom (T)",
-      "count": 13
-    },
-    {
-      "milestone": "Milestone G",
-      "disc": "E",
-      "discipline": "Electrical (E)",
-      "count": 2
+      "label": "2026-12-05",
+      "E": 0,
+      "I": 0,
+      "T": 0,
+      "Total": 0
     }
   ],
-  "today_milestone_total": 24,
+  "closed_this_week": 191,
+  "closed_this_month": 155,
+  "today_milestone": [],
+  "today_milestone_total": 0,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -318,13 +299,13 @@
       "label": "Milestone E",
       "raw": "PS5 - Milestone E",
       "total": 1550,
-      "closed": 1514,
-      "remaining": 36,
-      "pct": 97.7,
+      "closed": 1520,
+      "remaining": 30,
+      "pct": 98.1,
       "status": {
-        "Closed": 1514,
+        "Closed": 1520,
         "Submitted": 0,
-        "To be completed": 35,
+        "To be completed": 29,
         "Other": 1
       }
     },
@@ -770,9 +751,9 @@
       "sid": "PS5-03-14",
       "name": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
       "total": 76,
-      "closed": 69,
-      "open": 7,
-      "pct": 90.8,
+      "closed": 72,
+      "open": 4,
+      "pct": 94.7,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 6,
@@ -781,7 +762,7 @@
       },
       "closed_by_discipline": {
         "E": 5,
-        "I": 62,
+        "I": 65,
         "T": 2
       }
     },
@@ -865,10 +846,10 @@
       "sid": "PS5-03-19",
       "name": "PS5-03-19 - FZ-19 - Power Generation Building - Battery Room",
       "total": 9,
-      "closed": 6,
-      "open": 3,
-      "pct": 66.7,
-      "status": "IN PROGRESS",
+      "closed": 9,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 0,
         "I": 9,
@@ -876,7 +857,7 @@
       },
       "closed_by_discipline": {
         "E": 0,
-        "I": 6,
+        "I": 9,
         "T": 0
       }
     },
@@ -8097,8 +8078,8 @@
     "T-00069-4440": "Closed",
     "T-00069-4441": "Closed",
     "T-00069-4442": "Closed",
-    "T-00069-4443": "Open",
-    "T-00069-4444": "Open",
+    "T-00069-4443": "Closed",
+    "T-00069-4444": "Closed",
     "T-00069-4445": "Closed",
     "T-00069-4446": "Closed",
     "T-00069-4447": "Closed",
@@ -8192,8 +8173,8 @@
     "T-00069-4537": "Closed",
     "T-00069-4538": "Closed",
     "T-00069-4539": "Closed",
-    "T-00069-4540": "Open",
-    "T-00069-4541": "Open",
+    "T-00069-4540": "Closed",
+    "T-00069-4541": "Closed",
     "T-00069-4542": "Closed",
     "T-00069-4551": "Closed",
     "T-00069-4552": "Closed",
@@ -10803,7 +10784,7 @@
     "T-00082-1238": "Closed",
     "T-00082-1239": "Closed",
     "T-00082-1240": "Closed",
-    "T-00069-9408": "Open",
+    "T-00069-9408": "Closed",
     "T-00254-9420": "Closed",
     "T-00039-0283": "Closed",
     "T-00039-0284": "Closed",
@@ -15286,7 +15267,7 @@
     "T-00023-10965": "Open",
     "T-00023-10966": "Open",
     "T-00023-10967": "Open",
-    "T-00069-12946": "Open",
+    "T-00069-12946": "Closed",
     "T-00069-12947": "Closed",
     "T-00069-12948": "Closed",
     "T-00069-12949": "Closed",
@@ -15607,6 +15588,60 @@
     "T-00284-0309": "Closed"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-03-RMAC-1409-CJ01",
+      "task": "T-00069-9408",
+      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/4/2026 7:11:45 P"
+    },
+    {
+      "tag": "PS5-03-RMAC-1411-CJ01",
+      "task": "T-00069-4541",
+      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/4/2026 7:09:23 P"
+    },
+    {
+      "tag": "PS5-03-RMAC-1410-CJ01",
+      "task": "T-00069-4540",
+      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/4/2026 7:06:25 P"
+    },
+    {
+      "tag": "PS5-03-RDH-1903-CJ01",
+      "task": "T-00069-4444",
+      "system": "PS5-03-19 - FZ-19 - Power Generation Building - Battery Room",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/4/2026 7:04:46 P"
+    },
+    {
+      "tag": "PS5-03-RDH-1901-CJ01",
+      "task": "T-00069-4443",
+      "system": "PS5-03-19 - FZ-19 - Power Generation Building - Battery Room",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/4/2026 6:58:21 P"
+    },
+    {
+      "tag": "PS5-03-RDH-1902-CJ01",
+      "task": "T-00069-12946",
+      "system": "PS5-03-19 - FZ-19 - Power Generation Building - Battery Room",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/4/2026 6:49:04 P"
+    },
     {
       "tag": "",
       "task": "T-00240-1355",
@@ -16632,60 +16667,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/2/2026 8:13:22 A"
-    },
-    {
-      "tag": "PS5-08-12BT-0109-CX01",
-      "task": "T-00618-0227",
-      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:12:36 A"
-    },
-    {
-      "tag": "PS5-08-12BT-0108-CX01",
-      "task": "T-00618-0226",
-      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:11:39 A"
-    },
-    {
-      "tag": "PS5-08-12BT-0107-CX01",
-      "task": "T-00618-0225",
-      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:10:20 A"
-    },
-    {
-      "tag": "PS5-61-IV-0005B-CH03",
-      "task": "T-00232-1102",
-      "system": "PS5-61-04 - 0.4kV Switchboard Office & Facilities Building (PS5-61-IK-0005)",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 6:38:08 A"
-    },
-    {
-      "tag": "PS5-61-IV-0005B-CH02",
-      "task": "T-00232-1101",
-      "system": "PS5-61-04 - 0.4kV Switchboard Office & Facilities Building (PS5-61-IK-0005)",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 6:37:50 A"
-    },
-    {
-      "tag": "PS5-61-IV-0005B-CH01",
-      "task": "T-00232-1100",
-      "system": "PS5-61-04 - 0.4kV Switchboard Office & Facilities Building (PS5-61-IK-0005)",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 6:36:38 A"
     }
   ]
 }
