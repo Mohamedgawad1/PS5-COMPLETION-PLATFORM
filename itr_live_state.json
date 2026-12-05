@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-05 09:48:50",
+  "updated": "2026-12-05 09:52:35",
   "total_tasks_ps5": 14094,
   "eit_total": 10372,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1078
   },
-  "closed": 8654,
-  "open": 1718,
-  "today_closed": 17,
+  "closed": 8656,
+  "open": 1716,
+  "today_closed": 19,
   "closed_by_discipline": {
     "I": 4043,
-    "E": 4194,
+    "E": 4196,
     "T": 417
   },
   "open_by_discipline": {
     "I": 568,
-    "E": 489,
+    "E": 487,
     "T": 661
   },
   "daily": [
@@ -228,20 +228,20 @@
     },
     {
       "label": "2026-12-05",
-      "E": 5,
+      "E": 7,
       "I": 12,
       "T": 0,
-      "Total": 17
+      "Total": 19
     }
   ],
-  "closed_this_week": 208,
-  "closed_this_month": 172,
+  "closed_this_week": 210,
+  "closed_this_month": 174,
   "today_milestone": [
     {
       "milestone": "Milestone D",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 5
+      "count": 7
     },
     {
       "milestone": "Milestone D",
@@ -250,7 +250,7 @@
       "count": 12
     }
   ],
-  "today_milestone_total": 17,
+  "today_milestone_total": 19,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -298,14 +298,14 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3473,
-      "closed": 3054,
-      "remaining": 419,
-      "pct": 87.9,
+      "closed": 3056,
+      "remaining": 417,
+      "pct": 88.0,
       "status": {
-        "Closed": 3054,
+        "Closed": 3056,
         "Submitted": 0,
-        "To be completed": 415,
-        "Other": 4
+        "To be completed": 414,
+        "Other": 3
       }
     },
     {
@@ -1543,9 +1543,9 @@
       "sid": "PS5-09-03",
       "name": "PS5-09-03 - HVAC for Generator Building",
       "total": 1004,
-      "closed": 681,
-      "open": 323,
-      "pct": 67.8,
+      "closed": 683,
+      "open": 321,
+      "pct": 68.0,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 380,
@@ -1553,7 +1553,7 @@
         "T": 4
       },
       "closed_by_discipline": {
-        "E": 276,
+        "E": 278,
         "I": 403,
         "T": 2
       }
@@ -12273,12 +12273,12 @@
     "T-00023-9687": "Closed",
     "T-00023-9688": "Open",
     "T-00023-9689": "Closed",
-    "T-00023-9690": "Open",
+    "T-00023-9690": "Closed",
     "T-00023-9691": "Open",
     "T-00023-9692": "Open",
     "T-00023-9693": "Open",
     "T-00023-9694": "Open",
-    "T-00023-9695": "Open",
+    "T-00023-9695": "Closed",
     "T-00023-9696": "Open",
     "T-00023-9697": "Open",
     "T-00023-9698": "Closed",
@@ -15602,6 +15602,24 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-09-AHU-8331B-CL02",
+      "task": "T-00023-9695",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 6:50:11 A"
+    },
+    {
+      "tag": "PS5-09-AHU-8321B-CL01",
+      "task": "T-00023-9690",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 6:49:18 A"
+    },
+    {
       "tag": "PS5-09-AHU-8321A-CL02",
       "task": "T-00023-9689",
       "system": "PS5-09-03 - HVAC for Generator Building",
@@ -16662,24 +16680,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/2/2026 8:38:15 A"
-    },
-    {
-      "tag": "PS5-08-52TK-0137-CC01",
-      "task": "T-00621-3146",
-      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:37:07 A"
-    },
-    {
-      "tag": "PS5-08-52TK-0136-CC01",
-      "task": "T-00621-3145",
-      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:35:54 A"
     }
   ]
 }
