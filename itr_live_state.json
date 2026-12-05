@@ -1,16 +1,16 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-05 14:58:33",
-  "total_tasks_ps5": 14094,
-  "eit_total": 10372,
+  "updated": "2026-12-05 15:18:39",
+  "total_tasks_ps5": 14101,
+  "eit_total": 10379,
   "eit_by_discipline": {
     "I": 4611,
     "E": 4683,
-    "T": 1078
+    "T": 1085
   },
   "closed": 8667,
-  "open": 1705,
+  "open": 1712,
   "today_closed": 30,
   "closed_by_discipline": {
     "I": 4043,
@@ -20,7 +20,7 @@
   "open_by_discipline": {
     "I": 568,
     "E": 487,
-    "T": 650
+    "T": 657
   },
   "daily": [
     {
@@ -281,14 +281,14 @@
     {
       "label": "Milestone B",
       "raw": "PS5 - Milestone B",
-      "total": 1730,
+      "total": 1733,
       "closed": 1687,
-      "remaining": 43,
-      "pct": 97.5,
+      "remaining": 46,
+      "pct": 97.3,
       "status": {
         "Closed": 1687,
         "Submitted": 0,
-        "To be completed": 43,
+        "To be completed": 46,
         "Other": 0
       }
     },
@@ -309,14 +309,14 @@
     {
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
-      "total": 3473,
+      "total": 3474,
       "closed": 3056,
-      "remaining": 417,
+      "remaining": 418,
       "pct": 88.0,
       "status": {
         "Closed": 3056,
         "Submitted": 0,
-        "To be completed": 414,
+        "To be completed": 415,
         "Other": 3
       }
     },
@@ -365,14 +365,14 @@
     {
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
-      "total": 3261,
+      "total": 3264,
       "closed": 3115,
-      "remaining": 146,
-      "pct": 95.5,
+      "remaining": 149,
+      "pct": 95.4,
       "status": {
         "Closed": 3115,
         "Submitted": 0,
-        "To be completed": 135,
+        "To be completed": 138,
         "Other": 11
       }
     },
@@ -1611,15 +1611,15 @@
     {
       "sid": "PS5-25-02",
       "name": "PS5-25-02 - Crude Oil Export Pump A",
-      "total": 190,
+      "total": 191,
       "closed": 170,
-      "open": 20,
-      "pct": 89.5,
+      "open": 21,
+      "pct": 89.0,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 95,
         "I": 95,
-        "T": 0
+        "T": 1
       },
       "closed_by_discipline": {
         "E": 82,
@@ -1630,15 +1630,15 @@
     {
       "sid": "PS5-25-03",
       "name": "PS5-25-03 - Crude Oil Export Pump B",
-      "total": 187,
+      "total": 188,
       "closed": 187,
-      "open": 0,
-      "pct": 100.0,
-      "status": "COMPLETE",
+      "open": 1,
+      "pct": 99.5,
+      "status": "IN PROGRESS",
       "by_discipline": {
         "E": 92,
         "I": 95,
-        "T": 0
+        "T": 1
       },
       "closed_by_discipline": {
         "E": 92,
@@ -1649,15 +1649,15 @@
     {
       "sid": "PS5-25-04",
       "name": "PS5-25-04 - Crude Oil Export Pump C",
-      "total": 187,
+      "total": 188,
       "closed": 187,
-      "open": 0,
-      "pct": 100.0,
-      "status": "COMPLETE",
+      "open": 1,
+      "pct": 99.5,
+      "status": "IN PROGRESS",
       "by_discipline": {
         "E": 92,
         "I": 95,
-        "T": 0
+        "T": 1
       },
       "closed_by_discipline": {
         "E": 92,
@@ -2504,15 +2504,15 @@
     {
       "sid": "PS5-60-22",
       "name": "PS5-60-22 - Power Gen Master UCP",
-      "total": 117,
+      "total": 119,
       "closed": 103,
-      "open": 14,
-      "pct": 88.0,
+      "open": 16,
+      "pct": 86.6,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 57,
         "I": 48,
-        "T": 12
+        "T": 14
       },
       "closed_by_discipline": {
         "E": 51,
@@ -3606,15 +3606,15 @@
     {
       "sid": "PS5-61-05",
       "name": "PS5-61-05 - 0.4kV Switchboard Power Generator Building (PS5-61-IK-0003)",
-      "total": 114,
+      "total": 115,
       "closed": 114,
-      "open": 0,
-      "pct": 100.0,
-      "status": "COMPLETE",
+      "open": 1,
+      "pct": 99.1,
+      "status": "IN PROGRESS",
       "by_discipline": {
         "E": 114,
         "I": 0,
-        "T": 0
+        "T": 1
       },
       "closed_by_discipline": {
         "E": 114,
@@ -3625,15 +3625,15 @@
     {
       "sid": "PS5-61-06",
       "name": "PS5-61-06 - 0.4kV Switchboard Power Generator Building (PS5-61-IK-0006)",
-      "total": 94,
+      "total": 95,
       "closed": 93,
-      "open": 1,
-      "pct": 98.9,
+      "open": 2,
+      "pct": 97.9,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 94,
         "I": 0,
-        "T": 0
+        "T": 1
       },
       "closed_by_discipline": {
         "E": 93,
@@ -15610,7 +15610,14 @@
     "T-00284-0306": "Closed",
     "T-00284-0307": "Open",
     "T-00284-0308": "Closed",
-    "T-00284-0309": "Closed"
+    "T-00284-0309": "Closed",
+    "T-00618-0365": "Open",
+    "T-00618-0366": "Open",
+    "T-00618-0367": "Open",
+    "T-00618-0368": "Open",
+    "T-00618-0369": "Open",
+    "T-00618-0370": "Open",
+    "T-00618-0371": "Open"
   },
   "recent_closed": [
     {
