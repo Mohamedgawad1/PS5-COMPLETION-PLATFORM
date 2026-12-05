@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-05 08:15:52",
+  "updated": "2026-12-05 08:29:13",
   "total_tasks_ps5": 14094,
   "eit_total": 10372,
   "eit_by_discipline": {
@@ -9,16 +9,18 @@
     "E": 4683,
     "T": 1078
   },
-  "closed": 8637,
-  "open": 1735,
-  "today_closed": 0,
+  "closed": 8649,
+  "open": 1723,
+  "today_closed": 12,
+  "today_source": "clock",
+  "today_date": "2026-12-05",
   "closed_by_discipline": {
-    "I": 4031,
+    "I": 4043,
     "E": 4189,
     "T": 417
   },
   "open_by_discipline": {
-    "I": 580,
+    "I": 568,
     "E": 494,
     "T": 661
   },
@@ -229,15 +231,22 @@
     {
       "label": "2026-12-05",
       "E": 0,
-      "I": 0,
+      "I": 12,
       "T": 0,
-      "Total": 0
+      "Total": 12
     }
   ],
-  "closed_this_week": 191,
-  "closed_this_month": 155,
-  "today_milestone": [],
-  "today_milestone_total": 0,
+  "closed_this_week": 203,
+  "closed_this_month": 167,
+  "today_milestone": [
+    {
+      "milestone": "Milestone D",
+      "disc": "I",
+      "discipline": "Instrumentation (I)",
+      "count": 12
+    }
+  ],
+  "today_milestone_total": 12,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -285,14 +294,14 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3473,
-      "closed": 3037,
-      "remaining": 436,
-      "pct": 87.4,
+      "closed": 3049,
+      "remaining": 424,
+      "pct": 87.8,
       "status": {
-        "Closed": 3037,
+        "Closed": 3049,
         "Submitted": 0,
-        "To be completed": 432,
-        "Other": 4
+        "To be completed": 421,
+        "Other": 3
       }
     },
     {
@@ -1530,9 +1539,9 @@
       "sid": "PS5-09-03",
       "name": "PS5-09-03 - HVAC for Generator Building",
       "total": 1004,
-      "closed": 664,
-      "open": 340,
-      "pct": 66.1,
+      "closed": 676,
+      "open": 328,
+      "pct": 67.3,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 380,
@@ -1541,7 +1550,7 @@
       },
       "closed_by_discipline": {
         "E": 271,
-        "I": 391,
+        "I": 403,
         "T": 2
       }
     },
@@ -12472,12 +12481,12 @@
     "T-00069-11639": "Closed",
     "T-00069-11640": "Closed",
     "T-00069-11641": "Closed",
-    "T-00069-11642": "Open",
-    "T-00069-11643": "Open",
+    "T-00069-11642": "Closed",
+    "T-00069-11643": "Closed",
     "T-00069-11644": "Closed",
     "T-00069-11645": "Closed",
-    "T-00069-11646": "Open",
-    "T-00069-11647": "Open",
+    "T-00069-11646": "Closed",
+    "T-00069-11647": "Closed",
     "T-00069-11648": "Closed",
     "T-00069-11649": "Closed",
     "T-00069-11650": "Closed",
@@ -12540,19 +12549,19 @@
     "T-00069-11707": "Closed",
     "T-00069-11708": "Closed",
     "T-00069-11709": "Closed",
-    "T-00069-11710": "Open",
+    "T-00069-11710": "Closed",
     "T-00069-11711": "Closed",
     "T-00069-11712": "Open",
     "T-00069-11713": "Open",
-    "T-00069-11714": "Open",
-    "T-00069-11715": "Open",
-    "T-00069-11716": "Open",
-    "T-00069-11717": "Open",
+    "T-00069-11714": "Closed",
+    "T-00069-11715": "Closed",
+    "T-00069-11716": "Closed",
+    "T-00069-11717": "Closed",
     "T-00069-11718": "Closed",
     "T-00069-11719": "Closed",
-    "T-00069-11720": "Open",
-    "T-00069-11721": "Open",
-    "T-00069-11722": "Open",
+    "T-00069-11720": "Closed",
+    "T-00069-11721": "Closed",
+    "T-00069-11722": "Closed",
     "T-00069-11723": "Closed",
     "T-00069-11724": "Open",
     "T-00069-11725": "Open",
@@ -15589,6 +15598,114 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-09-LB-8321B-B-CC01",
+      "task": "T-00069-11717",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 5:22:29 A"
+    },
+    {
+      "tag": "PS5-09-BI-8331B-B-CU01",
+      "task": "T-00069-11647",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 5:21:35 A"
+    },
+    {
+      "tag": "PS5-09-BI-8331B-A-CU01",
+      "task": "T-00069-11646",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 5:20:40 A"
+    },
+    {
+      "tag": "PS5-09-BI-8321B-B-CU01",
+      "task": "T-00069-11643",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 5:19:43 A"
+    },
+    {
+      "tag": "PS5-09-BI-8321B-A-CU01",
+      "task": "T-00069-11642",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 5:18:44 A"
+    },
+    {
+      "tag": "PS5-09-LB-8321B-A-CC01",
+      "task": "T-00069-11716",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 5:16:37 A"
+    },
+    {
+      "tag": "PS5-09-LB-8321A-B-CC01",
+      "task": "T-00069-11715",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 5:15:38 A"
+    },
+    {
+      "tag": "PS5-09-LB-8321A-A-CC01",
+      "task": "T-00069-11714",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 5:14:43 A"
+    },
+    {
+      "tag": "PS5-09-LB-8331B-A-CC01",
+      "task": "T-00069-11720",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 5:13:47 A"
+    },
+    {
+      "tag": "PS5-09-LB-8311A-A-CC01",
+      "task": "T-00069-11710",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 5:12:53 A"
+    },
+    {
+      "tag": "PS5-09-LB-8331B-B-CC01",
+      "task": "T-00069-11721",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 5:12:02 A"
+    },
+    {
+      "tag": "PS5-09-LB-8341A-A-CC01",
+      "task": "T-00069-11722",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 5:10:58 A"
+    },
+    {
       "tag": "PS5-03-RMAC-1409-CJ01",
       "task": "T-00069-9408",
       "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
@@ -16559,114 +16676,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/2/2026 8:29:22 A"
-    },
-    {
-      "tag": "PS5-08-03TP-0002-CJ01",
-      "task": "T-00621-3026",
-      "system": "PS5-08-03 - Telephone",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:27:57 A"
-    },
-    {
-      "tag": "PS5-08-03TP-0001-CJ02",
-      "task": "T-00621-3025",
-      "system": "PS5-08-03 - Telephone",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:26:27 A"
-    },
-    {
-      "tag": "PS5-08-01LS-0601-CR01",
-      "task": "T-00621-2910",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:24:52 A"
-    },
-    {
-      "tag": "PS5-08-01LS-0501-CR01",
-      "task": "T-00621-2882",
-      "system": "PS5-08-01a - PAGA (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:23:18 A"
-    },
-    {
-      "tag": "PS5-08-03TP-0102-CJ01",
-      "task": "T-00621-3034",
-      "system": "PS5-08-03 - Telephone",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:20:23 A"
-    },
-    {
-      "tag": "PS5-08-03TP-0004-CJ01",
-      "task": "T-00621-3030",
-      "system": "PS5-08-03 - Telephone",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:19:07 A"
-    },
-    {
-      "tag": "PS5-08-15CP-0006-CX01",
-      "task": "T-00618-0236",
-      "system": "PS5-08-15 - Security Data Network (SII SP3 SEC)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:17:41 A"
-    },
-    {
-      "tag": "PS5-08-15CP-0005-CX02",
-      "task": "T-00618-0235",
-      "system": "PS5-08-15 - Security Data Network (SII SP3 SEC)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:16:51 A"
-    },
-    {
-      "tag": "PS5-08-15CP-0005-CX01",
-      "task": "T-00618-0234",
-      "system": "PS5-08-15 - Security Data Network (SII SP3 SEC)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:15:51 A"
-    },
-    {
-      "tag": "PS5-08-15CP-0004-CX01",
-      "task": "T-00618-0233",
-      "system": "PS5-08-15 - Security Data Network (SII SP3 SEC)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:15:02 A"
-    },
-    {
-      "tag": "PS5-08-15CP-0003-CX01",
-      "task": "T-00618-0232",
-      "system": "PS5-08-15 - Security Data Network (SII SP3 SEC)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:14:13 A"
-    },
-    {
-      "tag": "PS5-08-15CP-0002-CX01",
-      "task": "T-00618-0231",
-      "system": "PS5-08-15 - Security Data Network (SII SP3 SEC)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:13:22 A"
     }
   ]
 }
