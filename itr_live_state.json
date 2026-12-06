@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-06 10:00:09",
+  "updated": "2026-12-06 10:03:44",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8679,
-  "open": 1700,
-  "today_closed": 8,
+  "closed": 8682,
+  "open": 1697,
+  "today_closed": 11,
   "closed_by_discipline": {
-    "I": 4047,
+    "I": 4050,
     "E": 4204,
     "T": 428
   },
   "open_by_discipline": {
-    "I": 564,
+    "I": 561,
     "E": 479,
     "T": 657
   },
@@ -229,19 +229,19 @@
     {
       "label": "2026-12-06",
       "E": 4,
-      "I": 4,
+      "I": 7,
       "T": 0,
-      "Total": 8
+      "Total": 11
     }
   ],
-  "closed_this_week": 233,
-  "closed_this_month": 197,
+  "closed_this_week": 236,
+  "closed_this_month": 200,
   "today_milestone": [
     {
       "milestone": "Milestone D",
       "disc": "I",
       "discipline": "Instrumentation (I)",
-      "count": 4
+      "count": 7
     },
     {
       "milestone": "Milestone G",
@@ -250,7 +250,7 @@
       "count": 4
     }
   ],
-  "today_milestone_total": 8,
+  "today_milestone_total": 11,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -298,14 +298,14 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3474,
-      "closed": 3064,
-      "remaining": 410,
-      "pct": 88.2,
+      "closed": 3067,
+      "remaining": 407,
+      "pct": 88.3,
       "status": {
-        "Closed": 3064,
+        "Closed": 3067,
         "Submitted": 0,
-        "To be completed": 406,
-        "Other": 4
+        "To be completed": 404,
+        "Other": 3
       }
     },
     {
@@ -318,8 +318,8 @@
       "status": {
         "Closed": 1520,
         "Submitted": 0,
-        "To be completed": 29,
-        "Other": 1
+        "To be completed": 28,
+        "Other": 2
       }
     },
     {
@@ -1543,9 +1543,9 @@
       "sid": "PS5-09-03",
       "name": "PS5-09-03 - HVAC for Generator Building",
       "total": 1004,
-      "closed": 691,
-      "open": 313,
-      "pct": 68.8,
+      "closed": 692,
+      "open": 312,
+      "pct": 68.9,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 380,
@@ -1554,7 +1554,7 @@
       },
       "closed_by_discipline": {
         "E": 282,
-        "I": 407,
+        "I": 408,
         "T": 2
       }
     },
@@ -3272,10 +3272,10 @@
       "sid": "PS5-60-64",
       "name": "PS5-60-64 - Fuel Conditioning Module PS5-60-UZ-8900E",
       "total": 46,
-      "closed": 45,
-      "open": 1,
-      "pct": 97.8,
-      "status": "IN PROGRESS",
+      "closed": 46,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 38,
         "I": 8,
@@ -3283,7 +3283,7 @@
       },
       "closed_by_discipline": {
         "E": 38,
-        "I": 7,
+        "I": 8,
         "T": 0
       }
     },
@@ -3310,10 +3310,10 @@
       "sid": "PS5-60-66",
       "name": "PS5-60-66 - Fuel Conditioning Module PS5-60-UZ-8900F",
       "total": 46,
-      "closed": 45,
-      "open": 1,
-      "pct": 97.8,
-      "status": "IN PROGRESS",
+      "closed": 46,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 38,
         "I": 8,
@@ -3321,7 +3321,7 @@
       },
       "closed_by_discipline": {
         "E": 38,
-        "I": 7,
+        "I": 8,
         "T": 0
       }
     },
@@ -12568,7 +12568,7 @@
     "T-00069-11722": "Closed",
     "T-00069-11723": "Closed",
     "T-00069-11724": "Closed",
-    "T-00069-11725": "Open",
+    "T-00069-11725": "Closed",
     "T-00069-11726": "Open",
     "T-00069-11727": "Open",
     "T-00069-11728": "Open",
@@ -15333,8 +15333,8 @@
     "T-00069-12996": "Closed",
     "T-00069-12997": "Closed",
     "T-00069-12998": "Closed",
-    "T-00069-12999": "Open",
-    "T-00069-13000": "Open",
+    "T-00069-12999": "Closed",
+    "T-00069-13000": "Closed",
     "T-00069-13001": "Open",
     "T-00069-13002": "Closed",
     "T-00069-13003": "Closed",
@@ -15608,6 +15608,33 @@
     "T-00618-0371": "Open"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-60-PIT-8113F-CC01",
+      "task": "T-00069-13000",
+      "system": "PS5-60-66 - Fuel Conditioning Module PS5-60-UZ-8900F",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 7:03:18 A"
+    },
+    {
+      "tag": "PS5-60-PIT-8113E-CC01",
+      "task": "T-00069-12999",
+      "system": "PS5-60-64 - Fuel Conditioning Module PS5-60-UZ-8900E",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 7:01:56 A"
+    },
+    {
+      "tag": "PS5-09-LB-8411B-CC01",
+      "task": "T-00069-11725",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 7:00:01 A"
+    },
     {
       "tag": "PS5-09-LB-8411A-CC01",
       "task": "T-00069-11724",
@@ -16660,33 +16687,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/2/2026 3:07:30 P"
-    },
-    {
-      "tag": "PS5-03-RMAC-1410-CJ01",
-      "task": "T-00254-4552",
-      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 3:06:06 P"
-    },
-    {
-      "tag": "PS5-03-RDOS-2103-CJ01",
-      "task": "T-00254-4520",
-      "system": "PS5-03-21 - FZ-21 - Power Generation Building - Air Handling Unit",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 3:03:59 P"
-    },
-    {
-      "tag": "PS5-03-RDH-1903-CJ01",
-      "task": "T-00254-4456",
-      "system": "PS5-03-19 - FZ-19 - Power Generation Building - Battery Room",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 2:57:40 P"
     }
   ]
 }
