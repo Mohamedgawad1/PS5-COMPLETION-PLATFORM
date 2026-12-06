@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-06 09:14:35",
+  "updated": "2026-12-06 09:18:35",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8672,
-  "open": 1707,
-  "today_closed": 1,
+  "closed": 8673,
+  "open": 1706,
+  "today_closed": 2,
   "closed_by_discipline": {
     "I": 4043,
-    "E": 4201,
+    "E": 4202,
     "T": 428
   },
   "open_by_discipline": {
     "I": 568,
-    "E": 482,
+    "E": 481,
     "T": 657
   },
   "daily": [
@@ -228,23 +228,23 @@
     },
     {
       "label": "2026-12-06",
-      "E": 1,
+      "E": 2,
       "I": 0,
       "T": 0,
-      "Total": 1
+      "Total": 2
     }
   ],
-  "closed_this_week": 226,
-  "closed_this_month": 190,
+  "closed_this_week": 227,
+  "closed_this_month": 191,
   "today_milestone": [
     {
       "milestone": "Milestone G",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 1
+      "count": 2
     }
   ],
-  "today_milestone_total": 1,
+  "today_milestone_total": 2,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -334,14 +334,14 @@
       "label": "Milestone G",
       "raw": "PS5 - Milestone G",
       "total": 907,
-      "closed": 877,
-      "remaining": 30,
-      "pct": 96.7,
+      "closed": 878,
+      "remaining": 29,
+      "pct": 96.8,
       "status": {
-        "Closed": 877,
-        "Submitted": 0,
+        "Closed": 878,
+        "Submitted": 1,
         "To be completed": 27,
-        "Other": 3
+        "Other": 1
       }
     },
     {
@@ -3779,9 +3779,9 @@
       "sid": "PS5-62-02",
       "name": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
       "total": 67,
-      "closed": 62,
-      "open": 5,
-      "pct": 92.5,
+      "closed": 63,
+      "open": 4,
+      "pct": 94.0,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 67,
@@ -3789,7 +3789,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 62,
+        "E": 63,
         "I": 0,
         "T": 0
       }
@@ -13459,7 +13459,7 @@
     "T-00240-1375": "Closed",
     "T-00240-1376": "Closed",
     "T-00240-1377": "Closed",
-    "T-00240-1378": "Open",
+    "T-00240-1378": "Closed",
     "T-00240-1379": "Open",
     "T-00241-0438": "Open",
     "T-00241-0439": "Open",
@@ -15604,6 +15604,15 @@
   "recent_closed": [
     {
       "tag": "",
+      "task": "T-00240-1378",
+      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 6:14:38 A"
+    },
+    {
+      "tag": "",
       "task": "T-00240-1377",
       "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
       "loop": "",
@@ -16672,15 +16681,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/2/2026 2:09:54 P"
-    },
-    {
-      "tag": "PS5-03-RDH-1903",
-      "task": "T-00083-0864",
-      "system": "PS5-03-19 - FZ-19 - Power Generation Building - Battery Room",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 2:08:41 P"
     }
   ]
 }
