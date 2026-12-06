@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-06 13:56:45",
+  "updated": "2026-12-06 13:59:45",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8692,
-  "open": 1687,
-  "today_closed": 21,
+  "closed": 8693,
+  "open": 1686,
+  "today_closed": 22,
   "closed_by_discipline": {
     "I": 4052,
-    "E": 4212,
+    "E": 4213,
     "T": 428
   },
   "open_by_discipline": {
     "I": 559,
-    "E": 471,
+    "E": 470,
     "T": 657
   },
   "daily": [
@@ -228,14 +228,14 @@
     },
     {
       "label": "2026-12-06",
-      "E": 12,
+      "E": 13,
       "I": 9,
       "T": 0,
-      "Total": 21
+      "Total": 22
     }
   ],
-  "closed_this_week": 246,
-  "closed_this_month": 210,
+  "closed_this_week": 247,
+  "closed_this_month": 211,
   "today_milestone": [
     {
       "milestone": "Milestone D",
@@ -253,7 +253,7 @@
       "milestone": "Milestone G",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 4
+      "count": 5
     },
     {
       "milestone": "Milestone H",
@@ -262,7 +262,7 @@
       "count": 8
     }
   ],
-  "today_milestone_total": 21,
+  "today_milestone_total": 22,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -352,13 +352,13 @@
       "label": "Milestone G",
       "raw": "PS5 - Milestone G",
       "total": 907,
-      "closed": 880,
-      "remaining": 27,
-      "pct": 97.0,
+      "closed": 881,
+      "remaining": 26,
+      "pct": 97.1,
       "status": {
-        "Closed": 880,
+        "Closed": 881,
         "Submitted": 0,
-        "To be completed": 26,
+        "To be completed": 25,
         "Other": 1
       }
     },
@@ -3797,9 +3797,9 @@
       "sid": "PS5-62-02",
       "name": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
       "total": 67,
-      "closed": 65,
-      "open": 2,
-      "pct": 97.0,
+      "closed": 66,
+      "open": 1,
+      "pct": 98.5,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 67,
@@ -3807,7 +3807,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 65,
+        "E": 66,
         "I": 0,
         "T": 0
       }
@@ -13478,7 +13478,7 @@
     "T-00240-1376": "Closed",
     "T-00240-1377": "Closed",
     "T-00240-1378": "Closed",
-    "T-00240-1379": "Open",
+    "T-00240-1379": "Closed",
     "T-00241-0438": "Open",
     "T-00241-0439": "Open",
     "T-00241-0440": "Open",
@@ -15621,6 +15621,15 @@
   },
   "recent_closed": [
     {
+      "tag": "",
+      "task": "T-00240-1379",
+      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 10:57:47 "
+    },
+    {
       "tag": "PS5-71-BE-0001B-CL09",
       "task": "T-00023-11270",
       "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
@@ -16690,15 +16699,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/3/2026 2:05:48 P"
-    },
-    {
-      "tag": "PS5-09-FD-0028-CU01",
-      "task": "T-00254-11699",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/3/2026 2:04:50 P"
     }
   ]
 }
