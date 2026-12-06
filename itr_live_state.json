@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-05 17:24:04",
+  "updated": "2026-12-06 07:39:55",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,27 +9,20 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8667,
-  "open": 1712,
-  "today_closed": 30,
+  "closed": 8671,
+  "open": 1708,
+  "today_closed": 0,
   "closed_by_discipline": {
     "I": 4043,
-    "E": 4196,
+    "E": 4200,
     "T": 428
   },
   "open_by_discipline": {
     "I": 568,
-    "E": 487,
+    "E": 483,
     "T": 657
   },
   "daily": [
-    {
-      "label": "2026-11-06",
-      "E": 39,
-      "I": 22,
-      "T": 0,
-      "Total": 61
-    },
     {
       "label": "2026-11-07",
       "E": 40,
@@ -228,41 +221,23 @@
     },
     {
       "label": "2026-12-05",
-      "E": 7,
+      "E": 11,
       "I": 12,
       "T": 11,
-      "Total": 30
+      "Total": 34
+    },
+    {
+      "label": "2026-12-06",
+      "E": 0,
+      "I": 0,
+      "T": 0,
+      "Total": 0
     }
   ],
-  "closed_this_week": 221,
-  "closed_this_month": 185,
-  "today_milestone": [
-    {
-      "milestone": "Milestone C",
-      "disc": "T",
-      "discipline": "Telecom (T)",
-      "count": 1
-    },
-    {
-      "milestone": "Milestone D",
-      "disc": "E",
-      "discipline": "Electrical (E)",
-      "count": 7
-    },
-    {
-      "milestone": "Milestone D",
-      "disc": "I",
-      "discipline": "Instrumentation (I)",
-      "count": 12
-    },
-    {
-      "milestone": "Milestone F",
-      "disc": "T",
-      "discipline": "Telecom (T)",
-      "count": 1
-    }
-  ],
-  "today_milestone_total": 21,
+  "closed_this_week": 225,
+  "closed_this_month": 189,
+  "today_milestone": [],
+  "today_milestone_total": 0,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -310,13 +285,13 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3474,
-      "closed": 3056,
-      "remaining": 418,
-      "pct": 88.0,
+      "closed": 3060,
+      "remaining": 414,
+      "pct": 88.1,
       "status": {
-        "Closed": 3056,
+        "Closed": 3060,
         "Submitted": 0,
-        "To be completed": 415,
+        "To be completed": 411,
         "Other": 3
       }
     },
@@ -1555,9 +1530,9 @@
       "sid": "PS5-09-03",
       "name": "PS5-09-03 - HVAC for Generator Building",
       "total": 1004,
-      "closed": 683,
-      "open": 321,
-      "pct": 68.0,
+      "closed": 687,
+      "open": 317,
+      "pct": 68.4,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 380,
@@ -1565,7 +1540,7 @@
         "T": 4
       },
       "closed_by_discipline": {
-        "E": 278,
+        "E": 282,
         "I": 403,
         "T": 2
       }
@@ -12306,8 +12281,8 @@
     "T-00023-9708": "Closed",
     "T-00023-9709": "Closed",
     "T-00023-9710": "Open",
-    "T-00023-9711": "Open",
-    "T-00023-9712": "Open",
+    "T-00023-9711": "Closed",
+    "T-00023-9712": "Closed",
     "T-00023-9713": "Open",
     "T-00023-9714": "Open",
     "T-00023-9715": "Open",
@@ -12710,8 +12685,8 @@
     "T-00233-9708": "Closed",
     "T-00233-9709": "Closed",
     "T-00233-9710": "Closed",
-    "T-00233-9711": "Open",
-    "T-00233-9712": "Open",
+    "T-00233-9711": "Closed",
+    "T-00233-9712": "Closed",
     "T-00233-9713": "Closed",
     "T-00233-9714": "Open",
     "T-00233-9715": "Closed",
@@ -15621,6 +15596,42 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-09-PA-84500A-CL01",
+      "task": "T-00023-9711",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 7:59:50 P"
+    },
+    {
+      "tag": "PS5-09-PA-84500B-CL01",
+      "task": "T-00023-9712",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 7:58:07 P"
+    },
+    {
+      "tag": "PS5-09-PA-84500B-CL01",
+      "task": "T-00233-9712",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 7:55:43 P"
+    },
+    {
+      "tag": "PS5-09-PA-84500A-CL01",
+      "task": "T-00233-9711",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/5/2026 7:52:42 P"
+    },
+    {
       "tag": "PS5-08-15CP-0007-CX01",
       "task": "T-00618-0237",
       "system": "PS5-08-15 - Security Data Network (SII SP3 SEC)",
@@ -16663,42 +16674,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/2/2026 2:07:19 P"
-    },
-    {
-      "tag": "PS5-08-85DC-0018-CJ01",
-      "task": "T-00621-3419",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:56:18 A"
-    },
-    {
-      "tag": "PS5-08-85DC-0016-CJ01",
-      "task": "T-00621-3417",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:54:40 A"
-    },
-    {
-      "tag": "PS5-08-85DC-0013-CJ01",
-      "task": "T-00621-3414",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:53:30 A"
-    },
-    {
-      "tag": "PS5-08-85DC-0012-CJ01",
-      "task": "T-00621-3413",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 8:52:20 A"
     }
   ]
 }
