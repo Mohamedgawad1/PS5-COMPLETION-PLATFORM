@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-06 10:55:31",
+  "updated": "2026-12-06 10:58:38",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8690,
-  "open": 1689,
-  "today_closed": 19,
+  "closed": 8692,
+  "open": 1687,
+  "today_closed": 21,
   "closed_by_discipline": {
     "I": 4052,
-    "E": 4210,
+    "E": 4212,
     "T": 428
   },
   "open_by_discipline": {
     "I": 559,
-    "E": 473,
+    "E": 471,
     "T": 657
   },
   "daily": [
@@ -228,14 +228,14 @@
     },
     {
       "label": "2026-12-06",
-      "E": 10,
+      "E": 12,
       "I": 9,
       "T": 0,
-      "Total": 19
+      "Total": 21
     }
   ],
-  "closed_this_week": 244,
-  "closed_this_month": 208,
+  "closed_this_week": 246,
+  "closed_this_month": 210,
   "today_milestone": [
     {
       "milestone": "Milestone D",
@@ -259,10 +259,10 @@
       "milestone": "Milestone H",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 6
+      "count": 8
     }
   ],
-  "today_milestone_total": 19,
+  "today_milestone_total": 21,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -366,14 +366,14 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3121,
-      "remaining": 143,
-      "pct": 95.6,
+      "closed": 3123,
+      "remaining": 141,
+      "pct": 95.7,
       "status": {
-        "Closed": 3121,
+        "Closed": 3123,
         "Submitted": 0,
-        "To be completed": 131,
-        "Other": 12
+        "To be completed": 130,
+        "Other": 11
       }
     },
     {
@@ -4329,17 +4329,17 @@
       "sid": "PS5-71-07",
       "name": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
       "total": 112,
-      "closed": 110,
-      "open": 2,
-      "pct": 98.2,
-      "status": "IN PROGRESS",
+      "closed": 112,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 64,
         "I": 44,
         "T": 4
       },
       "closed_by_discipline": {
-        "E": 62,
+        "E": 64,
         "I": 44,
         "T": 4
       }
@@ -15465,8 +15465,8 @@
     "T-00023-11266": "Closed",
     "T-00023-11267": "Closed",
     "T-00023-11268": "Closed",
-    "T-00023-11269": "Open",
-    "T-00023-11270": "Open",
+    "T-00023-11269": "Closed",
+    "T-00023-11270": "Closed",
     "T-00023-11271": "Closed",
     "T-00023-11272": "Closed",
     "T-00023-11273": "Closed",
@@ -15620,6 +15620,24 @@
     "T-00618-0371": "Open"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-71-BE-0001B-CL09",
+      "task": "T-00023-11270",
+      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 7:56:49 A"
+    },
+    {
+      "tag": "PS5-71-BE-0001B-CL08",
+      "task": "T-00023-11269",
+      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 7:55:58 A"
+    },
     {
       "tag": "PS5-71-BE-0001B-CL07",
       "task": "T-00023-11268",
@@ -16681,24 +16699,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/3/2026 2:04:50 P"
-    },
-    {
-      "tag": "PS5-09-FD-0031-CU01",
-      "task": "T-00254-11708",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/3/2026 2:03:50 P"
-    },
-    {
-      "tag": "PS5-09-TIT-8404-CU01",
-      "task": "T-00254-11772",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/3/2026 2:02:27 P"
     }
   ]
 }
