@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-06 16:42:05",
+  "updated": "2026-12-06 16:45:35",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8700,
-  "open": 1679,
-  "today_closed": 29,
+  "closed": 8702,
+  "open": 1677,
+  "today_closed": 31,
   "closed_by_discipline": {
     "I": 4052,
     "E": 4214,
-    "T": 434
+    "T": 436
   },
   "open_by_discipline": {
     "I": 559,
     "E": 469,
-    "T": 651
+    "T": 649
   },
   "daily": [
     {
@@ -230,12 +230,12 @@
       "label": "2026-12-06",
       "E": 14,
       "I": 9,
-      "T": 6,
-      "Total": 29
+      "T": 8,
+      "Total": 31
     }
   ],
-  "closed_this_week": 254,
-  "closed_this_month": 218,
+  "closed_this_week": 256,
+  "closed_this_month": 220,
   "today_milestone": [
     {
       "milestone": "Milestone C",
@@ -259,7 +259,7 @@
       "milestone": "Milestone F",
       "disc": "T",
       "discipline": "Telecom (T)",
-      "count": 2
+      "count": 4
     },
     {
       "milestone": "Milestone G",
@@ -274,7 +274,7 @@
       "count": 8
     }
   ],
-  "today_milestone_total": 29,
+  "today_milestone_total": 31,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -350,14 +350,14 @@
       "label": "Milestone F",
       "raw": "PS5 - Milestone F",
       "total": 601,
-      "closed": 575,
-      "remaining": 26,
-      "pct": 95.7,
+      "closed": 577,
+      "remaining": 24,
+      "pct": 96.0,
       "status": {
-        "Closed": 575,
+        "Closed": 577,
         "Submitted": 0,
-        "To be completed": 25,
-        "Other": 1
+        "To be completed": 24,
+        "Other": 0
       }
     },
     {
@@ -1282,9 +1282,9 @@
       "sid": "PS5-08-23",
       "name": "PS5-08-23 - VHF Trunk Radio System",
       "total": 11,
-      "closed": 1,
-      "open": 10,
-      "pct": 9.1,
+      "closed": 3,
+      "open": 8,
+      "pct": 27.3,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1294,7 +1294,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 1
+        "T": 3
       }
     },
     {
@@ -14691,10 +14691,10 @@
     "T-00621-3079": "Open",
     "T-00621-3080": "Open",
     "T-00621-3081": "Closed",
-    "T-00621-3082": "Open",
+    "T-00621-3082": "Closed",
     "T-00621-3083": "Open",
     "T-00621-3084": "Open",
-    "T-00621-3085": "Open",
+    "T-00621-3085": "Closed",
     "T-00621-3086": "Open",
     "T-00621-3087": "Open",
     "T-00621-3088": "Open",
@@ -15632,6 +15632,24 @@
     "T-00618-0371": "Open"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-08-23AN-1901-CV01",
+      "task": "T-00621-3085",
+      "system": "PS5-08-23 - VHF Trunk Radio System",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 1:44:58 P"
+    },
+    {
+      "tag": "PS5-08-23AN-0901-CV01",
+      "task": "T-00621-3082",
+      "system": "PS5-08-23 - VHF Trunk Radio System",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 1:42:55 P"
+    },
     {
       "tag": "PS5-08-23AN-0005-CV01",
       "task": "T-00621-3081",
@@ -16693,24 +16711,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/3/2026 5:57:21 P"
-    },
-    {
-      "tag": "PS5-09-IES-8301A-CD01",
-      "task": "T-00024-3645",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/3/2026 5:56:22 P"
-    },
-    {
-      "tag": "PS5-09-IES-8201B-CD01",
-      "task": "T-00024-3640",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/3/2026 5:55:07 P"
     }
   ]
 }
