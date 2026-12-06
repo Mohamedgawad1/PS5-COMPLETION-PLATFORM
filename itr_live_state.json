@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-06 10:03:44",
+  "updated": "2026-12-06 10:07:07",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8682,
-  "open": 1697,
-  "today_closed": 11,
+  "closed": 8684,
+  "open": 1695,
+  "today_closed": 13,
   "closed_by_discipline": {
-    "I": 4050,
+    "I": 4052,
     "E": 4204,
     "T": 428
   },
   "open_by_discipline": {
-    "I": 561,
+    "I": 559,
     "E": 479,
     "T": 657
   },
@@ -229,13 +229,13 @@
     {
       "label": "2026-12-06",
       "E": 4,
-      "I": 7,
+      "I": 9,
       "T": 0,
-      "Total": 11
+      "Total": 13
     }
   ],
-  "closed_this_week": 236,
-  "closed_this_month": 200,
+  "closed_this_week": 238,
+  "closed_this_month": 202,
   "today_milestone": [
     {
       "milestone": "Milestone D",
@@ -244,13 +244,19 @@
       "count": 7
     },
     {
+      "milestone": "Milestone E",
+      "disc": "I",
+      "discipline": "Instrumentation (I)",
+      "count": 2
+    },
+    {
       "milestone": "Milestone G",
       "disc": "E",
       "discipline": "Electrical (E)",
       "count": 4
     }
   ],
-  "today_milestone_total": 11,
+  "today_milestone_total": 13,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -312,14 +318,14 @@
       "label": "Milestone E",
       "raw": "PS5 - Milestone E",
       "total": 1550,
-      "closed": 1520,
-      "remaining": 30,
-      "pct": 98.1,
+      "closed": 1522,
+      "remaining": 28,
+      "pct": 98.2,
       "status": {
-        "Closed": 1520,
+        "Closed": 1522,
         "Submitted": 0,
-        "To be completed": 28,
-        "Other": 2
+        "To be completed": 27,
+        "Other": 1
       }
     },
     {
@@ -3348,9 +3354,9 @@
       "sid": "PS5-60-68",
       "name": "PS5-60-68 - Fuel Conditioning Module PS5-60-UZ-8900G",
       "total": 46,
-      "closed": 42,
-      "open": 4,
-      "pct": 91.3,
+      "closed": 44,
+      "open": 2,
+      "pct": 95.7,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 38,
@@ -3359,7 +3365,7 @@
       },
       "closed_by_discipline": {
         "E": 36,
-        "I": 6,
+        "I": 8,
         "T": 0
       }
     },
@@ -15335,14 +15341,14 @@
     "T-00069-12998": "Closed",
     "T-00069-12999": "Closed",
     "T-00069-13000": "Closed",
-    "T-00069-13001": "Open",
+    "T-00069-13001": "Closed",
     "T-00069-13002": "Closed",
     "T-00069-13003": "Closed",
     "T-00069-13004": "Closed",
     "T-00069-13005": "Closed",
     "T-00069-13006": "Closed",
     "T-00069-13007": "Closed",
-    "T-00069-13008": "Open",
+    "T-00069-13008": "Closed",
     "T-00069-13009": "Closed",
     "T-00071-0090": "Open",
     "T-00233-10968": "Open",
@@ -15608,6 +15614,24 @@
     "T-00618-0371": "Open"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-60-PIT-8114G-CC01",
+      "task": "T-00069-13008",
+      "system": "PS5-60-68 - Fuel Conditioning Module PS5-60-UZ-8900G",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 7:05:27 A"
+    },
+    {
+      "tag": "PS5-60-PIT-8113G-CC01",
+      "task": "T-00069-13001",
+      "system": "PS5-60-68 - Fuel Conditioning Module PS5-60-UZ-8900G",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/6/2026 7:04:24 A"
+    },
     {
       "tag": "PS5-60-PIT-8113F-CC01",
       "task": "T-00069-13000",
@@ -16669,24 +16693,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/2/2026 5:56:11 P"
-    },
-    {
-      "tag": "PS5-03-RMAC-1409-CJ01",
-      "task": "T-00254-9420",
-      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 3:09:12 P"
-    },
-    {
-      "tag": "PS5-03-RMAC-1411-CJ01",
-      "task": "T-00254-4553",
-      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/2/2026 3:07:30 P"
     }
   ]
 }
