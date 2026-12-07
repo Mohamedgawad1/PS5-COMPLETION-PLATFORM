@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-07 13:39:26",
+  "updated": "2026-12-07 13:42:40",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8721,
-  "open": 1658,
-  "today_closed": 18,
+  "closed": 8724,
+  "open": 1655,
+  "today_closed": 21,
   "closed_by_discipline": {
     "I": 4063,
     "E": 4216,
-    "T": 442
+    "T": 445
   },
   "open_by_discipline": {
     "I": 548,
     "E": 467,
-    "T": 643
+    "T": 640
   },
   "daily": [
     {
@@ -230,12 +230,12 @@
       "label": "2026-12-07",
       "E": 2,
       "I": 11,
-      "T": 5,
-      "Total": 18
+      "T": 8,
+      "Total": 21
     }
   ],
-  "closed_this_week": 18,
-  "closed_this_month": 239,
+  "closed_this_week": 21,
+  "closed_this_month": 242,
   "today_milestone": [
     {
       "milestone": "Milestone B",
@@ -1131,9 +1131,9 @@
       "sid": "PS5-08-01b",
       "name": "PS5-08-01b - PAGA (Not required for SU)",
       "total": 134,
-      "closed": 18,
-      "open": 116,
-      "pct": 13.4,
+      "closed": 21,
+      "open": 113,
+      "pct": 15.7,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1143,7 +1143,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 18
+        "T": 21
       }
     },
     {
@@ -14411,14 +14411,14 @@
     "T-00621-2817": "Open",
     "T-00621-2818": "Closed",
     "T-00621-2819": "Open",
-    "T-00621-2820": "Open",
-    "T-00621-2821": "Open",
+    "T-00621-2820": "Closed",
+    "T-00621-2821": "Closed",
     "T-00621-2822": "Open",
     "T-00621-2823": "Open",
     "T-00621-2824": "Open",
     "T-00621-2825": "Open",
     "T-00621-2826": "Open",
-    "T-00621-2827": "Open",
+    "T-00621-2827": "Closed",
     "T-00621-2828": "Closed",
     "T-00621-2829": "Closed",
     "T-00621-2830": "Closed",
@@ -15615,6 +15615,33 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-08-01BT-1602-CR02",
+      "task": "T-00621-2827",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 10:42:19 "
+    },
+    {
+      "tag": "PS5-08-01BT-1503-CJ02",
+      "task": "T-00621-2821",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 10:41:09 "
+    },
+    {
+      "tag": "PS5-08-01BT-1503-CJ01",
+      "task": "T-00621-2820",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 10:39:56 "
+    },
+    {
       "tag": "PS5-08-01BT-1502-CR01",
       "task": "T-00621-2818",
       "system": "PS5-08-01b - PAGA (Not required for SU)",
@@ -16666,33 +16693,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/4/2026 11:49:02 "
-    },
-    {
-      "tag": "PS5-08-85DC-0005-CJ01",
-      "task": "T-00621-3406",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 11:47:40 "
-    },
-    {
-      "tag": "PS5-08-85DC-0002-CJ01",
-      "task": "T-00621-3403",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 11:45:41 "
-    },
-    {
-      "tag": "PS5-08-03TP-0103-CJ02",
-      "task": "T-00621-3037",
-      "system": "PS5-08-03 - Telephone",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 11:44:24 "
     }
   ]
 }
