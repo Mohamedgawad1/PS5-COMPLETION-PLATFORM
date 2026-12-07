@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-07 13:26:47",
+  "updated": "2026-12-07 13:30:03",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8715,
-  "open": 1664,
-  "today_closed": 12,
+  "closed": 8716,
+  "open": 1663,
+  "today_closed": 13,
   "closed_by_discipline": {
     "I": 4063,
-    "E": 4215,
+    "E": 4216,
     "T": 437
   },
   "open_by_discipline": {
     "I": 548,
-    "E": 468,
+    "E": 467,
     "T": 648
   },
   "daily": [
@@ -228,20 +228,20 @@
     },
     {
       "label": "2026-12-07",
-      "E": 1,
+      "E": 2,
       "I": 11,
       "T": 0,
-      "Total": 12
+      "Total": 13
     }
   ],
-  "closed_this_week": 12,
-  "closed_this_month": 233,
+  "closed_this_week": 13,
+  "closed_this_month": 234,
   "today_milestone": [
     {
       "milestone": "Milestone B",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 1
+      "count": 2
     },
     {
       "milestone": "Milestone D",
@@ -256,7 +256,7 @@
       "count": 1
     }
   ],
-  "today_milestone_total": 12,
+  "today_milestone_total": 13,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -276,12 +276,12 @@
       "label": "Milestone B",
       "raw": "PS5 - Milestone B",
       "total": 1733,
-      "closed": 1688,
-      "remaining": 45,
-      "pct": 97.4,
+      "closed": 1689,
+      "remaining": 44,
+      "pct": 97.5,
       "status": {
-        "Closed": 1688,
-        "Submitted": 1,
+        "Closed": 1689,
+        "Submitted": 0,
         "To be completed": 44,
         "Other": 0
       }
@@ -3867,17 +3867,17 @@
       "sid": "PS5-62-06",
       "name": "PS5-62-06 - CRO Generator Building Emergency Lighting DB  - PS5-05-IG-0025",
       "total": 19,
-      "closed": 18,
-      "open": 1,
-      "pct": 94.7,
-      "status": "IN PROGRESS",
+      "closed": 19,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 19,
         "I": 0,
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 18,
+        "E": 19,
         "I": 0,
         "T": 0
       }
@@ -13379,7 +13379,7 @@
     "T-00240-1283": "Closed",
     "T-00240-1284": "Closed",
     "T-00240-1285": "Closed",
-    "T-00240-1286": "Open",
+    "T-00240-1286": "Closed",
     "T-00240-1287": "Closed",
     "T-00240-1288": "Open",
     "T-00240-1289": "Open",
@@ -15616,6 +15616,15 @@
   "recent_closed": [
     {
       "tag": "",
+      "task": "T-00240-1286",
+      "system": "PS5-62-06 - CRO Generator Building Emergency Lighting DB  - PS5-05-IG-0025",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 10:26:32 "
+    },
+    {
+      "tag": "",
       "task": "T-00031-1286",
       "system": "PS5-62-06 - CRO Generator Building Emergency Lighting DB  - PS5-05-IG-0025",
       "loop": "",
@@ -16684,15 +16693,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/4/2026 11:31:17 "
-    },
-    {
-      "tag": "PS5-08-52CM-0931-CA01",
-      "task": "T-00624-0814",
-      "system": "PS5-08-52b - Process & Security CCTV (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 11:28:09 "
     }
   ]
 }
