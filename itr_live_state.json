@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-07 19:01:59",
+  "updated": "2026-12-07 19:05:09",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8734,
-  "open": 1645,
-  "today_closed": 31,
+  "closed": 8735,
+  "open": 1644,
+  "today_closed": 32,
   "closed_by_discipline": {
-    "I": 4066,
+    "I": 4067,
     "E": 4216,
     "T": 452
   },
   "open_by_discipline": {
-    "I": 545,
+    "I": 544,
     "E": 467,
     "T": 633
   },
@@ -229,13 +229,13 @@
     {
       "label": "2026-12-07",
       "E": 2,
-      "I": 14,
+      "I": 15,
       "T": 15,
-      "Total": 31
+      "Total": 32
     }
   ],
-  "closed_this_week": 31,
-  "closed_this_month": 252,
+  "closed_this_week": 32,
+  "closed_this_month": 253,
   "today_milestone": [
     {
       "milestone": "Milestone B",
@@ -253,10 +253,10 @@
       "milestone": "Milestone H",
       "disc": "I",
       "discipline": "Instrumentation (I)",
-      "count": 2
+      "count": 3
     }
   ],
-  "today_milestone_total": 16,
+  "today_milestone_total": 17,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -360,14 +360,14 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3125,
-      "remaining": 139,
-      "pct": 95.7,
+      "closed": 3126,
+      "remaining": 138,
+      "pct": 95.8,
       "status": {
-        "Closed": 3125,
+        "Closed": 3126,
         "Submitted": 0,
         "To be completed": 127,
-        "Other": 12
+        "Other": 11
       }
     },
     {
@@ -4380,9 +4380,9 @@
       "sid": "PS5-71-12",
       "name": "PS5-71-12 - CFO Service Tank",
       "total": 95,
-      "closed": 82,
-      "open": 13,
-      "pct": 86.3,
+      "closed": 83,
+      "open": 12,
+      "pct": 87.4,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 24,
@@ -4391,7 +4391,7 @@
       },
       "closed_by_discipline": {
         "E": 19,
-        "I": 63,
+        "I": 64,
         "T": 0
       }
     },
@@ -8959,7 +8959,7 @@
     "T-00069-5508": "Closed",
     "T-00069-5509": "Closed",
     "T-00069-5510": "Closed",
-    "T-00069-5511": "Open",
+    "T-00069-5511": "Closed",
     "T-00069-5512": "Closed",
     "T-00069-5513": "Closed",
     "T-00069-5514": "Closed",
@@ -15615,6 +15615,15 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-71-LIT-4202-CJ01",
+      "task": "T-00069-5511",
+      "system": "PS5-71-12 - CFO Service Tank",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 4:03:32 P"
+    },
+    {
       "tag": "PS5-71-LIT-4201-CJ01",
       "task": "T-00069-5510",
       "system": "PS5-71-12 - CFO Service Tank",
@@ -16684,15 +16693,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/4/2026 12:21:24 "
-    },
-    {
-      "tag": "PS5-08-12BT-0101-CA01",
-      "task": "T-00621-3062",
-      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 12:19:01 "
     }
   ]
 }
