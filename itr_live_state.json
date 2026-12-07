@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-06 18:54:35",
+  "updated": "2026-12-07 07:30:43",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -11,7 +11,7 @@
   },
   "closed": 8703,
   "open": 1676,
-  "today_closed": 32,
+  "today_closed": 0,
   "closed_by_discipline": {
     "I": 4052,
     "E": 4214,
@@ -23,13 +23,6 @@
     "T": 648
   },
   "daily": [
-    {
-      "label": "2026-11-07",
-      "E": 40,
-      "I": 15,
-      "T": 0,
-      "Total": 55
-    },
     {
       "label": "2026-11-08",
       "E": 32,
@@ -232,49 +225,19 @@
       "I": 9,
       "T": 9,
       "Total": 32
+    },
+    {
+      "label": "2026-12-07",
+      "E": 0,
+      "I": 0,
+      "T": 0,
+      "Total": 0
     }
   ],
-  "closed_this_week": 257,
+  "closed_this_week": 0,
   "closed_this_month": 221,
-  "today_milestone": [
-    {
-      "milestone": "Milestone C",
-      "disc": "T",
-      "discipline": "Telecom (T)",
-      "count": 4
-    },
-    {
-      "milestone": "Milestone D",
-      "disc": "I",
-      "discipline": "Instrumentation (I)",
-      "count": 7
-    },
-    {
-      "milestone": "Milestone E",
-      "disc": "I",
-      "discipline": "Instrumentation (I)",
-      "count": 2
-    },
-    {
-      "milestone": "Milestone F",
-      "disc": "T",
-      "discipline": "Telecom (T)",
-      "count": 4
-    },
-    {
-      "milestone": "Milestone G",
-      "disc": "E",
-      "discipline": "Electrical (E)",
-      "count": 6
-    },
-    {
-      "milestone": "Milestone H",
-      "disc": "E",
-      "discipline": "Electrical (E)",
-      "count": 8
-    }
-  ],
-  "today_milestone_total": 31,
+  "today_milestone": [],
+  "today_milestone_total": 0,
   "milestone_summary": [
     {
       "label": "Milestone A",
