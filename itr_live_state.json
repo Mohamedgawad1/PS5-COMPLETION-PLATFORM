@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-07 13:33:20",
+  "updated": "2026-12-07 13:39:26",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8716,
-  "open": 1663,
-  "today_closed": 13,
+  "closed": 8721,
+  "open": 1658,
+  "today_closed": 18,
   "closed_by_discipline": {
     "I": 4063,
     "E": 4216,
-    "T": 437
+    "T": 442
   },
   "open_by_discipline": {
     "I": 548,
     "E": 467,
-    "T": 648
+    "T": 643
   },
   "daily": [
     {
@@ -230,12 +230,12 @@
       "label": "2026-12-07",
       "E": 2,
       "I": 11,
-      "T": 0,
-      "Total": 13
+      "T": 5,
+      "Total": 18
     }
   ],
-  "closed_this_week": 13,
-  "closed_this_month": 234,
+  "closed_this_week": 18,
+  "closed_this_month": 239,
   "today_milestone": [
     {
       "milestone": "Milestone B",
@@ -1131,9 +1131,9 @@
       "sid": "PS5-08-01b",
       "name": "PS5-08-01b - PAGA (Not required for SU)",
       "total": 134,
-      "closed": 13,
-      "open": 121,
-      "pct": 9.7,
+      "closed": 18,
+      "open": 116,
+      "pct": 13.4,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1143,7 +1143,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 13
+        "T": 18
       }
     },
     {
@@ -14396,12 +14396,12 @@
     "T-00621-2802": "Closed",
     "T-00621-2803": "Closed",
     "T-00621-2804": "Open",
-    "T-00621-2805": "Open",
-    "T-00621-2806": "Open",
+    "T-00621-2805": "Closed",
+    "T-00621-2806": "Closed",
     "T-00621-2807": "Open",
     "T-00621-2808": "Open",
-    "T-00621-2809": "Open",
-    "T-00621-2810": "Open",
+    "T-00621-2809": "Closed",
+    "T-00621-2810": "Closed",
     "T-00621-2811": "Open",
     "T-00621-2812": "Open",
     "T-00621-2813": "Open",
@@ -14409,7 +14409,7 @@
     "T-00621-2815": "Open",
     "T-00621-2816": "Open",
     "T-00621-2817": "Open",
-    "T-00621-2818": "Open",
+    "T-00621-2818": "Closed",
     "T-00621-2819": "Open",
     "T-00621-2820": "Open",
     "T-00621-2821": "Open",
@@ -15615,6 +15615,51 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-08-01BT-1502-CR01",
+      "task": "T-00621-2818",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 10:38:41 "
+    },
+    {
+      "tag": "PS5-08-01BT-1202-CR02",
+      "task": "T-00621-2810",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 10:37:32 "
+    },
+    {
+      "tag": "PS5-08-01BT-1202-CR01",
+      "task": "T-00621-2809",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 10:36:10 "
+    },
+    {
+      "tag": "PS5-08-01BT-1201-CR02",
+      "task": "T-00621-2806",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 10:34:59 "
+    },
+    {
+      "tag": "PS5-08-01BT-1201-CR01",
+      "task": "T-00621-2805",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 10:33:31 "
+    },
+    {
       "tag": "",
       "task": "T-00240-1286",
       "system": "PS5-62-06 - CRO Generator Building Emergency Lighting DB  - PS5-05-IG-0025",
@@ -16648,51 +16693,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/4/2026 11:44:24 "
-    },
-    {
-      "tag": "PS5-08-12BT-0106-CX01",
-      "task": "T-00618-0224",
-      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 11:42:50 "
-    },
-    {
-      "tag": "PS5-08-12BT-0105-CX01",
-      "task": "T-00618-0223",
-      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 11:41:52 "
-    },
-    {
-      "tag": "PS5-08-12BT-0104-CX01",
-      "task": "T-00618-0222",
-      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 11:41:02 "
-    },
-    {
-      "tag": "PS5-08-12BT-0103-CA01",
-      "task": "T-00624-0781",
-      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 11:32:33 "
-    },
-    {
-      "tag": "PS5-08-12BT-0101-CA01",
-      "task": "T-00624-0780",
-      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 11:31:17 "
     }
   ]
 }
