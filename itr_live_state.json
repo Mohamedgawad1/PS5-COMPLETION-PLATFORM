@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-07 10:46:50",
+  "updated": "2026-12-07 10:49:41",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8712,
-  "open": 1667,
-  "today_closed": 9,
+  "closed": 8714,
+  "open": 1665,
+  "today_closed": 11,
   "closed_by_discipline": {
-    "I": 4061,
+    "I": 4063,
     "E": 4214,
     "T": 437
   },
   "open_by_discipline": {
-    "I": 550,
+    "I": 548,
     "E": 469,
     "T": 648
   },
@@ -229,19 +229,19 @@
     {
       "label": "2026-12-07",
       "E": 0,
-      "I": 9,
+      "I": 11,
       "T": 0,
-      "Total": 9
+      "Total": 11
     }
   ],
-  "closed_this_week": 9,
-  "closed_this_month": 230,
+  "closed_this_week": 11,
+  "closed_this_month": 232,
   "today_milestone": [
     {
       "milestone": "Milestone D",
       "disc": "I",
       "discipline": "Instrumentation (I)",
-      "count": 8
+      "count": 10
     },
     {
       "milestone": "Milestone H",
@@ -250,7 +250,7 @@
       "count": 1
     }
   ],
-  "today_milestone_total": 9,
+  "today_milestone_total": 11,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -298,14 +298,14 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3474,
-      "closed": 3075,
-      "remaining": 399,
-      "pct": 88.5,
+      "closed": 3077,
+      "remaining": 397,
+      "pct": 88.6,
       "status": {
-        "Closed": 3075,
+        "Closed": 3077,
         "Submitted": 0,
-        "To be completed": 395,
-        "Other": 4
+        "To be completed": 394,
+        "Other": 3
       }
     },
     {
@@ -1543,9 +1543,9 @@
       "sid": "PS5-09-03",
       "name": "PS5-09-03 - HVAC for Generator Building",
       "total": 1004,
-      "closed": 700,
-      "open": 304,
-      "pct": 69.7,
+      "closed": 702,
+      "open": 302,
+      "pct": 69.9,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 380,
@@ -1554,7 +1554,7 @@
       },
       "closed_by_discipline": {
         "E": 282,
-        "I": 416,
+        "I": 418,
         "T": 2
       }
     },
@@ -12569,8 +12569,8 @@
     "T-00069-11723": "Closed",
     "T-00069-11724": "Closed",
     "T-00069-11725": "Closed",
-    "T-00069-11726": "Open",
-    "T-00069-11727": "Open",
+    "T-00069-11726": "Closed",
+    "T-00069-11727": "Closed",
     "T-00069-11728": "Closed",
     "T-00069-11729": "Closed",
     "T-00069-11730": "Closed",
@@ -15609,6 +15609,24 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-09-LB-8442A-CC01",
+      "task": "T-00069-11726",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 7:47:54 A"
+    },
+    {
+      "tag": "PS5-09-LB-8442B-CC01",
+      "task": "T-00069-11727",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 7:46:48 A"
+    },
+    {
       "tag": "PS5-09-LB-8442C-CC01",
       "task": "T-00069-11728",
       "system": "PS5-09-03 - HVAC for Generator Building",
@@ -16669,24 +16687,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/3/2026 6:24:24 P"
-    },
-    {
-      "tag": "PS5-09-IES-8313-CD01",
-      "task": "T-00024-3659",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/3/2026 6:22:49 P"
-    },
-    {
-      "tag": "PS5-09-IES-8308A-CD01",
-      "task": "T-00024-3655",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/3/2026 6:21:56 P"
     }
   ]
 }
