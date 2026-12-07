@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-07 08:22:52",
+  "updated": "2026-12-07 10:37:37",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8703,
-  "open": 1676,
-  "today_closed": 0,
+  "closed": 8704,
+  "open": 1675,
+  "today_closed": 1,
   "closed_by_discipline": {
-    "I": 4052,
+    "I": 4053,
     "E": 4214,
     "T": 437
   },
   "open_by_discipline": {
-    "I": 559,
+    "I": 558,
     "E": 469,
     "T": 648
   },
@@ -229,15 +229,22 @@
     {
       "label": "2026-12-07",
       "E": 0,
-      "I": 0,
+      "I": 1,
       "T": 0,
-      "Total": 0
+      "Total": 1
     }
   ],
-  "closed_this_week": 0,
-  "closed_this_month": 221,
-  "today_milestone": [],
-  "today_milestone_total": 0,
+  "closed_this_week": 1,
+  "closed_this_month": 222,
+  "today_milestone": [
+    {
+      "milestone": "Milestone H",
+      "disc": "I",
+      "discipline": "Instrumentation (I)",
+      "count": 1
+    }
+  ],
+  "today_milestone_total": 1,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -291,8 +298,8 @@
       "status": {
         "Closed": 3067,
         "Submitted": 0,
-        "To be completed": 404,
-        "Other": 3
+        "To be completed": 403,
+        "Other": 4
       }
     },
     {
@@ -341,13 +348,13 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3123,
-      "remaining": 141,
+      "closed": 3124,
+      "remaining": 140,
       "pct": 95.7,
       "status": {
-        "Closed": 3123,
+        "Closed": 3124,
         "Submitted": 0,
-        "To be completed": 130,
+        "To be completed": 129,
         "Other": 11
       }
     },
@@ -4247,9 +4254,9 @@
       "sid": "PS5-71-04",
       "name": "PS5-71-04 - CFO Storage Tank",
       "total": 82,
-      "closed": 73,
-      "open": 9,
-      "pct": 89.0,
+      "closed": 74,
+      "open": 8,
+      "pct": 90.2,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 22,
@@ -4258,7 +4265,7 @@
       },
       "closed_by_discipline": {
         "E": 18,
-        "I": 55,
+        "I": 56,
         "T": 0
       }
     },
@@ -9008,7 +9015,7 @@
     "T-00069-5576": "Closed",
     "T-00069-5577": "Closed",
     "T-00069-5578": "Open",
-    "T-00069-5579": "Open",
+    "T-00069-5579": "Closed",
     "T-00069-5580": "Closed",
     "T-00069-5581": "Closed",
     "T-00069-5584": "Open",
@@ -15596,6 +15603,15 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-71-TIT-2301-CJ01",
+      "task": "T-00069-5579",
+      "system": "PS5-71-04 - CFO Storage Tank",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 7:36:06 A"
+    },
+    {
       "tag": "PS5-08-52TK-0931-CC01",
       "task": "T-00621-3150",
       "system": "PS5-08-52b - Process & Security CCTV (Not required for SU)",
@@ -16665,15 +16681,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/3/2026 5:59:13 P"
-    },
-    {
-      "tag": "PS5-09-IES-8302A-CD01",
-      "task": "T-00024-3647",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/3/2026 5:58:20 P"
     }
   ]
 }
