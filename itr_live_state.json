@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-07 13:42:40",
+  "updated": "2026-12-07 13:48:35",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8724,
-  "open": 1655,
-  "today_closed": 21,
+  "closed": 8728,
+  "open": 1651,
+  "today_closed": 25,
   "closed_by_discipline": {
     "I": 4063,
     "E": 4216,
-    "T": 445
+    "T": 449
   },
   "open_by_discipline": {
     "I": 548,
     "E": 467,
-    "T": 640
+    "T": 636
   },
   "daily": [
     {
@@ -230,12 +230,12 @@
       "label": "2026-12-07",
       "E": 2,
       "I": 11,
-      "T": 8,
-      "Total": 21
+      "T": 12,
+      "Total": 25
     }
   ],
-  "closed_this_week": 21,
-  "closed_this_month": 242,
+  "closed_this_week": 25,
+  "closed_this_month": 246,
   "today_milestone": [
     {
       "milestone": "Milestone B",
@@ -1131,9 +1131,9 @@
       "sid": "PS5-08-01b",
       "name": "PS5-08-01b - PAGA (Not required for SU)",
       "total": 134,
-      "closed": 21,
-      "open": 113,
-      "pct": 15.7,
+      "closed": 25,
+      "open": 109,
+      "pct": 18.7,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1143,7 +1143,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 21
+        "T": 25
       }
     },
     {
@@ -14458,8 +14458,8 @@
     "T-00621-2864": "Open",
     "T-00621-2865": "Open",
     "T-00621-2866": "Open",
-    "T-00621-2867": "Open",
-    "T-00621-2868": "Open",
+    "T-00621-2867": "Closed",
+    "T-00621-2868": "Closed",
     "T-00621-2869": "Closed",
     "T-00621-2870": "Closed",
     "T-00621-2871": "Closed",
@@ -14471,8 +14471,8 @@
     "T-00621-2877": "Open",
     "T-00621-2878": "Open",
     "T-00621-2879": "Closed",
-    "T-00621-2880": "Open",
-    "T-00621-2881": "Open",
+    "T-00621-2880": "Closed",
+    "T-00621-2881": "Closed",
     "T-00621-2882": "Closed",
     "T-00621-2883": "Closed",
     "T-00621-2884": "Closed",
@@ -15615,6 +15615,42 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-08-01LS-0418-CR02",
+      "task": "T-00621-2881",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 10:47:30 "
+    },
+    {
+      "tag": "PS5-08-01LS-0411-CR02",
+      "task": "T-00621-2880",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 10:46:17 "
+    },
+    {
+      "tag": "PS5-08-01LS-0318-CR02",
+      "task": "T-00621-2868",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 10:44:34 "
+    },
+    {
+      "tag": "PS5-08-01LS-0310-CR02",
+      "task": "T-00621-2867",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 10:43:31 "
+    },
+    {
       "tag": "PS5-08-01BT-1602-CR02",
       "task": "T-00621-2827",
       "system": "PS5-08-01b - PAGA (Not required for SU)",
@@ -16657,42 +16693,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/4/2026 12:07:39 "
-    },
-    {
-      "tag": "PS5-08-52CM-0138-CX01",
-      "task": "T-00618-0246",
-      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 12:02:23 "
-    },
-    {
-      "tag": "PS5-08-52CM-0931-CA01",
-      "task": "T-00621-3131",
-      "system": "PS5-08-52b - Process & Security CCTV (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 12:01:18 "
-    },
-    {
-      "tag": "PS5-08-85DC-0026-CJ01",
-      "task": "T-00621-3426",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 11:50:13 "
-    },
-    {
-      "tag": "PS5-08-85DC-0019-CJ01",
-      "task": "T-00621-3420",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 11:49:02 "
     }
   ]
 }
