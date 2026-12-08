@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-08 08:20:13",
+  "updated": "2026-12-08 08:23:53",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8744,
-  "open": 1635,
-  "today_closed": 8,
+  "closed": 8745,
+  "open": 1634,
+  "today_closed": 9,
   "closed_by_discipline": {
     "I": 4067,
-    "E": 4225,
+    "E": 4226,
     "T": 452
   },
   "open_by_discipline": {
     "I": 544,
-    "E": 458,
+    "E": 457,
     "T": 633
   },
   "daily": [
@@ -228,23 +228,23 @@
     },
     {
       "label": "2026-12-08",
-      "E": 8,
+      "E": 9,
       "I": 0,
       "T": 0,
-      "Total": 8
+      "Total": 9
     }
   ],
-  "closed_this_week": 41,
-  "closed_this_month": 262,
+  "closed_this_week": 42,
+  "closed_this_month": 263,
   "today_milestone": [
     {
       "milestone": "Milestone D",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 8
+      "count": 9
     }
   ],
-  "today_milestone_total": 8,
+  "today_milestone_total": 9,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -292,12 +292,12 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3474,
-      "closed": 3088,
-      "remaining": 386,
+      "closed": 3089,
+      "remaining": 385,
       "pct": 88.9,
       "status": {
-        "Closed": 3088,
-        "Submitted": 1,
+        "Closed": 3089,
+        "Submitted": 0,
         "To be completed": 382,
         "Other": 3
       }
@@ -354,8 +354,8 @@
       "status": {
         "Closed": 3126,
         "Submitted": 0,
-        "To be completed": 127,
-        "Other": 11
+        "To be completed": 126,
+        "Other": 12
       }
     },
     {
@@ -1537,9 +1537,9 @@
       "sid": "PS5-09-03",
       "name": "PS5-09-03 - HVAC for Generator Building",
       "total": 1004,
-      "closed": 713,
-      "open": 291,
-      "pct": 71.0,
+      "closed": 714,
+      "open": 290,
+      "pct": 71.1,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 380,
@@ -1547,7 +1547,7 @@
         "T": 4
       },
       "closed_by_discipline": {
-        "E": 291,
+        "E": 292,
         "I": 420,
         "T": 2
       }
@@ -12274,7 +12274,7 @@
     "T-00023-9694": "Closed",
     "T-00023-9695": "Closed",
     "T-00023-9696": "Closed",
-    "T-00023-9697": "Open",
+    "T-00023-9697": "Closed",
     "T-00023-9698": "Closed",
     "T-00023-9699": "Closed",
     "T-00023-9700": "Closed",
@@ -15603,6 +15603,15 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-09-AHU-8341-CL02",
+      "task": "T-00023-9697",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/8/2026 5:22:30 A"
+    },
+    {
       "tag": "PS5-09-AHU-8341-CL01",
       "task": "T-00023-9696",
       "system": "PS5-09-03 - HVAC for Generator Building",
@@ -16672,15 +16681,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/4/2026 12:52:59 "
-    },
-    {
-      "tag": "PS5-08-61BT-0001-CN01",
-      "task": "T-00621-3153",
-      "system": "PS5-08-61 - Meteocean",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 12:50:52 "
     }
   ]
 }
