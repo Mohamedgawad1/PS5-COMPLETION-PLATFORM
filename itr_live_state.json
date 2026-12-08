@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-08 11:47:25",
+  "updated": "2026-12-08 12:06:30",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8754,
-  "open": 1625,
-  "today_closed": 18,
+  "closed": 8765,
+  "open": 1614,
+  "today_closed": 29,
   "closed_by_discipline": {
     "I": 4067,
     "E": 4233,
-    "T": 454
+    "T": 465
   },
   "open_by_discipline": {
     "I": 544,
     "E": 450,
-    "T": 631
+    "T": 620
   },
   "daily": [
     {
@@ -230,18 +230,18 @@
       "label": "2026-12-08",
       "E": 16,
       "I": 0,
-      "T": 2,
-      "Total": 18
+      "T": 13,
+      "Total": 29
     }
   ],
-  "closed_this_week": 51,
-  "closed_this_month": 272,
+  "closed_this_week": 62,
+  "closed_this_month": 283,
   "today_milestone": [
     {
       "milestone": "Milestone C",
       "disc": "T",
       "discipline": "Telecom (T)",
-      "count": 2
+      "count": 9
     },
     {
       "milestone": "Milestone D",
@@ -256,7 +256,7 @@
       "count": 2
     }
   ],
-  "today_milestone_total": 18,
+  "today_milestone_total": 25,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -290,13 +290,13 @@
       "label": "Milestone C",
       "raw": "PS5 - Milestone C",
       "total": 958,
-      "closed": 663,
-      "remaining": 295,
-      "pct": 69.2,
+      "closed": 670,
+      "remaining": 288,
+      "pct": 69.9,
       "status": {
-        "Closed": 663,
+        "Closed": 670,
         "Submitted": 0,
-        "To be completed": 295,
+        "To be completed": 288,
         "Other": 0
       }
     },
@@ -1131,9 +1131,9 @@
       "sid": "PS5-08-01b",
       "name": "PS5-08-01b - PAGA (Not required for SU)",
       "total": 134,
-      "closed": 28,
-      "open": 106,
-      "pct": 20.9,
+      "closed": 31,
+      "open": 103,
+      "pct": 23.1,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1143,7 +1143,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 28
+        "T": 31
       }
     },
     {
@@ -1207,10 +1207,10 @@
       "sid": "PS5-08-13",
       "name": "PS5-08-13 - Safety Data Network (SII SP3 SAF)",
       "total": 13,
-      "closed": 0,
-      "open": 13,
-      "pct": 0.0,
-      "status": "OPEN",
+      "closed": 1,
+      "open": 12,
+      "pct": 7.7,
+      "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
         "I": 0,
@@ -1219,7 +1219,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 0
+        "T": 1
       }
     },
     {
@@ -1302,10 +1302,10 @@
       "sid": "PS5-08-36",
       "name": "PS5-08-36 - Pipeline FO Cable & EPRS",
       "total": 2,
-      "closed": 0,
-      "open": 2,
-      "pct": 0.0,
-      "status": "OPEN",
+      "closed": 2,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 0,
         "I": 0,
@@ -1314,7 +1314,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 0
+        "T": 2
       }
     },
     {
@@ -1397,9 +1397,9 @@
       "sid": "PS5-08-71",
       "name": "PS5-08-71 - Structured Cabling (CAT6)",
       "total": 250,
-      "closed": 12,
-      "open": 238,
-      "pct": 4.8,
+      "closed": 14,
+      "open": 236,
+      "pct": 5.6,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1409,16 +1409,16 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 12
+        "T": 14
       }
     },
     {
       "sid": "PS5-08-72",
       "name": "PS5-08-72 - Structured Cabling (FO)",
       "total": 6,
-      "closed": 1,
-      "open": 5,
-      "pct": 16.7,
+      "closed": 3,
+      "open": 3,
+      "pct": 50.0,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1428,7 +1428,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 1
+        "T": 3
       }
     },
     {
@@ -1454,9 +1454,9 @@
       "sid": "PS5-08-85a",
       "name": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
       "total": 92,
-      "closed": 63,
-      "open": 29,
-      "pct": 68.5,
+      "closed": 64,
+      "open": 28,
+      "pct": 69.6,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1466,7 +1466,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 63
+        "T": 64
       }
     },
     {
@@ -14351,8 +14351,8 @@
     "T-00608-1059": "Closed",
     "T-00087-0528": "Closed",
     "T-00618-0217": "Open",
-    "T-00618-0218": "Open",
-    "T-00618-0219": "Open",
+    "T-00618-0218": "Closed",
+    "T-00618-0219": "Closed",
     "T-00618-0220": "Closed",
     "T-00618-0221": "Closed",
     "T-00618-0222": "Closed",
@@ -14372,8 +14372,8 @@
     "T-00618-0236": "Closed",
     "T-00618-0237": "Closed",
     "T-00618-0238": "Closed",
-    "T-00618-0239": "Open",
-    "T-00618-0240": "Open",
+    "T-00618-0239": "Closed",
+    "T-00618-0240": "Closed",
     "T-00618-0241": "Closed",
     "T-00618-0242": "Closed",
     "T-00618-0243": "Closed",
@@ -14403,8 +14403,8 @@
     "T-00621-2809": "Closed",
     "T-00621-2810": "Closed",
     "T-00621-2811": "Open",
-    "T-00621-2812": "Open",
-    "T-00621-2813": "Open",
+    "T-00621-2812": "Closed",
+    "T-00621-2813": "Closed",
     "T-00621-2814": "Open",
     "T-00621-2815": "Open",
     "T-00621-2816": "Open",
@@ -14606,7 +14606,7 @@
     "T-00621-3012": "Closed",
     "T-00621-3013": "Closed",
     "T-00621-3014": "Closed",
-    "T-00621-3015": "Open",
+    "T-00621-3015": "Closed",
     "T-00621-3016": "Closed",
     "T-00621-3017": "Closed",
     "T-00621-3018": "Closed",
@@ -14662,7 +14662,7 @@
     "T-00621-3068": "Open",
     "T-00621-3069": "Open",
     "T-00621-3070": "Open",
-    "T-00621-3071": "Open",
+    "T-00621-3071": "Closed",
     "T-00621-3072": "Open",
     "T-00621-3073": "Open",
     "T-00621-3074": "Open",
@@ -14870,8 +14870,8 @@
     "T-00621-3276": "Open",
     "T-00621-3277": "Open",
     "T-00621-3278": "Open",
-    "T-00621-3279": "Open",
-    "T-00621-3280": "Open",
+    "T-00621-3279": "Closed",
+    "T-00621-3280": "Closed",
     "T-00621-3281": "Closed",
     "T-00621-3282": "Closed",
     "T-00621-3283": "Closed",
@@ -14914,7 +14914,7 @@
     "T-00621-3320": "Open",
     "T-00621-3321": "Open",
     "T-00621-3322": "Open",
-    "T-00621-3323": "Open",
+    "T-00621-3323": "Closed",
     "T-00621-3324": "Closed",
     "T-00621-3325": "Closed",
     "T-00621-3326": "Closed",
@@ -15614,6 +15614,105 @@
     "T-00618-0371": "Open"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-08-85BR-1901-CC01",
+      "task": "T-00621-3323",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/8/2026 9:04:57 A"
+    },
+    {
+      "tag": "PS5-08-71SK-1903A-CA01",
+      "task": "T-00621-3280",
+      "system": "PS5-08-71 - Structured Cabling (CAT6)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/8/2026 9:03:37 A"
+    },
+    {
+      "tag": "PS5-08-71SK-1901-CA01",
+      "task": "T-00621-3279",
+      "system": "PS5-08-71 - Structured Cabling (CAT6)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/8/2026 9:02:21 A"
+    },
+    {
+      "tag": "PS5-08-13CB-1201-CJ01",
+      "task": "T-00621-3071",
+      "system": "PS5-08-13 - Safety Data Network (SII SP3 SAF)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/8/2026 9:01:09 A"
+    },
+    {
+      "tag": "PS5-08-01OC-0001-CN02",
+      "task": "T-00621-3015",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/8/2026 8:59:50 A"
+    },
+    {
+      "tag": "PS5-08-01BT-1203-CJ02",
+      "task": "T-00621-2813",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/8/2026 8:58:27 A"
+    },
+    {
+      "tag": "PS5-08-01BT-1203-CJ01",
+      "task": "T-00621-2812",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/8/2026 8:56:32 A"
+    },
+    {
+      "tag": "PS5-08-36SP-0102-CX02",
+      "task": "T-00618-0240",
+      "system": "PS5-08-36 - Pipeline FO Cable & EPRS",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/8/2026 8:54:58 A"
+    },
+    {
+      "tag": "PS5-08-36SP-0101-CX02",
+      "task": "T-00618-0239",
+      "system": "PS5-08-36 - Pipeline FO Cable & EPRS",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/8/2026 8:53:55 A"
+    },
+    {
+      "tag": "PS5-08-11CB-1601-CX01",
+      "task": "T-00618-0219",
+      "system": "PS5-08-72 - Structured Cabling (FO)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/8/2026 8:52:59 A"
+    },
+    {
+      "tag": "PS5-08-11CB-1501-CX01",
+      "task": "T-00618-0218",
+      "system": "PS5-08-72 - Structured Cabling (FO)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/8/2026 8:51:48 A"
+    },
     {
       "tag": "PS5-08-71SK-1903A-CA01",
       "task": "T-00624-0939",
@@ -16594,105 +16693,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/5/2026 5:19:43 A"
-    },
-    {
-      "tag": "PS5-09-BI-8321B-A-CU01",
-      "task": "T-00069-11642",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 5:18:44 A"
-    },
-    {
-      "tag": "PS5-09-LB-8321B-A-CC01",
-      "task": "T-00069-11716",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 5:16:37 A"
-    },
-    {
-      "tag": "PS5-09-LB-8321A-B-CC01",
-      "task": "T-00069-11715",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 5:15:38 A"
-    },
-    {
-      "tag": "PS5-09-LB-8321A-A-CC01",
-      "task": "T-00069-11714",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 5:14:43 A"
-    },
-    {
-      "tag": "PS5-09-LB-8331B-A-CC01",
-      "task": "T-00069-11720",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 5:13:47 A"
-    },
-    {
-      "tag": "PS5-09-LB-8311A-A-CC01",
-      "task": "T-00069-11710",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 5:12:53 A"
-    },
-    {
-      "tag": "PS5-09-LB-8331B-B-CC01",
-      "task": "T-00069-11721",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 5:12:02 A"
-    },
-    {
-      "tag": "PS5-09-LB-8341A-A-CC01",
-      "task": "T-00069-11722",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 5:10:58 A"
-    },
-    {
-      "tag": "PS5-03-RMAC-1409-CJ01",
-      "task": "T-00069-9408",
-      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 7:11:45 P"
-    },
-    {
-      "tag": "PS5-03-RMAC-1411-CJ01",
-      "task": "T-00069-4541",
-      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 7:09:23 P"
-    },
-    {
-      "tag": "PS5-03-RMAC-1410-CJ01",
-      "task": "T-00069-4540",
-      "system": "PS5-03-14 - FZ-14 - Power Generation Building - Switchgear Room",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 7:06:25 P"
     }
   ]
 }
