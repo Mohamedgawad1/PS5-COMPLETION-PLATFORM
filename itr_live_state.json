@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-07 19:56:30",
+  "updated": "2026-12-08 07:41:10",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,27 +9,20 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8735,
-  "open": 1644,
-  "today_closed": 32,
+  "closed": 8736,
+  "open": 1643,
+  "today_closed": 0,
   "closed_by_discipline": {
     "I": 4067,
-    "E": 4216,
+    "E": 4217,
     "T": 452
   },
   "open_by_discipline": {
     "I": 544,
-    "E": 467,
+    "E": 466,
     "T": 633
   },
   "daily": [
-    {
-      "label": "2026-11-08",
-      "E": 32,
-      "I": 3,
-      "T": 0,
-      "Total": 35
-    },
     {
       "label": "2026-11-09",
       "E": 16,
@@ -228,35 +221,23 @@
     },
     {
       "label": "2026-12-07",
-      "E": 2,
+      "E": 3,
       "I": 15,
       "T": 15,
-      "Total": 32
-    }
-  ],
-  "closed_this_week": 32,
-  "closed_this_month": 253,
-  "today_milestone": [
-    {
-      "milestone": "Milestone B",
-      "disc": "E",
-      "discipline": "Electrical (E)",
-      "count": 2
+      "Total": 33
     },
     {
-      "milestone": "Milestone D",
-      "disc": "I",
-      "discipline": "Instrumentation (I)",
-      "count": 12
-    },
-    {
-      "milestone": "Milestone H",
-      "disc": "I",
-      "discipline": "Instrumentation (I)",
-      "count": 3
+      "label": "2026-12-08",
+      "E": 0,
+      "I": 0,
+      "T": 0,
+      "Total": 0
     }
   ],
-  "today_milestone_total": 17,
+  "closed_this_week": 33,
+  "closed_this_month": 254,
+  "today_milestone": [],
+  "today_milestone_total": 0,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -304,13 +285,13 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3474,
-      "closed": 3079,
-      "remaining": 395,
-      "pct": 88.6,
+      "closed": 3080,
+      "remaining": 394,
+      "pct": 88.7,
       "status": {
-        "Closed": 3079,
+        "Closed": 3080,
         "Submitted": 0,
-        "To be completed": 392,
+        "To be completed": 391,
         "Other": 3
       }
     },
@@ -1549,9 +1530,9 @@
       "sid": "PS5-09-03",
       "name": "PS5-09-03 - HVAC for Generator Building",
       "total": 1004,
-      "closed": 704,
-      "open": 300,
-      "pct": 70.1,
+      "closed": 705,
+      "open": 299,
+      "pct": 70.2,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 380,
@@ -1559,7 +1540,7 @@
         "T": 4
       },
       "closed_by_discipline": {
-        "E": 282,
+        "E": 283,
         "I": 420,
         "T": 2
       }
@@ -12396,7 +12377,7 @@
     "T-00024-3658": "Open",
     "T-00024-3659": "Closed",
     "T-00024-3660": "Closed",
-    "T-00024-3661": "Open",
+    "T-00024-3661": "Closed",
     "T-00024-3662": "Closed",
     "T-00024-3663": "Closed",
     "T-00024-3664": "Open",
@@ -15615,6 +15596,15 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-09-IES-8315-CD01",
+      "task": "T-00024-3661",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/7/2026 6:45:49 P"
+    },
+    {
       "tag": "PS5-71-LIT-4202-CJ01",
       "task": "T-00069-5511",
       "system": "PS5-71-12 - CFO Service Tank",
@@ -16684,15 +16674,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/4/2026 12:23:17 "
-    },
-    {
-      "tag": "PS5-08-12BT-0103-CA01",
-      "task": "T-00621-3063",
-      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/4/2026 12:21:24 "
     }
   ]
 }
