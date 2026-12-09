@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-09 13:45:44",
+  "updated": "2026-12-09 13:49:04",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8772,
-  "open": 1607,
-  "today_closed": 0,
+  "closed": 8773,
+  "open": 1606,
+  "today_closed": 1,
   "closed_by_discipline": {
     "I": 4067,
     "E": 4240,
-    "T": 465
+    "T": 466
   },
   "open_by_discipline": {
     "I": 544,
     "E": 443,
-    "T": 620
+    "T": 619
   },
   "daily": [
     {
@@ -230,12 +230,12 @@
       "label": "2026-12-09",
       "E": 0,
       "I": 0,
-      "T": 0,
-      "Total": 0
+      "T": 1,
+      "Total": 1
     }
   ],
-  "closed_this_week": 69,
-  "closed_this_month": 290,
+  "closed_this_week": 70,
+  "closed_this_month": 291,
   "today_milestone": [],
   "today_milestone_total": 0,
   "milestone_summary": [
@@ -1435,9 +1435,9 @@
       "sid": "PS5-08-85a",
       "name": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
       "total": 92,
-      "closed": 64,
-      "open": 28,
-      "pct": 69.6,
+      "closed": 65,
+      "open": 27,
+      "pct": 70.7,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1447,7 +1447,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 64
+        "T": 65
       }
     },
     {
@@ -14966,7 +14966,7 @@
     "T-00621-3391": "Closed",
     "T-00621-3392": "Closed",
     "T-00621-3393": "Closed",
-    "T-00621-3394": "Open",
+    "T-00621-3394": "Closed",
     "T-00621-3395": "Open",
     "T-00621-3396": "Open",
     "T-00621-3397": "Open",
@@ -15595,6 +15595,15 @@
     "T-00618-0371": "Open"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-08-85BT-1907-CJ01",
+      "task": "T-00621-3394",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/9/2026 10:46:08 "
+    },
     {
       "tag": "PS5-09-IES-8401B-CD01",
       "task": "T-00024-3672",
@@ -16665,15 +16674,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/5/2026 6:47:36 A"
-    },
-    {
-      "tag": "PS5-09-AHU-8311B-CL02",
-      "task": "T-00023-9687",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 6:46:35 A"
     }
   ]
 }
