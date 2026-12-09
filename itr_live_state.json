@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-09 16:15:24",
+  "updated": "2026-12-09 16:21:41",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8784,
-  "open": 1595,
-  "today_closed": 12,
+  "closed": 8786,
+  "open": 1593,
+  "today_closed": 14,
   "closed_by_discipline": {
-    "I": 4067,
+    "I": 4069,
     "E": 4240,
     "T": 477
   },
   "open_by_discipline": {
-    "I": 544,
+    "I": 542,
     "E": 443,
     "T": 608
   },
@@ -229,15 +229,22 @@
     {
       "label": "2026-12-09",
       "E": 0,
-      "I": 0,
+      "I": 2,
       "T": 12,
-      "Total": 12
+      "Total": 14
     }
   ],
-  "closed_this_week": 81,
-  "closed_this_month": 302,
-  "today_milestone": [],
-  "today_milestone_total": 0,
+  "closed_this_week": 83,
+  "closed_this_month": 304,
+  "today_milestone": [
+    {
+      "milestone": "Milestone H",
+      "disc": "I",
+      "discipline": "Instrumentation (I)",
+      "count": 2
+    }
+  ],
+  "today_milestone_total": 2,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -341,14 +348,14 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3128,
-      "remaining": 136,
-      "pct": 95.8,
+      "closed": 3130,
+      "remaining": 134,
+      "pct": 95.9,
       "status": {
-        "Closed": 3128,
+        "Closed": 3130,
         "Submitted": 2,
         "To be completed": 124,
-        "Other": 10
+        "Other": 8
       }
     },
     {
@@ -4361,9 +4368,9 @@
       "sid": "PS5-71-12",
       "name": "PS5-71-12 - CFO Service Tank",
       "total": 95,
-      "closed": 83,
-      "open": 12,
-      "pct": 87.4,
+      "closed": 85,
+      "open": 10,
+      "pct": 89.5,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 24,
@@ -4372,7 +4379,7 @@
       },
       "closed_by_discipline": {
         "E": 19,
-        "I": 64,
+        "I": 66,
         "T": 0
       }
     },
@@ -7700,7 +7707,7 @@
     "T-00284-0089": "Closed",
     "T-00284-0090": "Closed",
     "T-00067-2073": "Closed",
-    "T-00067-2074": "Open",
+    "T-00067-2074": "Closed",
     "T-00067-2075": "Closed",
     "T-00067-2076": "Closed",
     "T-00067-2077": "Closed",
@@ -7714,7 +7721,7 @@
     "T-00067-2085": "Closed",
     "T-00067-2086": "Closed",
     "T-00067-2087": "Closed",
-    "T-00067-2088": "Open",
+    "T-00067-2088": "Closed",
     "T-00067-2089": "Closed",
     "T-00067-2090": "Closed",
     "T-00067-2091": "Closed",
@@ -15596,6 +15603,24 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-71-LIT-4202",
+      "task": "T-00067-2074",
+      "system": "PS5-71-12 - CFO Service Tank",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/9/2026 1:18:14 P"
+    },
+    {
+      "tag": "PS5-71-LIT-4201",
+      "task": "T-00067-2088",
+      "system": "PS5-71-12 - CFO Service Tank",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/9/2026 1:15:15 P"
+    },
+    {
       "tag": "PS5-82-MGV-0002-CC01",
       "task": "T-00621-3502",
       "system": "PS5-08-85b - Access Control, POB & e-Mustering (Not required for SU)",
@@ -16656,24 +16681,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/5/2026 8:28:49 A"
-    },
-    {
-      "tag": "PS5-08-85BT-0004-CJ01",
-      "task": "T-00621-3328",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 8:26:49 A"
-    },
-    {
-      "tag": "PS5-08-85BT-0001-CJ01",
-      "task": "T-00621-3325",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 8:25:48 A"
     }
   ]
 }
