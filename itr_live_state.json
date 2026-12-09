@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-09 13:54:17",
+  "updated": "2026-12-09 14:11:31",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8777,
-  "open": 1602,
-  "today_closed": 5,
+  "closed": 8784,
+  "open": 1595,
+  "today_closed": 12,
   "closed_by_discipline": {
     "I": 4067,
     "E": 4240,
-    "T": 470
+    "T": 477
   },
   "open_by_discipline": {
     "I": 544,
     "E": 443,
-    "T": 615
+    "T": 608
   },
   "daily": [
     {
@@ -230,12 +230,12 @@
       "label": "2026-12-09",
       "E": 0,
       "I": 0,
-      "T": 5,
-      "Total": 5
+      "T": 12,
+      "Total": 12
     }
   ],
-  "closed_this_week": 74,
-  "closed_this_month": 295,
+  "closed_this_week": 81,
+  "closed_this_month": 302,
   "today_milestone": [],
   "today_milestone_total": 0,
   "milestone_summary": [
@@ -1435,9 +1435,9 @@
       "sid": "PS5-08-85a",
       "name": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
       "total": 92,
-      "closed": 68,
-      "open": 24,
-      "pct": 73.9,
+      "closed": 74,
+      "open": 18,
+      "pct": 80.4,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1447,16 +1447,16 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 68
+        "T": 74
       }
     },
     {
       "sid": "PS5-08-85b",
       "name": "PS5-08-85b - Access Control, POB & e-Mustering (Not required for SU)",
       "total": 157,
-      "closed": 25,
-      "open": 132,
-      "pct": 15.9,
+      "closed": 26,
+      "open": 131,
+      "pct": 16.6,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 6,
@@ -1466,7 +1466,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 25
+        "T": 26
       }
     },
     {
@@ -14994,13 +14994,13 @@
     "T-00621-3419": "Closed",
     "T-00621-3420": "Closed",
     "T-00621-3421": "Closed",
-    "T-00621-3422": "Open",
-    "T-00621-3423": "Open",
-    "T-00621-3424": "Open",
-    "T-00621-3425": "Open",
+    "T-00621-3422": "Closed",
+    "T-00621-3423": "Closed",
+    "T-00621-3424": "Closed",
+    "T-00621-3425": "Closed",
     "T-00621-3426": "Closed",
-    "T-00621-3427": "Open",
-    "T-00621-3428": "Open",
+    "T-00621-3427": "Closed",
+    "T-00621-3428": "Closed",
     "T-00621-3429": "Open",
     "T-00621-3430": "Open",
     "T-00621-3431": "Open",
@@ -15074,7 +15074,7 @@
     "T-00621-3499": "Open",
     "T-00621-3500": "Open",
     "T-00621-3501": "Open",
-    "T-00621-3502": "Open",
+    "T-00621-3502": "Closed",
     "T-00621-3503": "Open",
     "T-00624-0767": "Open",
     "T-00624-0768": "Open",
@@ -15595,6 +15595,69 @@
     "T-00618-0371": "Open"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-82-MGV-0002-CC01",
+      "task": "T-00621-3502",
+      "system": "PS5-08-85b - Access Control, POB & e-Mustering (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/9/2026 11:01:42 "
+    },
+    {
+      "tag": "PS5-08-85DC-0028-CJ01",
+      "task": "T-00621-3428",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/9/2026 11:00:41 "
+    },
+    {
+      "tag": "PS5-08-85DC-0027-CJ01",
+      "task": "T-00621-3427",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/9/2026 10:59:33 "
+    },
+    {
+      "tag": "PS5-08-85DC-0025-CJ01",
+      "task": "T-00621-3425",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/9/2026 10:58:27 "
+    },
+    {
+      "tag": "PS5-08-85DC-0024-CJ01",
+      "task": "T-00621-3424",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/9/2026 10:57:16 "
+    },
+    {
+      "tag": "PS5-08-85DC-0023-CJ01",
+      "task": "T-00621-3423",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/9/2026 10:56:02 "
+    },
+    {
+      "tag": "PS5-08-85DC-0022-CJ01",
+      "task": "T-00621-3422",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/9/2026 10:54:46 "
+    },
     {
       "tag": "PS5-08-85DC-0021-CJ01",
       "task": "T-00621-3421",
@@ -16611,69 +16674,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/5/2026 8:25:48 A"
-    },
-    {
-      "tag": "PS5-08-85BT-0006-CJ01",
-      "task": "T-00621-3330",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 8:24:39 A"
-    },
-    {
-      "tag": "PS5-08-61BT-0901-CC01",
-      "task": "T-00621-3155",
-      "system": "PS5-08-61 - Meteocean",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 8:24:04 A"
-    },
-    {
-      "tag": "PS5-08-85BT-0008-CJ01",
-      "task": "T-00621-3332",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 8:20:57 A"
-    },
-    {
-      "tag": "PS5-08-85BT-0009-CJ01",
-      "task": "T-00621-3333",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 8:19:09 A"
-    },
-    {
-      "tag": "PS5-08-85BT-0012-CJ01",
-      "task": "T-00621-3336",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 8:16:47 A"
-    },
-    {
-      "tag": "PS5-08-85BT-0014-CJ01",
-      "task": "T-00621-3338",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 8:14:24 A"
-    },
-    {
-      "tag": "PS5-08-85BT-0016-CJ01",
-      "task": "T-00621-3340",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/5/2026 8:12:15 A"
     }
   ]
 }
