@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-10 15:40:33",
+  "updated": "2026-12-10 15:50:04",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8808,
-  "open": 1571,
-  "today_closed": 11,
+  "closed": 8809,
+  "open": 1570,
+  "today_closed": 12,
   "closed_by_discipline": {
     "I": 4069,
-    "E": 4262,
+    "E": 4263,
     "T": 477
   },
   "open_by_discipline": {
     "I": 542,
-    "E": 421,
+    "E": 420,
     "T": 608
   },
   "daily": [
@@ -228,20 +228,20 @@
     },
     {
       "label": "2026-12-10",
-      "E": 11,
+      "E": 12,
       "I": 0,
       "T": 0,
-      "Total": 11
+      "Total": 12
     }
   ],
-  "closed_this_week": 105,
-  "closed_this_month": 326,
+  "closed_this_week": 106,
+  "closed_this_month": 327,
   "today_milestone": [
     {
       "milestone": "Milestone A",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 9
+      "count": 10
     },
     {
       "milestone": "Milestone B",
@@ -256,20 +256,20 @@
       "count": 1
     }
   ],
-  "today_milestone_total": 11,
+  "today_milestone_total": 12,
   "milestone_summary": [
     {
       "label": "Milestone A",
       "raw": "PS5 - Milestone A",
       "total": 273,
-      "closed": 256,
-      "remaining": 17,
-      "pct": 93.8,
+      "closed": 257,
+      "remaining": 16,
+      "pct": 94.1,
       "status": {
-        "Closed": 256,
+        "Closed": 257,
         "Submitted": 1,
         "To be completed": 14,
-        "Other": 2
+        "Other": 1
       }
     },
     {
@@ -4114,9 +4114,9 @@
       "sid": "PS5-63-01",
       "name": "PS5-63-01 - Electrical Earthing",
       "total": 68,
-      "closed": 51,
-      "open": 17,
-      "pct": 75.0,
+      "closed": 52,
+      "open": 16,
+      "pct": 76.5,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 68,
@@ -4124,7 +4124,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 51,
+        "E": 52,
         "I": 0,
         "T": 0
       }
@@ -10883,7 +10883,7 @@
     "T-00247-0164": "Closed",
     "T-00247-0165": "Closed",
     "T-00247-0166": "Closed",
-    "T-00248-0052": "Open",
+    "T-00248-0052": "Closed",
     "T-00248-0053": "Open",
     "T-00248-0054": "Open",
     "T-00248-0055": "Open",
@@ -15615,6 +15615,15 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5 - RECEIVER AND LAUNCHER AREA_Lightning",
+      "task": "T-00248-0052",
+      "system": "PS5-63-01 - Electrical Earthing",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 12:38:59"
+    },
+    {
       "tag": "PS5-84-OB-0007_Lightning",
       "task": "T-00248-0061",
       "system": "PS5-63-01 - Electrical Earthing",
@@ -16684,15 +16693,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/6/2026 7:54:40 A"
-    },
-    {
-      "tag": "PS5-71-BE-0001B-CL06",
-      "task": "T-00023-11267",
-      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 7:53:46 A"
     }
   ]
 }
