@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-10 17:17:36",
+  "updated": "2026-12-10 17:22:08",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8809,
-  "open": 1570,
-  "today_closed": 12,
+  "closed": 8810,
+  "open": 1569,
+  "today_closed": 13,
   "closed_by_discipline": {
     "I": 4069,
     "E": 4263,
-    "T": 477
+    "T": 478
   },
   "open_by_discipline": {
     "I": 542,
     "E": 420,
-    "T": 608
+    "T": 607
   },
   "daily": [
     {
@@ -230,12 +230,12 @@
       "label": "2026-12-10",
       "E": 12,
       "I": 0,
-      "T": 0,
-      "Total": 12
+      "T": 1,
+      "Total": 13
     }
   ],
-  "closed_this_week": 106,
-  "closed_this_month": 327,
+  "closed_this_week": 107,
+  "closed_this_month": 328,
   "today_milestone": [
     {
       "milestone": "Milestone A",
@@ -250,13 +250,19 @@
       "count": 1
     },
     {
+      "milestone": "Milestone C",
+      "disc": "T",
+      "discipline": "Telecom (T)",
+      "count": 1
+    },
+    {
       "milestone": "Milestone D",
       "disc": "E",
       "discipline": "Electrical (E)",
       "count": 1
     }
   ],
-  "today_milestone_total": 12,
+  "today_milestone_total": 13,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -282,22 +288,22 @@
       "status": {
         "Closed": 1694,
         "Submitted": 0,
-        "To be completed": 39,
-        "Other": 0
+        "To be completed": 38,
+        "Other": 1
       }
     },
     {
       "label": "Milestone C",
       "raw": "PS5 - Milestone C",
       "total": 958,
-      "closed": 670,
-      "remaining": 288,
-      "pct": 69.9,
+      "closed": 671,
+      "remaining": 287,
+      "pct": 70.0,
       "status": {
-        "Closed": 670,
+        "Closed": 671,
         "Submitted": 1,
         "To be completed": 286,
-        "Other": 1
+        "Other": 0
       }
     },
     {
@@ -1188,9 +1194,9 @@
       "sid": "PS5-08-12",
       "name": "PS5-08-12 - Corporate Wireless LAN (SIE)",
       "total": 34,
-      "closed": 13,
-      "open": 21,
-      "pct": 38.2,
+      "closed": 14,
+      "open": 20,
+      "pct": 41.2,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1200,7 +1206,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 13
+        "T": 14
       }
     },
     {
@@ -15107,7 +15113,7 @@
     "T-00624-0776": "Open",
     "T-00624-0777": "Open",
     "T-00624-0778": "Open",
-    "T-00624-0779": "Open",
+    "T-00624-0779": "Closed",
     "T-00624-0780": "Closed",
     "T-00624-0781": "Closed",
     "T-00624-0782": "Open",
@@ -15614,6 +15620,15 @@
     "T-00618-0371": "Open"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-08-12BT-0003-CA01",
+      "task": "T-00624-0779",
+      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:18:05 "
+    },
     {
       "tag": "PS5 - RECEIVER AND LAUNCHER AREA_Lightning",
       "task": "T-00248-0052",
@@ -16684,15 +16699,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/6/2026 7:55:58 A"
-    },
-    {
-      "tag": "PS5-71-BE-0001B-CL07",
-      "task": "T-00023-11268",
-      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 7:54:40 A"
     }
   ]
 }
