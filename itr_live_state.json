@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-10 18:05:36",
+  "updated": "2026-12-10 18:08:57",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8821,
-  "open": 1558,
-  "today_closed": 24,
+  "closed": 8823,
+  "open": 1556,
+  "today_closed": 26,
   "closed_by_discipline": {
     "I": 4069,
-    "E": 4269,
+    "E": 4271,
     "T": 483
   },
   "open_by_discipline": {
     "I": 542,
-    "E": 414,
+    "E": 412,
     "T": 602
   },
   "daily": [
@@ -228,14 +228,14 @@
     },
     {
       "label": "2026-12-10",
-      "E": 18,
+      "E": 20,
       "I": 0,
       "T": 6,
-      "Total": 24
+      "Total": 26
     }
   ],
-  "closed_this_week": 118,
-  "closed_this_month": 339,
+  "closed_this_week": 120,
+  "closed_this_month": 341,
   "today_milestone": [
     {
       "milestone": "Milestone A",
@@ -247,7 +247,7 @@
       "milestone": "Milestone B",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 7
+      "count": 9
     },
     {
       "milestone": "Milestone B",
@@ -268,7 +268,7 @@
       "count": 1
     }
   ],
-  "today_milestone_total": 21,
+  "today_milestone_total": 23,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -288,14 +288,14 @@
       "label": "Milestone B",
       "raw": "PS5 - Milestone B",
       "total": 1733,
-      "closed": 1702,
-      "remaining": 31,
-      "pct": 98.2,
+      "closed": 1704,
+      "remaining": 29,
+      "pct": 98.3,
       "status": {
-        "Closed": 1702,
+        "Closed": 1704,
         "Submitted": 0,
-        "To be completed": 30,
-        "Other": 1
+        "To be completed": 29,
+        "Other": 0
       }
     },
     {
@@ -3974,9 +3974,9 @@
       "sid": "PS5-62-11",
       "name": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
       "total": 19,
-      "closed": 11,
-      "open": 8,
-      "pct": 57.9,
+      "closed": 13,
+      "open": 6,
+      "pct": 68.4,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 19,
@@ -3984,7 +3984,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 11,
+        "E": 13,
         "I": 0,
         "T": 0
       }
@@ -13297,7 +13297,7 @@
     "T-00031-1343": "Closed",
     "T-00031-1344": "Closed",
     "T-00031-1345": "Closed",
-    "T-00031-1346": "Open",
+    "T-00031-1346": "Closed",
     "T-00031-1347": "Open",
     "T-00031-1348": "Open",
     "T-00031-1349": "Closed",
@@ -13451,7 +13451,7 @@
     "T-00240-1343": "Closed",
     "T-00240-1344": "Closed",
     "T-00240-1345": "Closed",
-    "T-00240-1346": "Open",
+    "T-00240-1346": "Closed",
     "T-00240-1347": "Open",
     "T-00240-1348": "Open",
     "T-00240-1349": "Closed",
@@ -15628,6 +15628,24 @@
   "recent_closed": [
     {
       "tag": "",
+      "task": "T-00031-1346",
+      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 3:08:03 "
+    },
+    {
+      "tag": "",
+      "task": "T-00240-1346",
+      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 3:05:24 "
+    },
+    {
+      "tag": "",
       "task": "T-00240-1291",
       "system": "PS5-62-07 - CRO Generator Electrical Building Emergency Lighting DB  - PS5-05-IG-0026",
       "loop": "",
@@ -16687,24 +16705,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/7/2026 7:36:06 A"
-    },
-    {
-      "tag": "PS5-08-52TK-0931-CC01",
-      "task": "T-00621-3150",
-      "system": "PS5-08-52b - Process & Security CCTV (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 1:49:45 P"
-    },
-    {
-      "tag": "PS5-08-23AN-1901-CV01",
-      "task": "T-00621-3085",
-      "system": "PS5-08-23 - VHF Trunk Radio System",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 1:44:58 P"
     }
   ]
 }
