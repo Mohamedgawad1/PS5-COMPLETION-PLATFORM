@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-10 17:25:51",
+  "updated": "2026-12-10 17:31:54",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8813,
-  "open": 1566,
-  "today_closed": 16,
+  "closed": 8815,
+  "open": 1564,
+  "today_closed": 18,
   "closed_by_discipline": {
     "I": 4069,
     "E": 4263,
-    "T": 481
+    "T": 483
   },
   "open_by_discipline": {
     "I": 542,
     "E": 420,
-    "T": 604
+    "T": 602
   },
   "daily": [
     {
@@ -230,12 +230,12 @@
       "label": "2026-12-10",
       "E": 12,
       "I": 0,
-      "T": 4,
-      "Total": 16
+      "T": 6,
+      "Total": 18
     }
   ],
-  "closed_this_week": 110,
-  "closed_this_month": 331,
+  "closed_this_week": 112,
+  "closed_this_month": 333,
   "today_milestone": [
     {
       "milestone": "Milestone A",
@@ -1143,9 +1143,9 @@
       "sid": "PS5-08-01b",
       "name": "PS5-08-01b - PAGA (Not required for SU)",
       "total": 134,
-      "closed": 32,
-      "open": 102,
-      "pct": 23.9,
+      "closed": 34,
+      "open": 100,
+      "pct": 25.4,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1155,7 +1155,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 32
+        "T": 34
       }
     },
     {
@@ -14481,7 +14481,7 @@
     "T-00621-2875": "Open",
     "T-00621-2876": "Open",
     "T-00621-2877": "Open",
-    "T-00621-2878": "Open",
+    "T-00621-2878": "Closed",
     "T-00621-2879": "Closed",
     "T-00621-2880": "Closed",
     "T-00621-2881": "Closed",
@@ -14560,7 +14560,7 @@
     "T-00621-2954": "Open",
     "T-00621-2955": "Open",
     "T-00621-2956": "Open",
-    "T-00621-2957": "Open",
+    "T-00621-2957": "Closed",
     "T-00621-2958": "Open",
     "T-00621-2959": "Open",
     "T-00621-2960": "Open",
@@ -15627,6 +15627,24 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-08-01LS-0720-CR01",
+      "task": "T-00621-2957",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:26:43 "
+    },
+    {
+      "tag": "PS5-08-01LS-0410-CR01",
+      "task": "T-00621-2878",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:25:36 "
+    },
+    {
       "tag": "PS5-08-01BT-1601-CR01",
       "task": "T-00621-2824",
       "system": "PS5-08-01b - PAGA (Not required for SU)",
@@ -16687,24 +16705,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/6/2026 1:28:49 P"
-    },
-    {
-      "tag": "PS5-08-12BT-1903-CX01",
-      "task": "T-00618-0228",
-      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 1:26:50 P"
-    },
-    {
-      "tag": "",
-      "task": "T-00031-1379",
-      "system": "PS5-62-02 - Lighting Control Panel - PS5-62-IE-0002",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 10:59:42 "
     }
   ]
 }
