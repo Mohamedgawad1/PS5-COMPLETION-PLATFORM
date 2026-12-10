@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-10 17:31:54",
+  "updated": "2026-12-10 17:37:19",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8815,
-  "open": 1564,
-  "today_closed": 18,
+  "closed": 8816,
+  "open": 1563,
+  "today_closed": 19,
   "closed_by_discipline": {
     "I": 4069,
-    "E": 4263,
+    "E": 4264,
     "T": 483
   },
   "open_by_discipline": {
     "I": 542,
-    "E": 420,
+    "E": 419,
     "T": 602
   },
   "daily": [
@@ -228,14 +228,14 @@
     },
     {
       "label": "2026-12-10",
-      "E": 12,
+      "E": 13,
       "I": 0,
       "T": 6,
-      "Total": 18
+      "Total": 19
     }
   ],
-  "closed_this_week": 112,
-  "closed_this_month": 333,
+  "closed_this_week": 113,
+  "closed_this_month": 334,
   "today_milestone": [
     {
       "milestone": "Milestone A",
@@ -247,7 +247,7 @@
       "milestone": "Milestone B",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 1
+      "count": 2
     },
     {
       "milestone": "Milestone B",
@@ -268,7 +268,7 @@
       "count": 1
     }
   ],
-  "today_milestone_total": 15,
+  "today_milestone_total": 16,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -288,14 +288,14 @@
       "label": "Milestone B",
       "raw": "PS5 - Milestone B",
       "total": 1733,
-      "closed": 1696,
-      "remaining": 37,
+      "closed": 1697,
+      "remaining": 36,
       "pct": 97.9,
       "status": {
-        "Closed": 1696,
+        "Closed": 1697,
         "Submitted": 0,
-        "To be completed": 37,
-        "Other": 0
+        "To be completed": 35,
+        "Other": 1
       }
     },
     {
@@ -3974,9 +3974,9 @@
       "sid": "PS5-62-11",
       "name": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
       "total": 19,
-      "closed": 7,
-      "open": 12,
-      "pct": 36.8,
+      "closed": 8,
+      "open": 11,
+      "pct": 42.1,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 19,
@@ -3984,7 +3984,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 7,
+        "E": 8,
         "I": 0,
         "T": 0
       }
@@ -13295,7 +13295,7 @@
     "T-00031-1341": "Closed",
     "T-00031-1342": "Open",
     "T-00031-1343": "Closed",
-    "T-00031-1344": "Open",
+    "T-00031-1344": "Closed",
     "T-00031-1345": "Open",
     "T-00031-1346": "Open",
     "T-00031-1347": "Open",
@@ -15627,6 +15627,15 @@
   },
   "recent_closed": [
     {
+      "tag": "",
+      "task": "T-00031-1344",
+      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:35:03 "
+    },
+    {
       "tag": "PS5-08-01LS-0720-CR01",
       "task": "T-00621-2957",
       "system": "PS5-08-01b - PAGA (Not required for SU)",
@@ -16696,15 +16705,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/6/2026 1:30:30 P"
-    },
-    {
-      "tag": "PS5-08-12BT-1904-CX01",
-      "task": "T-00618-0229",
-      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 1:28:49 P"
     }
   ]
 }
