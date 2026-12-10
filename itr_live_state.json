@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-10 15:14:21",
+  "updated": "2026-12-10 15:21:50",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8803,
-  "open": 1576,
-  "today_closed": 6,
+  "closed": 8804,
+  "open": 1575,
+  "today_closed": 7,
   "closed_by_discipline": {
     "I": 4069,
-    "E": 4257,
+    "E": 4258,
     "T": 477
   },
   "open_by_discipline": {
     "I": 542,
-    "E": 426,
+    "E": 425,
     "T": 608
   },
   "daily": [
@@ -228,20 +228,20 @@
     },
     {
       "label": "2026-12-10",
-      "E": 6,
+      "E": 7,
       "I": 0,
       "T": 0,
-      "Total": 6
+      "Total": 7
     }
   ],
-  "closed_this_week": 100,
-  "closed_this_month": 321,
+  "closed_this_week": 101,
+  "closed_this_month": 322,
   "today_milestone": [
     {
       "milestone": "Milestone A",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 5
+      "count": 6
     },
     {
       "milestone": "Milestone D",
@@ -250,20 +250,20 @@
       "count": 1
     }
   ],
-  "today_milestone_total": 6,
+  "today_milestone_total": 7,
   "milestone_summary": [
     {
       "label": "Milestone A",
       "raw": "PS5 - Milestone A",
       "total": 273,
-      "closed": 252,
-      "remaining": 21,
-      "pct": 92.3,
+      "closed": 253,
+      "remaining": 20,
+      "pct": 92.7,
       "status": {
-        "Closed": 252,
+        "Closed": 253,
         "Submitted": 1,
         "To be completed": 18,
-        "Other": 2
+        "Other": 1
       }
     },
     {
@@ -276,8 +276,8 @@
       "status": {
         "Closed": 1693,
         "Submitted": 0,
-        "To be completed": 40,
-        "Other": 0
+        "To be completed": 39,
+        "Other": 1
       }
     },
     {
@@ -4108,9 +4108,9 @@
       "sid": "PS5-63-01",
       "name": "PS5-63-01 - Electrical Earthing",
       "total": 68,
-      "closed": 47,
-      "open": 21,
-      "pct": 69.1,
+      "closed": 48,
+      "open": 20,
+      "pct": 70.6,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 68,
@@ -4118,7 +4118,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 47,
+        "E": 48,
         "I": 0,
         "T": 0
       }
@@ -10890,7 +10890,7 @@
     "T-00248-0062": "Closed",
     "T-00248-0063": "Closed",
     "T-00248-0064": "Closed",
-    "T-00248-0065": "Open",
+    "T-00248-0065": "Closed",
     "T-00042-0142": "Open",
     "T-00042-0143": "Open",
     "T-00042-0144": "Closed",
@@ -15609,6 +15609,15 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-86-OB-0004_Lightning",
+      "task": "T-00248-0065",
+      "system": "PS5-63-01 - Electrical Earthing",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 12:14:02"
+    },
+    {
       "tag": "PS5-86-OB-0001_Lightning",
       "task": "T-00248-0062",
       "system": "PS5-63-01 - Electrical Earthing",
@@ -16678,15 +16687,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/6/2026 7:50:09 A"
-    },
-    {
-      "tag": "PS5-60-PIT-8114G-CC01",
-      "task": "T-00069-13008",
-      "system": "PS5-60-68 - Fuel Conditioning Module PS5-60-UZ-8900G",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 7:05:27 A"
     }
   ]
 }
