@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-10 15:21:50",
+  "updated": "2026-12-10 15:40:33",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8804,
-  "open": 1575,
-  "today_closed": 7,
+  "closed": 8808,
+  "open": 1571,
+  "today_closed": 11,
   "closed_by_discipline": {
     "I": 4069,
-    "E": 4258,
+    "E": 4262,
     "T": 477
   },
   "open_by_discipline": {
     "I": 542,
-    "E": 425,
+    "E": 421,
     "T": 608
   },
   "daily": [
@@ -228,20 +228,26 @@
     },
     {
       "label": "2026-12-10",
-      "E": 7,
+      "E": 11,
       "I": 0,
       "T": 0,
-      "Total": 7
+      "Total": 11
     }
   ],
-  "closed_this_week": 101,
-  "closed_this_month": 322,
+  "closed_this_week": 105,
+  "closed_this_month": 326,
   "today_milestone": [
     {
       "milestone": "Milestone A",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 6
+      "count": 9
+    },
+    {
+      "milestone": "Milestone B",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 1
     },
     {
       "milestone": "Milestone D",
@@ -250,34 +256,34 @@
       "count": 1
     }
   ],
-  "today_milestone_total": 7,
+  "today_milestone_total": 11,
   "milestone_summary": [
     {
       "label": "Milestone A",
       "raw": "PS5 - Milestone A",
       "total": 273,
-      "closed": 253,
-      "remaining": 20,
-      "pct": 92.7,
+      "closed": 256,
+      "remaining": 17,
+      "pct": 93.8,
       "status": {
-        "Closed": 253,
+        "Closed": 256,
         "Submitted": 1,
-        "To be completed": 18,
-        "Other": 1
+        "To be completed": 14,
+        "Other": 2
       }
     },
     {
       "label": "Milestone B",
       "raw": "PS5 - Milestone B",
       "total": 1733,
-      "closed": 1693,
-      "remaining": 40,
+      "closed": 1694,
+      "remaining": 39,
       "pct": 97.7,
       "status": {
-        "Closed": 1693,
+        "Closed": 1694,
         "Submitted": 0,
         "To be completed": 39,
-        "Other": 1
+        "Other": 0
       }
     },
     {
@@ -4108,9 +4114,9 @@
       "sid": "PS5-63-01",
       "name": "PS5-63-01 - Electrical Earthing",
       "total": 68,
-      "closed": 48,
-      "open": 20,
-      "pct": 70.6,
+      "closed": 51,
+      "open": 17,
+      "pct": 75.0,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 68,
@@ -4118,7 +4124,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 48,
+        "E": 51,
         "I": 0,
         "T": 0
       }
@@ -4146,9 +4152,9 @@
       "sid": "PS5-63-03",
       "name": "PS5-63-03 - Electrical Earthing - Generator Building",
       "total": 4,
-      "closed": 2,
-      "open": 2,
-      "pct": 50.0,
+      "closed": 3,
+      "open": 1,
+      "pct": 75.0,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 4,
@@ -4156,7 +4162,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 2,
+        "E": 3,
         "I": 0,
         "T": 0
       }
@@ -10883,10 +10889,10 @@
     "T-00248-0055": "Open",
     "T-00248-0056": "Open",
     "T-00248-0057": "Open",
-    "T-00248-0058": "Open",
-    "T-00248-0059": "Open",
-    "T-00248-0060": "Open",
-    "T-00248-0061": "Open",
+    "T-00248-0058": "Closed",
+    "T-00248-0059": "Closed",
+    "T-00248-0060": "Closed",
+    "T-00248-0061": "Closed",
     "T-00248-0062": "Closed",
     "T-00248-0063": "Closed",
     "T-00248-0064": "Closed",
@@ -15609,6 +15615,42 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-84-OB-0007_Lightning",
+      "task": "T-00248-0061",
+      "system": "PS5-63-01 - Electrical Earthing",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 12:34:31"
+    },
+    {
+      "tag": "PS5-84-OB-0006_Lightning",
+      "task": "T-00248-0060",
+      "system": "PS5-63-01 - Electrical Earthing",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 12:29:41"
+    },
+    {
+      "tag": "PS5-84-OB-0003_Lightning",
+      "task": "T-00248-0058",
+      "system": "PS5-63-01 - Electrical Earthing",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 12:25:17"
+    },
+    {
+      "tag": "PS5-84-OB-0005_Lightning",
+      "task": "T-00248-0059",
+      "system": "PS5-63-03 - Electrical Earthing - Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 12:21:08"
+    },
+    {
       "tag": "PS5-86-OB-0004_Lightning",
       "task": "T-00248-0065",
       "system": "PS5-63-01 - Electrical Earthing",
@@ -16651,42 +16693,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/6/2026 7:53:46 A"
-    },
-    {
-      "tag": "PS5-71-BE-0001A-CL09",
-      "task": "T-00023-11258",
-      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 7:52:58 A"
-    },
-    {
-      "tag": "PS5-71-BE-0001A-CL08",
-      "task": "T-00023-11257",
-      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 7:52:01 A"
-    },
-    {
-      "tag": "PS5-71-BE-0001A-CL07",
-      "task": "T-00023-11256",
-      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 7:51:09 A"
-    },
-    {
-      "tag": "PS5-71-BE-0001A-CL06",
-      "task": "T-00023-11255",
-      "system": "PS5-71-07 - Crude Fuel Separation Module (UCP)",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/6/2026 7:50:09 A"
     }
   ]
 }
