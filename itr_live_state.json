@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-11 11:52:10",
+  "updated": "2026-12-11 11:58:23",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8824,
-  "open": 1555,
-  "today_closed": 1,
+  "closed": 8826,
+  "open": 1553,
+  "today_closed": 3,
   "closed_by_discipline": {
     "I": 4069,
-    "E": 4271,
+    "E": 4273,
     "T": 484
   },
   "open_by_discipline": {
     "I": 542,
-    "E": 412,
+    "E": 410,
     "T": 601
   },
   "daily": [
@@ -228,23 +228,29 @@
     },
     {
       "label": "2026-12-11",
-      "E": 0,
+      "E": 2,
       "I": 0,
       "T": 1,
-      "Total": 1
+      "Total": 3
     }
   ],
-  "closed_this_week": 121,
-  "closed_this_month": 342,
+  "closed_this_week": 123,
+  "closed_this_month": 344,
   "today_milestone": [
     {
       "milestone": "Milestone C",
       "disc": "T",
       "discipline": "Telecom (T)",
       "count": 1
+    },
+    {
+      "milestone": "Milestone H",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 2
     }
   ],
-  "today_milestone_total": 1,
+  "today_milestone_total": 3,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -348,14 +354,14 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3130,
-      "remaining": 134,
-      "pct": 95.9,
+      "closed": 3132,
+      "remaining": 132,
+      "pct": 96.0,
       "status": {
-        "Closed": 3130,
+        "Closed": 3132,
         "Submitted": 3,
         "To be completed": 122,
-        "Other": 9
+        "Other": 7
       }
     },
     {
@@ -4254,9 +4260,9 @@
       "sid": "PS5-71-04",
       "name": "PS5-71-04 - CFO Storage Tank",
       "total": 82,
-      "closed": 76,
-      "open": 6,
-      "pct": 92.7,
+      "closed": 77,
+      "open": 5,
+      "pct": 93.9,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 22,
@@ -4264,7 +4270,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 20,
+        "E": 21,
         "I": 56,
         "T": 0
       }
@@ -4368,9 +4374,9 @@
       "sid": "PS5-71-12",
       "name": "PS5-71-12 - CFO Service Tank",
       "total": 95,
-      "closed": 85,
-      "open": 10,
-      "pct": 89.5,
+      "closed": 86,
+      "open": 9,
+      "pct": 90.5,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 24,
@@ -4378,7 +4384,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 19,
+        "E": 20,
         "I": 66,
         "T": 0
       }
@@ -13981,8 +13987,8 @@
     "T-00610-0272": "Open",
     "T-00610-0273": "Open",
     "T-00610-0274": "Closed",
-    "T-00610-0275": "Open",
-    "T-00610-0276": "Open",
+    "T-00610-0275": "Closed",
+    "T-00610-0276": "Closed",
     "T-00610-0277": "Closed",
     "T-00610-0278": "Closed",
     "T-00610-0279": "Closed",
@@ -15603,6 +15609,24 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-71-HE-2200-CD01",
+      "task": "T-00610-0275",
+      "system": "PS5-71-12 - CFO Service Tank",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/11/2026 8:55:51 "
+    },
+    {
+      "tag": "PS5-71-HE-2300-CD01",
+      "task": "T-00610-0276",
+      "system": "PS5-71-04 - CFO Storage Tank",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/11/2026 8:53:53 "
+    },
+    {
       "tag": "PS5-08-12BT-0003-CA01",
       "task": "T-00621-3061",
       "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
@@ -16663,24 +16687,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/7/2026 7:39:52 A"
-    },
-    {
-      "tag": "PS5-09-LB-8451A-CU02",
-      "task": "T-00069-11735",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 7:38:50 A"
-    },
-    {
-      "tag": "PS5-09-LB-8451B-CU02",
-      "task": "T-00069-11737",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 7:37:37 A"
     }
   ]
 }
