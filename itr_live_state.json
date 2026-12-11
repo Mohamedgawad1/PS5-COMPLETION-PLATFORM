@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-11 17:13:00",
+  "updated": "2026-12-11 17:20:43",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8830,
-  "open": 1549,
-  "today_closed": 7,
+  "closed": 8832,
+  "open": 1547,
+  "today_closed": 9,
   "closed_by_discipline": {
     "I": 4069,
-    "E": 4277,
+    "E": 4279,
     "T": 484
   },
   "open_by_discipline": {
     "I": 542,
-    "E": 406,
+    "E": 404,
     "T": 601
   },
   "daily": [
@@ -228,14 +228,14 @@
     },
     {
       "label": "2026-12-11",
-      "E": 6,
+      "E": 8,
       "I": 0,
       "T": 1,
-      "Total": 7
+      "Total": 9
     }
   ],
-  "closed_this_week": 127,
-  "closed_this_month": 348,
+  "closed_this_week": 129,
+  "closed_this_month": 350,
   "today_milestone": [
     {
       "milestone": "Milestone A",
@@ -247,7 +247,7 @@
       "milestone": "Milestone B",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 2
+      "count": 4
     },
     {
       "milestone": "Milestone C",
@@ -262,7 +262,7 @@
       "count": 2
     }
   ],
-  "today_milestone_total": 7,
+  "today_milestone_total": 9,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -282,14 +282,14 @@
       "label": "Milestone B",
       "raw": "PS5 - Milestone B",
       "total": 1733,
-      "closed": 1706,
-      "remaining": 27,
-      "pct": 98.4,
+      "closed": 1708,
+      "remaining": 25,
+      "pct": 98.6,
       "status": {
-        "Closed": 1706,
+        "Closed": 1708,
         "Submitted": 0,
-        "To be completed": 26,
-        "Other": 1
+        "To be completed": 25,
+        "Other": 0
       }
     },
     {
@@ -3968,9 +3968,9 @@
       "sid": "PS5-62-11",
       "name": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
       "total": 19,
-      "closed": 15,
-      "open": 4,
-      "pct": 78.9,
+      "closed": 17,
+      "open": 2,
+      "pct": 89.5,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 19,
@@ -3978,7 +3978,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 15,
+        "E": 17,
         "I": 0,
         "T": 0
       }
@@ -13511,8 +13511,8 @@
     "T-00241-0467": "Closed",
     "T-00241-0468": "Closed",
     "T-00241-0469": "Closed",
-    "T-00241-0470": "Open",
-    "T-00241-0471": "Open",
+    "T-00241-0470": "Closed",
+    "T-00241-0471": "Closed",
     "T-00241-0472": "Open",
     "T-00241-0473": "Open",
     "T-00241-0474": "Open",
@@ -15622,6 +15622,24 @@
   "recent_closed": [
     {
       "tag": "",
+      "task": "T-00241-0471",
+      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/11/2026 2:13:25 "
+    },
+    {
+      "tag": "",
+      "task": "T-00241-0470",
+      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/11/2026 2:12:16 "
+    },
+    {
+      "tag": "",
       "task": "T-00032-0470",
       "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
       "loop": "",
@@ -16681,24 +16699,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/7/2026 7:46:48 A"
-    },
-    {
-      "tag": "PS5-09-LB-8442C-CC01",
-      "task": "T-00069-11728",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 7:45:50 A"
-    },
-    {
-      "tag": "PS5-09-LB-8442D-CC01",
-      "task": "T-00069-11729",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 7:44:41 A"
     }
   ]
 }
