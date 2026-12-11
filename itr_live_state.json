@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-11 11:36:58",
+  "updated": "2026-12-11 11:44:32",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8823,
-  "open": 1556,
-  "today_closed": 0,
+  "closed": 8824,
+  "open": 1555,
+  "today_closed": 1,
   "closed_by_discipline": {
     "I": 4069,
     "E": 4271,
-    "T": 483
+    "T": 484
   },
   "open_by_discipline": {
     "I": 542,
     "E": 412,
-    "T": 602
+    "T": 601
   },
   "daily": [
     {
@@ -230,14 +230,21 @@
       "label": "2026-12-11",
       "E": 0,
       "I": 0,
-      "T": 0,
-      "Total": 0
+      "T": 1,
+      "Total": 1
     }
   ],
-  "closed_this_week": 120,
-  "closed_this_month": 341,
-  "today_milestone": [],
-  "today_milestone_total": 0,
+  "closed_this_week": 121,
+  "closed_this_month": 342,
+  "today_milestone": [
+    {
+      "milestone": "Milestone C",
+      "disc": "T",
+      "discipline": "Telecom (T)",
+      "count": 1
+    }
+  ],
+  "today_milestone_total": 1,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -271,13 +278,13 @@
       "label": "Milestone C",
       "raw": "PS5 - Milestone C",
       "total": 958,
-      "closed": 671,
-      "remaining": 287,
-      "pct": 70.0,
+      "closed": 672,
+      "remaining": 286,
+      "pct": 70.1,
       "status": {
-        "Closed": 671,
+        "Closed": 672,
         "Submitted": 1,
-        "To be completed": 286,
+        "To be completed": 285,
         "Other": 0
       }
     },
@@ -1169,9 +1176,9 @@
       "sid": "PS5-08-12",
       "name": "PS5-08-12 - Corporate Wireless LAN (SIE)",
       "total": 34,
-      "closed": 14,
-      "open": 20,
-      "pct": 41.2,
+      "closed": 15,
+      "open": 19,
+      "pct": 44.1,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1181,7 +1188,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 14
+        "T": 15
       }
     },
     {
@@ -14633,7 +14640,7 @@
     "T-00621-3058": "Open",
     "T-00621-3059": "Open",
     "T-00621-3060": "Open",
-    "T-00621-3061": "Open",
+    "T-00621-3061": "Closed",
     "T-00621-3062": "Closed",
     "T-00621-3063": "Closed",
     "T-00621-3064": "Open",
@@ -15595,6 +15602,15 @@
     "T-00618-0371": "Open"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-08-12BT-0003-CA01",
+      "task": "T-00621-3061",
+      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/11/2026 8:42:03 "
+    },
     {
       "tag": "",
       "task": "T-00031-1346",
@@ -16665,15 +16681,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/7/2026 7:37:37 A"
-    },
-    {
-      "tag": "PS5-71-TIT-2301-CJ01",
-      "task": "T-00069-5579",
-      "system": "PS5-71-04 - CFO Storage Tank",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 7:36:06 A"
     }
   ]
 }
