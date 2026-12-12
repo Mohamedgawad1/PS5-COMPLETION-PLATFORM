@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-12 15:28:17",
+  "updated": "2026-12-12 17:07:02",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8844,
-  "open": 1535,
-  "today_closed": 0,
+  "closed": 8859,
+  "open": 1520,
+  "today_closed": 15,
   "closed_by_discipline": {
     "I": 4076,
     "E": 4284,
-    "T": 484
+    "T": 499
   },
   "open_by_discipline": {
     "I": 535,
     "E": 399,
-    "T": 601
+    "T": 586
   },
   "daily": [
     {
@@ -230,14 +230,21 @@
       "label": "2026-12-12",
       "E": 0,
       "I": 0,
-      "T": 0,
-      "Total": 0
+      "T": 15,
+      "Total": 15
     }
   ],
-  "closed_this_week": 141,
-  "closed_this_month": 362,
-  "today_milestone": [],
-  "today_milestone_total": 0,
+  "closed_this_week": 156,
+  "closed_this_month": 377,
+  "today_milestone": [
+    {
+      "milestone": "Milestone H",
+      "disc": "T",
+      "discipline": "Telecom (T)",
+      "count": 2
+    }
+  ],
+  "today_milestone_total": 2,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -341,13 +348,13 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3133,
-      "remaining": 131,
+      "closed": 3135,
+      "remaining": 129,
       "pct": 96.0,
       "status": {
-        "Closed": 3133,
-        "Submitted": 2,
-        "To be completed": 122,
+        "Closed": 3135,
+        "Submitted": 3,
+        "To be completed": 119,
         "Other": 7
       }
     },
@@ -1321,9 +1328,9 @@
       "sid": "PS5-08-52a",
       "name": "PS5-08-52a - Process & Security CCTV (Required for SU)",
       "total": 51,
-      "closed": 29,
-      "open": 22,
-      "pct": 56.9,
+      "closed": 38,
+      "open": 13,
+      "pct": 74.5,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 1,
@@ -1333,16 +1340,16 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 29
+        "T": 38
       }
     },
     {
       "sid": "PS5-08-52b",
       "name": "PS5-08-52b - Process & Security CCTV (Not required for SU)",
       "total": 23,
-      "closed": 13,
-      "open": 10,
-      "pct": 56.5,
+      "closed": 17,
+      "open": 6,
+      "pct": 73.9,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1352,7 +1359,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 13
+        "T": 17
       }
     },
     {
@@ -1587,9 +1594,9 @@
       "sid": "PS5-25-02",
       "name": "PS5-25-02 - Crude Oil Export Pump A",
       "total": 191,
-      "closed": 170,
-      "open": 21,
-      "pct": 89.0,
+      "closed": 171,
+      "open": 20,
+      "pct": 89.5,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 95,
@@ -1599,17 +1606,17 @@
       "closed_by_discipline": {
         "E": 82,
         "I": 88,
-        "T": 0
+        "T": 1
       }
     },
     {
       "sid": "PS5-25-03",
       "name": "PS5-25-03 - Crude Oil Export Pump B",
       "total": 188,
-      "closed": 187,
-      "open": 1,
-      "pct": 99.5,
-      "status": "IN PROGRESS",
+      "closed": 188,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 92,
         "I": 95,
@@ -1618,7 +1625,7 @@
       "closed_by_discipline": {
         "E": 92,
         "I": 95,
-        "T": 0
+        "T": 1
       }
     },
     {
@@ -14692,11 +14699,11 @@
     "T-00621-3117": "Open",
     "T-00621-3118": "Open",
     "T-00621-3119": "Closed",
-    "T-00621-3120": "Open",
-    "T-00621-3121": "Open",
-    "T-00621-3122": "Open",
-    "T-00621-3123": "Open",
-    "T-00621-3124": "Open",
+    "T-00621-3120": "Closed",
+    "T-00621-3121": "Closed",
+    "T-00621-3122": "Closed",
+    "T-00621-3123": "Closed",
+    "T-00621-3124": "Closed",
     "T-00621-3125": "Open",
     "T-00621-3126": "Open",
     "T-00621-3127": "Open",
@@ -15112,14 +15119,14 @@
     "T-00624-0800": "Open",
     "T-00624-0801": "Open",
     "T-00624-0802": "Closed",
-    "T-00624-0803": "Open",
-    "T-00624-0804": "Open",
-    "T-00624-0805": "Open",
-    "T-00624-0806": "Open",
-    "T-00624-0807": "Open",
-    "T-00624-0808": "Open",
-    "T-00624-0809": "Open",
-    "T-00624-0810": "Open",
+    "T-00624-0803": "Closed",
+    "T-00624-0804": "Closed",
+    "T-00624-0805": "Closed",
+    "T-00624-0806": "Closed",
+    "T-00624-0807": "Closed",
+    "T-00624-0808": "Closed",
+    "T-00624-0809": "Closed",
+    "T-00624-0810": "Closed",
     "T-00624-0811": "Closed",
     "T-00624-0812": "Closed",
     "T-00624-0813": "Closed",
@@ -15588,13 +15595,148 @@
     "T-00284-0309": "Closed",
     "T-00618-0365": "Closed",
     "T-00618-0366": "Closed",
-    "T-00618-0367": "Open",
-    "T-00618-0368": "Open",
+    "T-00618-0367": "Closed",
+    "T-00618-0368": "Closed",
     "T-00618-0369": "Open",
     "T-00618-0370": "Open",
     "T-00618-0371": "Open"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-08-52CM-0075-CA01",
+      "task": "T-00621-3124",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/12/2026 2:05:54 "
+    },
+    {
+      "tag": "PS5-08-52CM-0074-CA01",
+      "task": "T-00621-3123",
+      "system": "PS5-08-52b - Process & Security CCTV (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/12/2026 12:47:45"
+    },
+    {
+      "tag": "PS5-08-52CM-0073-CA01",
+      "task": "T-00621-3122",
+      "system": "PS5-08-52b - Process & Security CCTV (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/12/2026 12:44:31"
+    },
+    {
+      "tag": "PS5-08-52CM-0074-CA01",
+      "task": "T-00624-0806",
+      "system": "PS5-08-52b - Process & Security CCTV (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/12/2026 12:41:07"
+    },
+    {
+      "tag": "PS5-08-52CM-0072-CA01",
+      "task": "T-00621-3121",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/12/2026 12:41:03"
+    },
+    {
+      "tag": "PS5-08-52CM-0073-CA01",
+      "task": "T-00624-0805",
+      "system": "PS5-08-52b - Process & Security CCTV (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/12/2026 12:39:32"
+    },
+    {
+      "tag": "PS5-08-52CM-0075-CA01",
+      "task": "T-00624-0807",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/12/2026 12:38:23"
+    },
+    {
+      "tag": "PS5-08-52CM-0071-CA01",
+      "task": "T-00621-3120",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/12/2026 12:38:15"
+    },
+    {
+      "tag": "PS5-08-52CM-0076-CA01",
+      "task": "T-00624-0808",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/12/2026 12:37:20"
+    },
+    {
+      "tag": "PS5-08-52CM-0077-CA01",
+      "task": "T-00624-0809",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/12/2026 12:37:15"
+    },
+    {
+      "tag": "PS5-08-52CM-0078-CA01",
+      "task": "T-00624-0810",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/12/2026 12:33:54"
+    },
+    {
+      "tag": "PS5-61-IG-0012B-CX01",
+      "task": "T-00618-0368",
+      "system": "PS5-25-03 - Crude Oil Export Pump B",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/12/2026 12:32:55"
+    },
+    {
+      "tag": "PS5-08-52CM-0071-CA01",
+      "task": "T-00624-0803",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/12/2026 12:32:44"
+    },
+    {
+      "tag": "PS5-08-52CM-0072-CA01",
+      "task": "T-00624-0804",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/12/2026 12:31:29"
+    },
+    {
+      "tag": "PS5-61-IG-0012A-CX01",
+      "task": "T-00618-0367",
+      "system": "PS5-25-02 - Crude Oil Export Pump A",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/12/2026 12:30:18"
+    },
     {
       "tag": "PS5-60-IE-0004-CX04",
       "task": "T-00071-0028",
@@ -16539,141 +16681,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/8/2026 5:14:14 A"
-    },
-    {
-      "tag": "PS5-09-AHU-8321A-CL01",
-      "task": "T-00023-9688",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 5:13:05 A"
-    },
-    {
-      "tag": "PS5-09-AHU-8211B-CL01",
-      "task": "T-00023-9683",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 5:11:57 A"
-    },
-    {
-      "tag": "PS5-09-AHU-8211A-CL01",
-      "task": "T-00023-9682",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 5:10:35 A"
-    },
-    {
-      "tag": "PS5-09-IES-8315-CD01",
-      "task": "T-00024-3661",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 6:45:49 P"
-    },
-    {
-      "tag": "PS5-71-LIT-4202-CJ01",
-      "task": "T-00069-5511",
-      "system": "PS5-71-12 - CFO Service Tank",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 4:03:32 P"
-    },
-    {
-      "tag": "PS5-71-LIT-4201-CJ01",
-      "task": "T-00069-5510",
-      "system": "PS5-71-12 - CFO Service Tank",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 3:52:50 P"
-    },
-    {
-      "tag": "PS5-09-LB-8451B-CU01",
-      "task": "T-00069-11736",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 3:51:39 P"
-    },
-    {
-      "tag": "PS5-09-LB-8451A-CU01",
-      "task": "T-00069-11734",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 3:50:34 P"
-    },
-    {
-      "tag": "PS5-08-01OC-0001-CN01",
-      "task": "T-00621-3014",
-      "system": "PS5-08-01b - PAGA (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 10:51:29 "
-    },
-    {
-      "tag": "PS5-08-01OC-0001-CJ02",
-      "task": "T-00621-3013",
-      "system": "PS5-08-01b - PAGA (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 10:50:19 "
-    },
-    {
-      "tag": "PS5-08-01OC-0001-CJ01",
-      "task": "T-00621-3012",
-      "system": "PS5-08-01b - PAGA (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 10:48:50 "
-    },
-    {
-      "tag": "PS5-08-01LS-0418-CR02",
-      "task": "T-00621-2881",
-      "system": "PS5-08-01b - PAGA (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 10:47:30 "
-    },
-    {
-      "tag": "PS5-08-01LS-0411-CR02",
-      "task": "T-00621-2880",
-      "system": "PS5-08-01b - PAGA (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 10:46:17 "
-    },
-    {
-      "tag": "PS5-08-01LS-0318-CR02",
-      "task": "T-00621-2868",
-      "system": "PS5-08-01b - PAGA (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 10:44:34 "
-    },
-    {
-      "tag": "PS5-08-01LS-0310-CR02",
-      "task": "T-00621-2867",
-      "system": "PS5-08-01b - PAGA (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/7/2026 10:43:31 "
     }
   ]
 }
