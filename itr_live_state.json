@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-14 20:14:35",
+  "updated": "2026-12-14 20:18:07",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8864,
-  "open": 1515,
-  "today_closed": 1,
+  "closed": 8868,
+  "open": 1511,
+  "today_closed": 5,
   "closed_by_discipline": {
-    "I": 4077,
+    "I": 4081,
     "E": 4284,
     "T": 503
   },
   "open_by_discipline": {
-    "I": 534,
+    "I": 530,
     "E": 399,
     "T": 582
   },
@@ -229,22 +229,22 @@
     {
       "label": "2026-12-14",
       "E": 0,
-      "I": 1,
+      "I": 5,
       "T": 0,
-      "Total": 1
+      "Total": 5
     }
   ],
-  "closed_this_week": 1,
-  "closed_this_month": 382,
+  "closed_this_week": 5,
+  "closed_this_month": 386,
   "today_milestone": [
     {
       "milestone": "Milestone D",
       "disc": "I",
       "discipline": "Instrumentation (I)",
-      "count": 1
+      "count": 5
     }
   ],
-  "today_milestone_total": 1,
+  "today_milestone_total": 5,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -292,13 +292,13 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3474,
-      "closed": 3111,
-      "remaining": 363,
-      "pct": 89.6,
+      "closed": 3115,
+      "remaining": 359,
+      "pct": 89.7,
       "status": {
-        "Closed": 3111,
-        "Submitted": 1,
-        "To be completed": 358,
+        "Closed": 3115,
+        "Submitted": 0,
+        "To be completed": 355,
         "Other": 4
       }
     },
@@ -1537,9 +1537,9 @@
       "sid": "PS5-09-03",
       "name": "PS5-09-03 - HVAC for Generator Building",
       "total": 1004,
-      "closed": 736,
-      "open": 268,
-      "pct": 73.3,
+      "closed": 740,
+      "open": 264,
+      "pct": 73.7,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 380,
@@ -1548,7 +1548,7 @@
       },
       "closed_by_discipline": {
         "E": 312,
-        "I": 422,
+        "I": 426,
         "T": 2
       }
     },
@@ -12414,7 +12414,7 @@
     "T-00069-11574": "Open",
     "T-00069-11575": "Open",
     "T-00069-11576": "Closed",
-    "T-00069-11577": "Open",
+    "T-00069-11577": "Closed",
     "T-00069-11578": "Open",
     "T-00069-11579": "Open",
     "T-00069-11580": "Open",
@@ -12541,8 +12541,8 @@
     "T-00069-11701": "Open",
     "T-00069-11702": "Open",
     "T-00069-11703": "Open",
-    "T-00069-11704": "Open",
-    "T-00069-11705": "Open",
+    "T-00069-11704": "Closed",
+    "T-00069-11705": "Closed",
     "T-00069-11706": "Closed",
     "T-00069-11707": "Closed",
     "T-00069-11708": "Closed",
@@ -12575,7 +12575,7 @@
     "T-00069-11735": "Closed",
     "T-00069-11736": "Closed",
     "T-00069-11737": "Closed",
-    "T-00069-11738": "Open",
+    "T-00069-11738": "Closed",
     "T-00069-11739": "Open",
     "T-00069-11740": "Open",
     "T-00069-11741": "Open",
@@ -15603,6 +15603,42 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-09-PDIT-8207-CU01",
+      "task": "T-00069-11738",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/14/2026 5:17:30 "
+    },
+    {
+      "tag": "PS5-09-HE-8401B-CU01",
+      "task": "T-00069-11705",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/14/2026 5:16:25 "
+    },
+    {
+      "tag": "PS5-09-HE-8401A-CU01",
+      "task": "T-00069-11704",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/14/2026 5:15:30 "
+    },
+    {
+      "tag": "PS5-09-AH-8402-CU02",
+      "task": "T-00069-11577",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/14/2026 5:14:15 "
+    },
+    {
       "tag": "PS5-09-AH-8402-CU01",
       "task": "T-00069-11576",
       "system": "PS5-09-03 - HVAC for Generator Building",
@@ -16645,42 +16681,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/8/2026 5:27:21 A"
-    },
-    {
-      "tag": "PS5-09-LB-0008-CL03",
-      "task": "T-00023-9710",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 5:26:24 A"
-    },
-    {
-      "tag": "PS5-71-HE-2300-CL01",
-      "task": "T-00608-0461",
-      "system": "PS5-71-04 - CFO Storage Tank",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 5:25:26 A"
-    },
-    {
-      "tag": "PS5-71-HE-2300-CL02",
-      "task": "T-00023-5569",
-      "system": "PS5-71-04 - CFO Storage Tank",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 5:23:32 A"
-    },
-    {
-      "tag": "PS5-09-AHU-8341-CL02",
-      "task": "T-00023-9697",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 5:22:30 A"
     }
   ]
 }
