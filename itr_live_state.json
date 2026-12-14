@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-12 17:15:19",
+  "updated": "2026-12-14 07:25:44",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,34 +9,20 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8862,
-  "open": 1517,
-  "today_closed": 18,
+  "closed": 8863,
+  "open": 1516,
+  "today_closed": 0,
   "closed_by_discipline": {
     "I": 4076,
     "E": 4284,
-    "T": 502
+    "T": 503
   },
   "open_by_discipline": {
     "I": 535,
     "E": 399,
-    "T": 583
+    "T": 582
   },
   "daily": [
-    {
-      "label": "2026-11-13",
-      "E": 47,
-      "I": 0,
-      "T": 13,
-      "Total": 60
-    },
-    {
-      "label": "2026-11-14",
-      "E": 56,
-      "I": 8,
-      "T": 0,
-      "Total": 64
-    },
     {
       "label": "2026-11-15",
       "E": 0,
@@ -232,19 +218,26 @@
       "I": 0,
       "T": 18,
       "Total": 18
-    }
-  ],
-  "closed_this_week": 159,
-  "closed_this_month": 380,
-  "today_milestone": [
+    },
     {
-      "milestone": "Milestone H",
-      "disc": "T",
-      "discipline": "Telecom (T)",
-      "count": 2
+      "label": "2026-12-13",
+      "E": 0,
+      "I": 0,
+      "T": 1,
+      "Total": 1
+    },
+    {
+      "label": "2026-12-14",
+      "E": 0,
+      "I": 0,
+      "T": 0,
+      "Total": 0
     }
   ],
-  "today_milestone_total": 2,
+  "closed_this_week": 0,
+  "closed_this_month": 381,
+  "today_milestone": [],
+  "today_milestone_total": 0,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -348,12 +341,12 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3135,
-      "remaining": 129,
-      "pct": 96.0,
+      "closed": 3136,
+      "remaining": 128,
+      "pct": 96.1,
       "status": {
-        "Closed": 3135,
-        "Submitted": 3,
+        "Closed": 3136,
+        "Submitted": 2,
         "To be completed": 119,
         "Other": 7
       }
@@ -1632,10 +1625,10 @@
       "sid": "PS5-25-04",
       "name": "PS5-25-04 - Crude Oil Export Pump C",
       "total": 188,
-      "closed": 187,
-      "open": 1,
-      "pct": 99.5,
-      "status": "IN PROGRESS",
+      "closed": 188,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 92,
         "I": 95,
@@ -1644,7 +1637,7 @@
       "closed_by_discipline": {
         "E": 92,
         "I": 95,
-        "T": 0
+        "T": 1
       }
     },
     {
@@ -15597,11 +15590,20 @@
     "T-00618-0366": "Closed",
     "T-00618-0367": "Closed",
     "T-00618-0368": "Closed",
-    "T-00618-0369": "Open",
+    "T-00618-0369": "Closed",
     "T-00618-0370": "Open",
     "T-00618-0371": "Open"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-61-IG-0012C-CX01",
+      "task": "T-00618-0369",
+      "system": "PS5-25-04 - Crude Oil Export Pump C",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/13/2026 12:04:59"
+    },
     {
       "tag": "PS5-08-52CM-0078-CA01",
       "task": "T-00621-3127",
@@ -16672,15 +16674,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/8/2026 5:18:28 A"
-    },
-    {
-      "tag": "PS5-09-AHU-8331B-CL01",
-      "task": "T-00023-9694",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 5:17:28 A"
     }
   ]
 }
