@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-15 19:00:01",
+  "updated": "2026-12-15 19:03:34",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8899,
-  "open": 1480,
-  "today_closed": 21,
+  "closed": 8901,
+  "open": 1478,
+  "today_closed": 23,
   "closed_by_discipline": {
-    "I": 4098,
+    "I": 4100,
     "E": 4288,
     "T": 513
   },
   "open_by_discipline": {
-    "I": 513,
+    "I": 511,
     "E": 395,
     "T": 572
   },
@@ -229,13 +229,13 @@
     {
       "label": "2026-12-15",
       "E": 3,
-      "I": 8,
+      "I": 10,
       "T": 10,
-      "Total": 21
+      "Total": 23
     }
   ],
-  "closed_this_week": 36,
-  "closed_this_month": 417,
+  "closed_this_week": 38,
+  "closed_this_month": 419,
   "today_milestone": [
     {
       "milestone": "Milestone B",
@@ -271,7 +271,7 @@
       "milestone": "Milestone H",
       "disc": "I",
       "discipline": "Instrumentation (I)",
-      "count": 4
+      "count": 5
     },
     {
       "milestone": "Milestone I",
@@ -283,10 +283,10 @@
       "milestone": "Milestone I",
       "disc": "I",
       "discipline": "Instrumentation (I)",
-      "count": 2
+      "count": 3
     }
   ],
-  "today_milestone_total": 13,
+  "today_milestone_total": 15,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -390,28 +390,28 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3145,
-      "remaining": 119,
+      "closed": 3146,
+      "remaining": 118,
       "pct": 96.4,
       "status": {
-        "Closed": 3145,
+        "Closed": 3146,
         "Submitted": 2,
-        "To be completed": 110,
-        "Other": 7
+        "To be completed": 108,
+        "Other": 8
       }
     },
     {
       "label": "Milestone I",
       "raw": "PS5 - Milestone I",
       "total": 788,
-      "closed": 216,
-      "remaining": 572,
-      "pct": 27.4,
+      "closed": 217,
+      "remaining": 571,
+      "pct": 27.5,
       "status": {
-        "Closed": 216,
+        "Closed": 217,
         "Submitted": 1,
         "To be completed": 565,
-        "Other": 6
+        "Other": 5
       }
     }
   ],
@@ -1712,9 +1712,9 @@
       "sid": "PS5-25-06",
       "name": "PS5-25-06 - Crude Oil Export Pumps Discharge",
       "total": 37,
-      "closed": 35,
-      "open": 2,
-      "pct": 94.6,
+      "closed": 36,
+      "open": 1,
+      "pct": 97.3,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 5,
@@ -1723,7 +1723,7 @@
       },
       "closed_by_discipline": {
         "E": 5,
-        "I": 30,
+        "I": 31,
         "T": 0
       }
     },
@@ -1997,9 +1997,9 @@
       "sid": "PS5-50-01",
       "name": "PS5-50-01 - Water Well Submersible Pumps (3100)",
       "total": 12,
-      "closed": 6,
-      "open": 6,
-      "pct": 50.0,
+      "closed": 7,
+      "open": 5,
+      "pct": 58.3,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 5,
@@ -2008,7 +2008,7 @@
       },
       "closed_by_discipline": {
         "E": 2,
-        "I": 4,
+        "I": 5,
         "T": 0
       }
     },
@@ -8296,7 +8296,7 @@
     "T-00069-4696": "Closed",
     "T-00069-4697": "Closed",
     "T-00069-4698": "Closed",
-    "T-00069-4699": "Open",
+    "T-00069-4699": "Closed",
     "T-00069-4700": "Closed",
     "T-00069-4701": "Closed",
     "T-00069-4702": "Closed",
@@ -15310,7 +15310,7 @@
     "T-00624-0949": "Open",
     "T-00624-0950": "Open",
     "T-00624-0951": "Closed",
-    "T-00614-2628": "Open",
+    "T-00614-2628": "Closed",
     "T-00614-2629": "Open",
     "T-00614-2630": "Closed",
     "T-00023-10965": "Open",
@@ -15644,6 +15644,24 @@
     "T-00618-0371": "Closed"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-25-PDIT-0050-CJ01",
+      "task": "T-00069-4699",
+      "system": "PS5-25-06 - Crude Oil Export Pumps Discharge",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 4:01:30 "
+    },
+    {
+      "tag": "PS5-50-IE-0001-CJ01",
+      "task": "T-00614-2628",
+      "system": "PS5-50-01 - Water Well Submersible Pumps (3100)",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 4:00:24 "
+    },
     {
       "tag": "PS5-50-IE-0001-CC02",
       "task": "T-00614-1025",
@@ -16705,24 +16723,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/9/2026 10:59:33 "
-    },
-    {
-      "tag": "PS5-08-85DC-0025-CJ01",
-      "task": "T-00621-3425",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/9/2026 10:58:27 "
-    },
-    {
-      "tag": "PS5-08-85DC-0024-CJ01",
-      "task": "T-00621-3424",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/9/2026 10:57:16 "
     }
   ]
 }
