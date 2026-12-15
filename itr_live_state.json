@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-15 11:36:21",
+  "updated": "2026-12-15 11:39:41",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8880,
-  "open": 1499,
-  "today_closed": 2,
+  "closed": 8881,
+  "open": 1498,
+  "today_closed": 3,
   "closed_by_discipline": {
     "I": 4092,
-    "E": 4285,
+    "E": 4286,
     "T": 503
   },
   "open_by_discipline": {
-    "E": 398,
     "I": 519,
+    "E": 397,
     "T": 582
   },
   "daily": [
@@ -228,15 +228,21 @@
     },
     {
       "label": "2026-12-15",
-      "E": 0,
+      "E": 1,
       "I": 2,
       "T": 0,
-      "Total": 2
+      "Total": 3
     }
   ],
-  "closed_this_week": 17,
-  "closed_this_month": 398,
+  "closed_this_week": 18,
+  "closed_this_month": 399,
   "today_milestone": [
+    {
+      "milestone": "Milestone D",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 1
+    },
     {
       "milestone": "Milestone D",
       "disc": "I",
@@ -244,7 +250,7 @@
       "count": 2
     }
   ],
-  "today_milestone_total": 2,
+  "today_milestone_total": 3,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -292,14 +298,14 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3474,
-      "closed": 3121,
-      "remaining": 353,
-      "pct": 89.8,
+      "closed": 3122,
+      "remaining": 352,
+      "pct": 89.9,
       "status": {
-        "Closed": 3121,
+        "Closed": 3122,
         "Submitted": 0,
         "To be completed": 349,
-        "Other": 4
+        "Other": 3
       }
     },
     {
@@ -340,8 +346,8 @@
       "status": {
         "Closed": 883,
         "Submitted": 0,
-        "To be completed": 24,
-        "Other": 0
+        "To be completed": 23,
+        "Other": 1
       }
     },
     {
@@ -3608,9 +3614,9 @@
       "sid": "PS5-61-06",
       "name": "PS5-61-06 - 0.4kV Switchboard Power Generator Building (PS5-61-IK-0006)",
       "total": 95,
-      "closed": 93,
-      "open": 2,
-      "pct": 97.9,
+      "closed": 94,
+      "open": 1,
+      "pct": 98.9,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 94,
@@ -3618,7 +3624,7 @@
         "T": 1
       },
       "closed_by_discipline": {
-        "E": 93,
+        "E": 94,
         "I": 0,
         "T": 0
       }
@@ -5371,7 +5377,7 @@
     "T-00019-0035": "Closed",
     "T-00019-0036": "Closed",
     "T-00230-0035": "Closed",
-    "T-00230-0036": "Open",
+    "T-00230-0036": "Closed",
     "T-00067-0640": "Closed",
     "T-00067-0641": "Closed",
     "T-00067-0642": "Closed",
@@ -15603,6 +15609,15 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-61-IK-0006",
+      "task": "T-00230-0036",
+      "system": "PS5-61-06 - 0.4kV Switchboard Power Generator Building (PS5-61-IK-0006)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 8:38:08 "
+    },
+    {
       "tag": "PS5-09-TIT-8402-CU01",
       "task": "T-00069-11758",
       "system": "PS5-09-03 - HVAC for Generator Building",
@@ -16672,15 +16687,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/8/2026 9:01:09 A"
-    },
-    {
-      "tag": "PS5-08-01OC-0001-CN02",
-      "task": "T-00621-3015",
-      "system": "PS5-08-01b - PAGA (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 8:59:50 A"
     }
   ]
 }
