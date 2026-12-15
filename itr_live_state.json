@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-15 14:10:29",
+  "updated": "2026-12-15 17:33:11",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8881,
-  "open": 1498,
-  "today_closed": 3,
+  "closed": 8889,
+  "open": 1490,
+  "today_closed": 11,
   "closed_by_discipline": {
     "I": 4092,
     "E": 4286,
-    "T": 503
+    "T": 511
   },
   "open_by_discipline": {
     "I": 519,
     "E": 397,
-    "T": 582
+    "T": 574
   },
   "daily": [
     {
@@ -230,13 +230,19 @@
       "label": "2026-12-15",
       "E": 1,
       "I": 2,
-      "T": 0,
-      "Total": 3
+      "T": 8,
+      "Total": 11
     }
   ],
-  "closed_this_week": 18,
-  "closed_this_month": 399,
+  "closed_this_week": 26,
+  "closed_this_month": 407,
   "today_milestone": [
+    {
+      "milestone": "Milestone B",
+      "disc": "T",
+      "discipline": "Telecom (T)",
+      "count": 1
+    },
     {
       "milestone": "Milestone D",
       "disc": "E",
@@ -248,9 +254,15 @@
       "disc": "I",
       "discipline": "Instrumentation (I)",
       "count": 2
+    },
+    {
+      "milestone": "Milestone D",
+      "disc": "T",
+      "discipline": "Telecom (T)",
+      "count": 1
     }
   ],
-  "today_milestone_total": 3,
+  "today_milestone_total": 5,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -270,13 +282,13 @@
       "label": "Milestone B",
       "raw": "PS5 - Milestone B",
       "total": 1733,
-      "closed": 1712,
-      "remaining": 21,
+      "closed": 1713,
+      "remaining": 20,
       "pct": 98.8,
       "status": {
-        "Closed": 1712,
+        "Closed": 1713,
         "Submitted": 0,
-        "To be completed": 21,
+        "To be completed": 20,
         "Other": 0
       }
     },
@@ -298,13 +310,13 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3474,
-      "closed": 3122,
-      "remaining": 352,
+      "closed": 3123,
+      "remaining": 351,
       "pct": 89.9,
       "status": {
-        "Closed": 3122,
+        "Closed": 3123,
         "Submitted": 0,
-        "To be completed": 349,
+        "To be completed": 348,
         "Other": 3
       }
     },
@@ -360,22 +372,22 @@
       "status": {
         "Closed": 3141,
         "Submitted": 2,
-        "To be completed": 114,
-        "Other": 7
+        "To be completed": 113,
+        "Other": 8
       }
     },
     {
       "label": "Milestone I",
       "raw": "PS5 - Milestone I",
       "total": 788,
-      "closed": 212,
-      "remaining": 576,
-      "pct": 26.9,
+      "closed": 213,
+      "remaining": 575,
+      "pct": 27.0,
       "status": {
-        "Closed": 212,
+        "Closed": 213,
         "Submitted": 1,
         "To be completed": 569,
-        "Other": 6
+        "Other": 5
       }
     }
   ],
@@ -1448,9 +1460,9 @@
       "sid": "PS5-08-85a",
       "name": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
       "total": 92,
-      "closed": 74,
-      "open": 18,
-      "pct": 80.4,
+      "closed": 80,
+      "open": 12,
+      "pct": 87.0,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1460,7 +1472,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 74
+        "T": 80
       }
     },
     {
@@ -3595,10 +3607,10 @@
       "sid": "PS5-61-05",
       "name": "PS5-61-05 - 0.4kV Switchboard Power Generator Building (PS5-61-IK-0003)",
       "total": 115,
-      "closed": 114,
-      "open": 1,
-      "pct": 99.1,
-      "status": "IN PROGRESS",
+      "closed": 115,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 114,
         "I": 0,
@@ -3607,17 +3619,17 @@
       "closed_by_discipline": {
         "E": 114,
         "I": 0,
-        "T": 0
+        "T": 1
       }
     },
     {
       "sid": "PS5-61-06",
       "name": "PS5-61-06 - 0.4kV Switchboard Power Generator Building (PS5-61-IK-0006)",
       "total": 95,
-      "closed": 94,
-      "open": 1,
-      "pct": 98.9,
-      "status": "IN PROGRESS",
+      "closed": 95,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 94,
         "I": 0,
@@ -3626,7 +3638,7 @@
       "closed_by_discipline": {
         "E": 94,
         "I": 0,
-        "T": 0
+        "T": 1
       }
     },
     {
@@ -14914,17 +14926,17 @@
     "T-00621-3326": "Closed",
     "T-00621-3327": "Closed",
     "T-00621-3328": "Closed",
-    "T-00621-3329": "Open",
+    "T-00621-3329": "Closed",
     "T-00621-3330": "Closed",
-    "T-00621-3331": "Open",
+    "T-00621-3331": "Closed",
     "T-00621-3332": "Closed",
     "T-00621-3333": "Closed",
-    "T-00621-3334": "Open",
-    "T-00621-3335": "Open",
+    "T-00621-3334": "Closed",
+    "T-00621-3335": "Closed",
     "T-00621-3336": "Closed",
-    "T-00621-3337": "Open",
+    "T-00621-3337": "Closed",
     "T-00621-3338": "Closed",
-    "T-00621-3339": "Open",
+    "T-00621-3339": "Closed",
     "T-00621-3340": "Closed",
     "T-00621-3341": "Closed",
     "T-00621-3342": "Closed",
@@ -15604,10 +15616,82 @@
     "T-00618-0367": "Closed",
     "T-00618-0368": "Closed",
     "T-00618-0369": "Closed",
-    "T-00618-0370": "Open",
-    "T-00618-0371": "Open"
+    "T-00618-0370": "Closed",
+    "T-00618-0371": "Closed"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-08-85BT-0015-CJ01",
+      "task": "T-00621-3339",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:31:01 "
+    },
+    {
+      "tag": "PS5-08-85BT-0013-CJ01",
+      "task": "T-00621-3337",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:28:25 "
+    },
+    {
+      "tag": "PS5-08-85BT-0011-CJ01",
+      "task": "T-00621-3335",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:26:19 "
+    },
+    {
+      "tag": "PS5-08-85BT-0010-CJ01",
+      "task": "T-00621-3334",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:23:47 "
+    },
+    {
+      "tag": "PS5-08-85BT-0007-CJ01",
+      "task": "T-00621-3331",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:21:27 "
+    },
+    {
+      "tag": "PS5-08-85BT-0005-CJ01",
+      "task": "T-00621-3329",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:19:47 "
+    },
+    {
+      "tag": "PS5-61-IK-0006-CX01",
+      "task": "T-00618-0371",
+      "system": "PS5-61-06 - 0.4kV Switchboard Power Generator Building (PS5-61-IK-0006)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:16:54 "
+    },
+    {
+      "tag": "PS5-61-IK-0003-CX01",
+      "task": "T-00618-0370",
+      "system": "PS5-61-05 - 0.4kV Switchboard Power Generator Building (PS5-61-IK-0003)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 2:14:42 "
+    },
     {
       "tag": "PS5-61-IK-0006",
       "task": "T-00230-0036",
@@ -16615,78 +16699,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/8/2026 2:09:21 P"
-    },
-    {
-      "tag": "PS5-09-IES-8308B-CD01",
-      "task": "T-00024-3656",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 2:07:47 P"
-    },
-    {
-      "tag": "PS5-09-IES-8202D-CD01",
-      "task": "T-00024-3644",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 2:05:44 P"
-    },
-    {
-      "tag": "PS5-09-IES-8201A-CD01",
-      "task": "T-00024-3639",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 2:04:30 P"
-    },
-    {
-      "tag": "PS5-09-IES-8102C-CD01",
-      "task": "T-00024-3638",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 2:03:24 P"
-    },
-    {
-      "tag": "PS5-08-85BR-1901-CC01",
-      "task": "T-00621-3323",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 9:04:57 A"
-    },
-    {
-      "tag": "PS5-08-71SK-1903A-CA01",
-      "task": "T-00621-3280",
-      "system": "PS5-08-71 - Structured Cabling (CAT6)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 9:03:37 A"
-    },
-    {
-      "tag": "PS5-08-71SK-1901-CA01",
-      "task": "T-00621-3279",
-      "system": "PS5-08-71 - Structured Cabling (CAT6)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 9:02:21 A"
-    },
-    {
-      "tag": "PS5-08-13CB-1201-CJ01",
-      "task": "T-00621-3071",
-      "system": "PS5-08-13 - Safety Data Network (SII SP3 SAF)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/8/2026 9:01:09 A"
     }
   ]
 }
