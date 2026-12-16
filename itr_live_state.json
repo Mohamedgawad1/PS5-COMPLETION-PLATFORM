@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-16 08:26:05",
+  "updated": "2026-12-16 09:29:12",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8902,
-  "open": 1477,
-  "today_closed": 0,
+  "closed": 8906,
+  "open": 1473,
+  "today_closed": 4,
   "closed_by_discipline": {
     "I": 4101,
-    "E": 4288,
+    "E": 4292,
     "T": 513
   },
   "open_by_discipline": {
     "I": 510,
-    "E": 395,
+    "E": 391,
     "T": 572
   },
   "daily": [
@@ -228,16 +228,35 @@
     },
     {
       "label": "2026-12-16",
-      "E": 0,
+      "E": 4,
       "I": 0,
       "T": 0,
-      "Total": 0
+      "Total": 4
     }
   ],
-  "closed_this_week": 39,
-  "closed_this_month": 420,
-  "today_milestone": [],
-  "today_milestone_total": 0,
+  "closed_this_week": 43,
+  "closed_this_month": 424,
+  "today_milestone": [
+    {
+      "milestone": "Milestone C",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 1
+    },
+    {
+      "milestone": "Milestone F",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 1
+    },
+    {
+      "milestone": "Milestone H",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 2
+    }
+  ],
+  "today_milestone_total": 4,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -271,12 +290,12 @@
       "label": "Milestone C",
       "raw": "PS5 - Milestone C",
       "total": 958,
-      "closed": 672,
-      "remaining": 286,
-      "pct": 70.1,
+      "closed": 673,
+      "remaining": 285,
+      "pct": 70.3,
       "status": {
-        "Closed": 672,
-        "Submitted": 1,
+        "Closed": 673,
+        "Submitted": 0,
         "To be completed": 285,
         "Other": 0
       }
@@ -313,12 +332,12 @@
       "label": "Milestone F",
       "raw": "PS5 - Milestone F",
       "total": 601,
-      "closed": 579,
-      "remaining": 22,
-      "pct": 96.3,
+      "closed": 580,
+      "remaining": 21,
+      "pct": 96.5,
       "status": {
-        "Closed": 579,
-        "Submitted": 1,
+        "Closed": 580,
+        "Submitted": 0,
         "To be completed": 21,
         "Other": 0
       }
@@ -341,12 +360,12 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3147,
-      "remaining": 117,
-      "pct": 96.4,
+      "closed": 3149,
+      "remaining": 115,
+      "pct": 96.5,
       "status": {
-        "Closed": 3147,
-        "Submitted": 2,
+        "Closed": 3149,
+        "Submitted": 0,
         "To be completed": 108,
         "Other": 7
       }
@@ -2005,17 +2024,17 @@
       "sid": "PS5-53-01",
       "name": "PS5-53-01 - Utility Water / Storage Tank",
       "total": 16,
-      "closed": 15,
-      "open": 1,
-      "pct": 93.8,
-      "status": "IN PROGRESS",
+      "closed": 16,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 6,
         "I": 10,
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 5,
+        "E": 6,
         "I": 10,
         "T": 0
       }
@@ -4247,9 +4266,9 @@
       "sid": "PS5-71-04",
       "name": "PS5-71-04 - CFO Storage Tank",
       "total": 82,
-      "closed": 79,
-      "open": 3,
-      "pct": 96.3,
+      "closed": 80,
+      "open": 2,
+      "pct": 97.6,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 22,
@@ -4257,7 +4276,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 21,
+        "E": 22,
         "I": 58,
         "T": 0
       }
@@ -4361,9 +4380,9 @@
       "sid": "PS5-71-12",
       "name": "PS5-71-12 - CFO Service Tank",
       "total": 95,
-      "closed": 88,
-      "open": 7,
-      "pct": 92.6,
+      "closed": 89,
+      "open": 6,
+      "pct": 93.7,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 24,
@@ -4371,7 +4390,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 20,
+        "E": 21,
         "I": 68,
         "T": 0
       }
@@ -4418,17 +4437,17 @@
       "sid": "PS5-71-15",
       "name": "PS5-71-15 - Diesel Fuel Storage Tank",
       "total": 36,
-      "closed": 35,
-      "open": 1,
-      "pct": 97.2,
-      "status": "IN PROGRESS",
+      "closed": 36,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 8,
         "I": 28,
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 7,
+        "E": 8,
         "I": 28,
         "T": 0
       }
@@ -11715,13 +11734,13 @@
     "T-00244-1721": "Closed",
     "T-00244-1722": "Open",
     "T-00045-0008": "Closed",
-    "T-00249-0008": "Open",
+    "T-00249-0008": "Closed",
     "T-00045-0009": "Closed",
-    "T-00249-0009": "Open",
+    "T-00249-0009": "Closed",
     "T-00045-0010": "Closed",
-    "T-00249-0010": "Open",
+    "T-00249-0010": "Closed",
     "T-00045-0011": "Closed",
-    "T-00249-0011": "Open",
+    "T-00249-0011": "Closed",
     "T-00026-0286": "Closed",
     "T-00236-0286": "Closed",
     "T-00066-0059": "Closed",
@@ -15596,6 +15615,42 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-71-TR-4400",
+      "task": "T-00249-0011",
+      "system": "PS5-71-15 - Diesel Fuel Storage Tank",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/16/2026 5:58:15 "
+    },
+    {
+      "tag": "PS5-71-TR-4200",
+      "task": "T-00249-0010",
+      "system": "PS5-71-12 - CFO Service Tank",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/16/2026 5:57:50 "
+    },
+    {
+      "tag": "PS5-71-TR-4100",
+      "task": "T-00249-0009",
+      "system": "PS5-71-04 - CFO Storage Tank",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/16/2026 5:57:26 "
+    },
+    {
+      "tag": "PS5-53-TR-4100",
+      "task": "T-00249-0008",
+      "system": "PS5-53-01 - Utility Water / Storage Tank",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/16/2026 5:56:52 "
+    },
+    {
       "tag": "PS5-25-PDIT-0050",
       "task": "T-00067-2106",
       "system": "PS5-25-06 - Crude Oil Export Pumps Discharge",
@@ -16638,42 +16693,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/9/2026 2:20:37 P"
-    },
-    {
-      "tag": "PS5-71-LIT-4202",
-      "task": "T-00067-2074",
-      "system": "PS5-71-12 - CFO Service Tank",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/9/2026 1:18:14 P"
-    },
-    {
-      "tag": "PS5-71-LIT-4201",
-      "task": "T-00067-2088",
-      "system": "PS5-71-12 - CFO Service Tank",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/9/2026 1:15:15 P"
-    },
-    {
-      "tag": "PS5-82-MGV-0002-CC01",
-      "task": "T-00621-3502",
-      "system": "PS5-08-85b - Access Control, POB & e-Mustering (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/9/2026 11:01:42 "
-    },
-    {
-      "tag": "PS5-08-85DC-0028-CJ01",
-      "task": "T-00621-3428",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/9/2026 11:00:41 "
     }
   ]
 }
