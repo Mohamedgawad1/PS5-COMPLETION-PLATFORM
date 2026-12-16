@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-15 19:03:34",
+  "updated": "2026-12-16 07:13:50",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,27 +9,20 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8901,
-  "open": 1478,
-  "today_closed": 23,
+  "closed": 8902,
+  "open": 1477,
+  "today_closed": 0,
   "closed_by_discipline": {
-    "I": 4100,
+    "I": 4101,
     "E": 4288,
     "T": 513
   },
   "open_by_discipline": {
-    "I": 511,
+    "I": 510,
     "E": 395,
     "T": 572
   },
   "daily": [
-    {
-      "label": "2026-11-16",
-      "E": 60,
-      "I": 0,
-      "T": 0,
-      "Total": 60
-    },
     {
       "label": "2026-11-17",
       "E": 27,
@@ -229,64 +222,22 @@
     {
       "label": "2026-12-15",
       "E": 3,
-      "I": 10,
+      "I": 11,
       "T": 10,
-      "Total": 23
+      "Total": 24
+    },
+    {
+      "label": "2026-12-16",
+      "E": 0,
+      "I": 0,
+      "T": 0,
+      "Total": 0
     }
   ],
-  "closed_this_week": 38,
-  "closed_this_month": 419,
-  "today_milestone": [
-    {
-      "milestone": "Milestone B",
-      "disc": "T",
-      "discipline": "Telecom (T)",
-      "count": 1
-    },
-    {
-      "milestone": "Milestone D",
-      "disc": "E",
-      "discipline": "Electrical (E)",
-      "count": 1
-    },
-    {
-      "milestone": "Milestone D",
-      "disc": "I",
-      "discipline": "Instrumentation (I)",
-      "count": 2
-    },
-    {
-      "milestone": "Milestone D",
-      "disc": "T",
-      "discipline": "Telecom (T)",
-      "count": 1
-    },
-    {
-      "milestone": "Milestone G",
-      "disc": "E",
-      "discipline": "Electrical (E)",
-      "count": 1
-    },
-    {
-      "milestone": "Milestone H",
-      "disc": "I",
-      "discipline": "Instrumentation (I)",
-      "count": 5
-    },
-    {
-      "milestone": "Milestone I",
-      "disc": "E",
-      "discipline": "Electrical (E)",
-      "count": 1
-    },
-    {
-      "milestone": "Milestone I",
-      "disc": "I",
-      "discipline": "Instrumentation (I)",
-      "count": 3
-    }
-  ],
-  "today_milestone_total": 15,
+  "closed_this_week": 39,
+  "closed_this_month": 420,
+  "today_milestone": [],
+  "today_milestone_total": 0,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -390,14 +341,14 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3146,
-      "remaining": 118,
+      "closed": 3147,
+      "remaining": 117,
       "pct": 96.4,
       "status": {
-        "Closed": 3146,
+        "Closed": 3147,
         "Submitted": 2,
         "To be completed": 108,
-        "Other": 8
+        "Other": 7
       }
     },
     {
@@ -1712,10 +1663,10 @@
       "sid": "PS5-25-06",
       "name": "PS5-25-06 - Crude Oil Export Pumps Discharge",
       "total": 37,
-      "closed": 36,
-      "open": 1,
-      "pct": 97.3,
-      "status": "IN PROGRESS",
+      "closed": 37,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 5,
         "I": 32,
@@ -1723,7 +1674,7 @@
       },
       "closed_by_discipline": {
         "E": 5,
-        "I": 31,
+        "I": 32,
         "T": 0
       }
     },
@@ -7789,7 +7740,7 @@
     "T-00067-2103": "Closed",
     "T-00067-2104": "Closed",
     "T-00067-2105": "Closed",
-    "T-00067-2106": "Open",
+    "T-00067-2106": "Closed",
     "T-00067-2107": "Closed",
     "T-00067-2108": "Closed",
     "T-00067-2109": "Closed",
@@ -15645,6 +15596,15 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-25-PDIT-0050",
+      "task": "T-00067-2106",
+      "system": "PS5-25-06 - Crude Oil Export Pumps Discharge",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/15/2026 4:04:00 "
+    },
+    {
       "tag": "PS5-25-PDIT-0050-CJ01",
       "task": "T-00069-4699",
       "system": "PS5-25-06 - Crude Oil Export Pumps Discharge",
@@ -16714,15 +16674,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/9/2026 11:00:41 "
-    },
-    {
-      "tag": "PS5-08-85DC-0027-CJ01",
-      "task": "T-00621-3427",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/9/2026 10:59:33 "
     }
   ]
 }
