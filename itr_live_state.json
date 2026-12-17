@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-17 08:05:04",
+  "updated": "2026-12-17 08:08:17",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8926,
-  "open": 1453,
-  "today_closed": 6,
+  "closed": 8928,
+  "open": 1451,
+  "today_closed": 8,
   "closed_by_discipline": {
     "I": 4106,
-    "E": 4292,
+    "E": 4294,
     "T": 528
   },
   "open_by_discipline": {
-    "E": 391,
+    "E": 389,
     "I": 505,
     "T": 557
   },
@@ -228,20 +228,20 @@
     },
     {
       "label": "2026-12-17",
-      "E": 1,
+      "E": 3,
       "I": 5,
       "T": 0,
-      "Total": 6
+      "Total": 8
     }
   ],
-  "closed_this_week": 65,
-  "closed_this_month": 446,
+  "closed_this_week": 67,
+  "closed_this_month": 448,
   "today_milestone": [
     {
       "milestone": "Milestone G",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 1
+      "count": 3
     },
     {
       "milestone": "Milestone H",
@@ -250,7 +250,7 @@
       "count": 5
     }
   ],
-  "today_milestone_total": 6,
+  "today_milestone_total": 8,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -340,14 +340,14 @@
       "label": "Milestone G",
       "raw": "PS5 - Milestone G",
       "total": 907,
-      "closed": 885,
-      "remaining": 22,
-      "pct": 97.6,
+      "closed": 887,
+      "remaining": 20,
+      "pct": 97.8,
       "status": {
-        "Closed": 885,
+        "Closed": 887,
         "Submitted": 0,
-        "To be completed": 21,
-        "Other": 1
+        "To be completed": 20,
+        "Other": 0
       }
     },
     {
@@ -3918,9 +3918,9 @@
       "sid": "PS5-62-09",
       "name": "PS5-62-09 - Outdoor Normal Lighting DB  - PS5-61-IG-0007",
       "total": 24,
-      "closed": 21,
-      "open": 3,
-      "pct": 87.5,
+      "closed": 23,
+      "open": 1,
+      "pct": 95.8,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 24,
@@ -3928,7 +3928,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 21,
+        "E": 23,
         "I": 0,
         "T": 0
       }
@@ -13253,7 +13253,7 @@
     "T-00031-1317": "Closed",
     "T-00031-1318": "Closed",
     "T-00031-1319": "Closed",
-    "T-00031-1320": "Open",
+    "T-00031-1320": "Closed",
     "T-00031-1321": "Closed",
     "T-00031-1322": "Closed",
     "T-00031-1323": "Closed",
@@ -13407,7 +13407,7 @@
     "T-00240-1317": "Closed",
     "T-00240-1318": "Closed",
     "T-00240-1319": "Closed",
-    "T-00240-1320": "Open",
+    "T-00240-1320": "Closed",
     "T-00240-1321": "Closed",
     "T-00240-1322": "Closed",
     "T-00240-1323": "Closed",
@@ -15610,6 +15610,24 @@
   "recent_closed": [
     {
       "tag": "",
+      "task": "T-00240-1320",
+      "system": "PS5-62-09 - Outdoor Normal Lighting DB  - PS5-61-IG-0007",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/17/2026 5:07:55 "
+    },
+    {
+      "tag": "",
+      "task": "T-00031-1320",
+      "system": "PS5-62-09 - Outdoor Normal Lighting DB  - PS5-61-IG-0007",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/17/2026 5:05:17 "
+    },
+    {
+      "tag": "",
       "task": "T-00031-1315",
       "system": "PS5-62-09 - Outdoor Normal Lighting DB  - PS5-61-IG-0007",
       "loop": "",
@@ -16669,24 +16687,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/10/2026 2:22:26 "
-    },
-    {
-      "tag": "PS5-08-12BT-0003-CA01",
-      "task": "T-00624-0779",
-      "system": "PS5-08-12 - Corporate Wireless LAN (SIE)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/10/2026 2:18:05 "
-    },
-    {
-      "tag": "PS5 - RECEIVER AND LAUNCHER AREA_Lightning",
-      "task": "T-00248-0052",
-      "system": "PS5-63-01 - Electrical Earthing",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/10/2026 12:38:59"
     }
   ]
 }
