@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-17 08:08:17",
+  "updated": "2026-12-17 08:11:24",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8928,
-  "open": 1451,
-  "today_closed": 8,
+  "closed": 8929,
+  "open": 1450,
+  "today_closed": 9,
   "closed_by_discipline": {
     "I": 4106,
-    "E": 4294,
+    "E": 4295,
     "T": 528
   },
   "open_by_discipline": {
-    "E": 389,
+    "E": 388,
     "I": 505,
     "T": 557
   },
@@ -228,20 +228,20 @@
     },
     {
       "label": "2026-12-17",
-      "E": 3,
+      "E": 4,
       "I": 5,
       "T": 0,
-      "Total": 8
+      "Total": 9
     }
   ],
-  "closed_this_week": 67,
-  "closed_this_month": 448,
+  "closed_this_week": 68,
+  "closed_this_month": 449,
   "today_milestone": [
     {
       "milestone": "Milestone G",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 3
+      "count": 4
     },
     {
       "milestone": "Milestone H",
@@ -250,7 +250,7 @@
       "count": 5
     }
   ],
-  "today_milestone_total": 8,
+  "today_milestone_total": 9,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -340,13 +340,13 @@
       "label": "Milestone G",
       "raw": "PS5 - Milestone G",
       "total": 907,
-      "closed": 887,
-      "remaining": 20,
-      "pct": 97.8,
+      "closed": 888,
+      "remaining": 19,
+      "pct": 97.9,
       "status": {
-        "Closed": 887,
+        "Closed": 888,
         "Submitted": 0,
-        "To be completed": 20,
+        "To be completed": 19,
         "Other": 0
       }
     },
@@ -3918,17 +3918,17 @@
       "sid": "PS5-62-09",
       "name": "PS5-62-09 - Outdoor Normal Lighting DB  - PS5-61-IG-0007",
       "total": 24,
-      "closed": 23,
-      "open": 1,
-      "pct": 95.8,
-      "status": "IN PROGRESS",
+      "closed": 24,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 24,
         "I": 0,
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 23,
+        "E": 24,
         "I": 0,
         "T": 0
       }
@@ -13402,7 +13402,7 @@
     "T-00240-1312": "Closed",
     "T-00240-1313": "Closed",
     "T-00240-1314": "Closed",
-    "T-00240-1315": "Open",
+    "T-00240-1315": "Closed",
     "T-00240-1316": "Closed",
     "T-00240-1317": "Closed",
     "T-00240-1318": "Closed",
@@ -15610,6 +15610,15 @@
   "recent_closed": [
     {
       "tag": "",
+      "task": "T-00240-1315",
+      "system": "PS5-62-09 - Outdoor Normal Lighting DB  - PS5-61-IG-0007",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/17/2026 5:09:31 "
+    },
+    {
+      "tag": "",
       "task": "T-00240-1320",
       "system": "PS5-62-09 - Outdoor Normal Lighting DB  - PS5-61-IG-0007",
       "loop": "",
@@ -16678,15 +16687,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/10/2026 2:23:14 "
-    },
-    {
-      "tag": "PS5-60-IE-0004-CX01",
-      "task": "T-00618-0365",
-      "system": "PS5-60-22 - Power Gen Master UCP",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/10/2026 2:22:26 "
     }
   ]
 }
