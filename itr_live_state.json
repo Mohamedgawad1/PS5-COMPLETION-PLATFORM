@@ -1,16 +1,16 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-17 10:16:38",
-  "total_tasks_ps5": 14101,
-  "eit_total": 10379,
+  "updated": "2026-12-17 10:20:02",
+  "total_tasks_ps5": 14097,
+  "eit_total": 10375,
   "eit_by_discipline": {
     "I": 4611,
-    "E": 4683,
+    "E": 4679,
     "T": 1085
   },
   "closed": 8929,
-  "open": 1450,
+  "open": 1446,
   "today_closed": 9,
   "closed_by_discipline": {
     "I": 4106,
@@ -18,7 +18,7 @@
     "T": 528
   },
   "open_by_discipline": {
-    "E": 388,
+    "E": 384,
     "I": 505,
     "T": 557
   },
@@ -269,14 +269,14 @@
     {
       "label": "Milestone B",
       "raw": "PS5 - Milestone B",
-      "total": 1733,
+      "total": 1735,
       "closed": 1713,
-      "remaining": 20,
-      "pct": 98.8,
+      "remaining": 22,
+      "pct": 98.7,
       "status": {
         "Closed": 1713,
         "Submitted": 0,
-        "To be completed": 20,
+        "To be completed": 22,
         "Other": 0
       }
     },
@@ -353,15 +353,15 @@
     {
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
-      "total": 3264,
+      "total": 3258,
       "closed": 3154,
-      "remaining": 110,
-      "pct": 96.6,
+      "remaining": 104,
+      "pct": 96.8,
       "status": {
         "Closed": 3154,
         "Submitted": 0,
-        "To be completed": 103,
-        "Other": 7
+        "To be completed": 99,
+        "Other": 5
       }
     },
     {
@@ -3955,13 +3955,13 @@
     {
       "sid": "PS5-62-11",
       "name": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
-      "total": 19,
+      "total": 21,
       "closed": 17,
-      "open": 2,
-      "pct": 89.5,
+      "open": 4,
+      "pct": 81.0,
       "status": "IN PROGRESS",
       "by_discipline": {
-        "E": 19,
+        "E": 21,
         "I": 0,
         "T": 0
       },
@@ -4867,13 +4867,13 @@
     {
       "sid": "PS5-79-07",
       "name": "PS5-79-07 - Electrical Heat Tracing Transformer/Distribution Board 7 (PS5-79-IG-0007)",
-      "total": 74,
+      "total": 72,
       "closed": 72,
-      "open": 2,
-      "pct": 97.3,
-      "status": "IN PROGRESS",
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
-        "E": 73,
+        "E": 71,
         "I": 1,
         "T": 0
       },
@@ -4886,13 +4886,13 @@
     {
       "sid": "PS5-79-08",
       "name": "PS5-79-08 - Electrical Heat Tracing Transformer/Distribution Board 8 (PS5-79-IG-0008)",
-      "total": 74,
+      "total": 72,
       "closed": 72,
-      "open": 2,
-      "pct": 97.3,
-      "status": "IN PROGRESS",
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
-        "E": 73,
+        "E": 71,
         "I": 1,
         "T": 0
       },
@@ -4905,13 +4905,13 @@
     {
       "sid": "PS5-79-09",
       "name": "PS5-79-09 - Electrical Heat Tracing Transformer/Distribution Board 9 (PS5-79-IG-0009)",
-      "total": 74,
+      "total": 72,
       "closed": 72,
-      "open": 2,
-      "pct": 97.3,
-      "status": "IN PROGRESS",
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
-        "E": 73,
+        "E": 71,
         "I": 1,
         "T": 0
       },
@@ -11201,7 +11201,6 @@
     "T-00035-1560": "Closed",
     "T-00035-1561": "Closed",
     "T-00035-1562": "Closed",
-    "T-00035-1563": "Open",
     "T-00035-1564": "Closed",
     "T-00035-1565": "Closed",
     "T-00035-1566": "Closed",
@@ -11233,7 +11232,6 @@
     "T-00035-1592": "Closed",
     "T-00035-1593": "Closed",
     "T-00035-1594": "Closed",
-    "T-00035-1595": "Open",
     "T-00035-1596": "Closed",
     "T-00035-1597": "Closed",
     "T-00035-1598": "Closed",
@@ -11265,7 +11263,6 @@
     "T-00035-1624": "Closed",
     "T-00035-1625": "Closed",
     "T-00035-1626": "Closed",
-    "T-00035-1627": "Open",
     "T-00035-1628": "Closed",
     "T-00035-1629": "Closed",
     "T-00035-1630": "Closed",
@@ -11567,7 +11564,6 @@
     "T-00244-1560": "Closed",
     "T-00244-1561": "Closed",
     "T-00244-1562": "Closed",
-    "T-00244-1563": "Open",
     "T-00244-1564": "Closed",
     "T-00244-1565": "Closed",
     "T-00244-1566": "Closed",
@@ -11599,7 +11595,6 @@
     "T-00244-1592": "Closed",
     "T-00244-1593": "Closed",
     "T-00244-1594": "Closed",
-    "T-00244-1595": "Open",
     "T-00244-1596": "Closed",
     "T-00244-1597": "Closed",
     "T-00244-1598": "Closed",
@@ -11631,7 +11626,6 @@
     "T-00244-1624": "Closed",
     "T-00244-1625": "Closed",
     "T-00244-1626": "Closed",
-    "T-00244-1627": "Open",
     "T-00244-1628": "Closed",
     "T-00244-1629": "Closed",
     "T-00244-1630": "Closed",
@@ -15605,7 +15599,9 @@
     "T-00618-0368": "Closed",
     "T-00618-0369": "Closed",
     "T-00618-0370": "Closed",
-    "T-00618-0371": "Closed"
+    "T-00618-0371": "Closed",
+    "T-00031-1408": "Open",
+    "T-00240-1408": "Open"
   },
   "recent_closed": [
     {
