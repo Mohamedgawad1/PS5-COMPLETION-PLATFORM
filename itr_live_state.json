@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-17 08:01:57",
+  "updated": "2026-12-17 08:05:04",
   "total_tasks_ps5": 14101,
   "eit_total": 10379,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4683,
     "T": 1085
   },
-  "closed": 8925,
-  "open": 1454,
-  "today_closed": 5,
+  "closed": 8926,
+  "open": 1453,
+  "today_closed": 6,
   "closed_by_discipline": {
     "I": 4106,
-    "E": 4291,
+    "E": 4292,
     "T": 528
   },
   "open_by_discipline": {
-    "E": 392,
+    "E": 391,
     "I": 505,
     "T": 557
   },
@@ -228,15 +228,21 @@
     },
     {
       "label": "2026-12-17",
-      "E": 0,
+      "E": 1,
       "I": 5,
       "T": 0,
-      "Total": 5
+      "Total": 6
     }
   ],
-  "closed_this_week": 64,
-  "closed_this_month": 445,
+  "closed_this_week": 65,
+  "closed_this_month": 446,
   "today_milestone": [
+    {
+      "milestone": "Milestone G",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 1
+    },
     {
       "milestone": "Milestone H",
       "disc": "I",
@@ -244,7 +250,7 @@
       "count": 5
     }
   ],
-  "today_milestone_total": 5,
+  "today_milestone_total": 6,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -334,14 +340,14 @@
       "label": "Milestone G",
       "raw": "PS5 - Milestone G",
       "total": 907,
-      "closed": 884,
-      "remaining": 23,
-      "pct": 97.5,
+      "closed": 885,
+      "remaining": 22,
+      "pct": 97.6,
       "status": {
-        "Closed": 884,
+        "Closed": 885,
         "Submitted": 0,
         "To be completed": 21,
-        "Other": 2
+        "Other": 1
       }
     },
     {
@@ -3912,9 +3918,9 @@
       "sid": "PS5-62-09",
       "name": "PS5-62-09 - Outdoor Normal Lighting DB  - PS5-61-IG-0007",
       "total": 24,
-      "closed": 20,
-      "open": 4,
-      "pct": 83.3,
+      "closed": 21,
+      "open": 3,
+      "pct": 87.5,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 24,
@@ -3922,7 +3928,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 20,
+        "E": 21,
         "I": 0,
         "T": 0
       }
@@ -13242,7 +13248,7 @@
     "T-00031-1312": "Closed",
     "T-00031-1313": "Closed",
     "T-00031-1314": "Closed",
-    "T-00031-1315": "Open",
+    "T-00031-1315": "Closed",
     "T-00031-1316": "Closed",
     "T-00031-1317": "Closed",
     "T-00031-1318": "Closed",
@@ -15603,6 +15609,15 @@
   },
   "recent_closed": [
     {
+      "tag": "",
+      "task": "T-00031-1315",
+      "system": "PS5-62-09 - Outdoor Normal Lighting DB  - PS5-61-IG-0007",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/17/2026 5:04:23 "
+    },
+    {
       "tag": "PS5-71-TIT-2204-CJ01",
       "task": "T-00069-5578",
       "system": "PS5-71-12 - CFO Service Tank",
@@ -16672,15 +16687,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/10/2026 12:38:59"
-    },
-    {
-      "tag": "PS5-84-OB-0007_Lightning",
-      "task": "T-00248-0061",
-      "system": "PS5-63-01 - Electrical Earthing",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/10/2026 12:34:31"
     }
   ]
 }
