@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-18 20:58:43",
+  "updated": "2026-12-18 21:03:01",
   "total_tasks_ps5": 14097,
   "eit_total": 10375,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4679,
     "T": 1085
   },
-  "closed": 8946,
-  "open": 1429,
-  "today_closed": 8,
+  "closed": 8949,
+  "open": 1426,
+  "today_closed": 11,
   "closed_by_discipline": {
-    "I": 4111,
+    "I": 4114,
     "E": 4297,
     "T": 538
   },
   "open_by_discipline": {
     "E": 382,
-    "I": 500,
+    "I": 497,
     "T": 547
   },
   "daily": [
@@ -229,13 +229,13 @@
     {
       "label": "2026-12-18",
       "E": 1,
-      "I": 5,
+      "I": 8,
       "T": 2,
-      "Total": 8
+      "Total": 11
     }
   ],
-  "closed_this_week": 85,
-  "closed_this_month": 466,
+  "closed_this_week": 88,
+  "closed_this_month": 469,
   "today_milestone": [
     {
       "milestone": "Milestone C",
@@ -247,10 +247,10 @@
       "milestone": "Milestone D",
       "disc": "I",
       "discipline": "Instrumentation (I)",
-      "count": 5
+      "count": 8
     }
   ],
-  "today_milestone_total": 6,
+  "today_milestone_total": 9,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -298,14 +298,14 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3474,
-      "closed": 3127,
-      "remaining": 347,
-      "pct": 90.0,
+      "closed": 3130,
+      "remaining": 344,
+      "pct": 90.1,
       "status": {
-        "Closed": 3127,
+        "Closed": 3130,
         "Submitted": 0,
-        "To be completed": 343,
-        "Other": 4
+        "To be completed": 341,
+        "Other": 3
       }
     },
     {
@@ -1543,9 +1543,9 @@
       "sid": "PS5-09-03",
       "name": "PS5-09-03 - HVAC for Generator Building",
       "total": 1004,
-      "closed": 752,
-      "open": 252,
-      "pct": 74.9,
+      "closed": 755,
+      "open": 249,
+      "pct": 75.2,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 380,
@@ -1554,7 +1554,7 @@
       },
       "closed_by_discipline": {
         "E": 313,
-        "I": 437,
+        "I": 440,
         "T": 2
       }
     },
@@ -13167,9 +13167,9 @@
     "T-00067-2796": "Closed",
     "T-00067-2797": "Closed",
     "T-00067-2798": "Closed",
-    "T-00067-2799": "Open",
-    "T-00067-2800": "Open",
-    "T-00067-2801": "Open",
+    "T-00067-2799": "Closed",
+    "T-00067-2800": "Closed",
+    "T-00067-2801": "Closed",
     "T-00067-2802": "Open",
     "T-00067-2803": "Open",
     "T-00067-2804": "Open",
@@ -15605,6 +15605,33 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-09-TIT-8402",
+      "task": "T-00067-2801",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/18/2026 6:01:05 "
+    },
+    {
+      "tag": "PS5-09-TIT-8401",
+      "task": "T-00067-2800",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/18/2026 6:00:04 "
+    },
+    {
+      "tag": "PS5-09-TIT-8304",
+      "task": "T-00067-2799",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/18/2026 5:59:06 "
+    },
+    {
       "tag": "PS5-09-TIT-8303",
       "task": "T-00067-2798",
       "system": "PS5-09-03 - HVAC for Generator Building",
@@ -16656,33 +16683,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/11/2026 2:13:25 "
-    },
-    {
-      "tag": "",
-      "task": "T-00241-0470",
-      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/11/2026 2:12:16 "
-    },
-    {
-      "tag": "",
-      "task": "T-00032-0470",
-      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/11/2026 2:09:26 "
-    },
-    {
-      "tag": "",
-      "task": "T-00032-0471",
-      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/11/2026 2:08:16 "
     }
   ]
 }
