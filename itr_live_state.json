@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-18 08:35:56",
+  "updated": "2026-12-18 08:39:26",
   "total_tasks_ps5": 14097,
   "eit_total": 10375,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4679,
     "T": 1085
   },
-  "closed": 8939,
-  "open": 1436,
+  "closed": 8938,
+  "open": 1437,
   "today_closed": 0,
   "closed_by_discipline": {
     "I": 4106,
-    "E": 4297,
+    "E": 4296,
     "T": 536
   },
   "open_by_discipline": {
-    "E": 382,
+    "E": 383,
     "I": 505,
     "T": 549
   },
@@ -214,10 +214,10 @@
     },
     {
       "label": "2026-12-16",
-      "E": 5,
+      "E": 4,
       "I": 0,
       "T": 15,
-      "Total": 20
+      "Total": 19
     },
     {
       "label": "2026-12-17",
@@ -234,8 +234,8 @@
       "Total": 0
     }
   ],
-  "closed_this_week": 78,
-  "closed_this_month": 459,
+  "closed_this_week": 77,
+  "closed_this_month": 458,
   "today_milestone": [],
   "today_milestone_total": 0,
   "milestone_summary": [
@@ -271,13 +271,13 @@
       "label": "Milestone C",
       "raw": "PS5 - Milestone C",
       "total": 958,
-      "closed": 674,
-      "remaining": 284,
-      "pct": 70.4,
+      "closed": 673,
+      "remaining": 285,
+      "pct": 70.3,
       "status": {
-        "Closed": 674,
+        "Closed": 673,
         "Submitted": 0,
-        "To be completed": 284,
+        "To be completed": 285,
         "Other": 0
       }
     },
@@ -2005,17 +2005,17 @@
       "sid": "PS5-53-01",
       "name": "PS5-53-01 - Utility Water / Storage Tank",
       "total": 16,
-      "closed": 16,
-      "open": 0,
-      "pct": 100.0,
-      "status": "COMPLETE",
+      "closed": 15,
+      "open": 1,
+      "pct": 93.8,
+      "status": "IN PROGRESS",
       "by_discipline": {
         "E": 6,
         "I": 10,
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 6,
+        "E": 5,
         "I": 10,
         "T": 0
       }
@@ -11709,7 +11709,7 @@
     "T-00244-1721": "Closed",
     "T-00244-1722": "Open",
     "T-00045-0008": "Closed",
-    "T-00249-0008": "Closed",
+    "T-00249-0008": "Open",
     "T-00045-0009": "Closed",
     "T-00249-0009": "Closed",
     "T-00045-0010": "Closed",
@@ -15925,15 +15925,6 @@
       "approved": "12/16/2026 5:57:26 "
     },
     {
-      "tag": "PS5-53-TR-4100",
-      "task": "T-00249-0008",
-      "system": "PS5-53-01 - Utility Water / Storage Tank",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/16/2026 5:56:52 "
-    },
-    {
       "tag": "PS5-25-PDIT-0050",
       "task": "T-00067-2106",
       "system": "PS5-25-06 - Crude Oil Export Pumps Discharge",
@@ -16670,6 +16661,15 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/10/2026 3:05:24 "
+    },
+    {
+      "tag": "",
+      "task": "T-00240-1291",
+      "system": "PS5-62-07 - CRO Generator Electrical Building Emergency Lighting DB  - PS5-05-IG-0026",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/10/2026 2:48:11 "
     }
   ]
 }
