@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-18 21:12:49",
+  "updated": "2026-12-18 21:17:16",
   "total_tasks_ps5": 14097,
   "eit_total": 10375,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4679,
     "T": 1085
   },
-  "closed": 8949,
-  "open": 1426,
-  "today_closed": 11,
+  "closed": 8951,
+  "open": 1424,
+  "today_closed": 13,
   "closed_by_discipline": {
     "I": 4114,
-    "E": 4297,
+    "E": 4299,
     "T": 538
   },
   "open_by_discipline": {
-    "E": 382,
+    "E": 380,
     "I": 497,
     "T": 547
   },
@@ -228,14 +228,14 @@
     },
     {
       "label": "2026-12-18",
-      "E": 1,
+      "E": 3,
       "I": 8,
       "T": 2,
-      "Total": 11
+      "Total": 13
     }
   ],
-  "closed_this_week": 88,
-  "closed_this_month": 469,
+  "closed_this_week": 90,
+  "closed_this_month": 471,
   "today_milestone": [
     {
       "milestone": "Milestone C",
@@ -248,9 +248,15 @@
       "disc": "I",
       "discipline": "Instrumentation (I)",
       "count": 8
+    },
+    {
+      "milestone": "Milestone G",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 2
     }
   ],
-  "today_milestone_total": 9,
+  "today_milestone_total": 11,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -340,14 +346,14 @@
       "label": "Milestone G",
       "raw": "PS5 - Milestone G",
       "total": 907,
-      "closed": 890,
-      "remaining": 17,
-      "pct": 98.1,
+      "closed": 892,
+      "remaining": 15,
+      "pct": 98.3,
       "status": {
-        "Closed": 890,
+        "Closed": 892,
         "Submitted": 0,
-        "To be completed": 16,
-        "Other": 1
+        "To be completed": 15,
+        "Other": 0
       }
     },
     {
@@ -3671,17 +3677,17 @@
       "sid": "PS5-61-09",
       "name": "PS5-61-09 - Outdoor Power Distribution Board - PS5-61-IG-0014",
       "total": 20,
-      "closed": 18,
-      "open": 2,
-      "pct": 90.0,
-      "status": "IN PROGRESS",
+      "closed": 20,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 20,
         "I": 0,
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 18,
+        "E": 20,
         "I": 0,
         "T": 0
       }
@@ -13335,7 +13341,7 @@
     "T-00032-0463": "Closed",
     "T-00032-0464": "Closed",
     "T-00032-0465": "Closed",
-    "T-00032-0466": "Open",
+    "T-00032-0466": "Closed",
     "T-00032-0467": "Closed",
     "T-00032-0468": "Closed",
     "T-00032-0469": "Closed",
@@ -13489,7 +13495,7 @@
     "T-00241-0463": "Closed",
     "T-00241-0464": "Closed",
     "T-00241-0465": "Closed",
-    "T-00241-0466": "Open",
+    "T-00241-0466": "Closed",
     "T-00241-0467": "Closed",
     "T-00241-0468": "Closed",
     "T-00241-0469": "Closed",
@@ -15605,6 +15611,24 @@
   },
   "recent_closed": [
     {
+      "tag": "",
+      "task": "T-00241-0466",
+      "system": "PS5-61-09 - Outdoor Power Distribution Board - PS5-61-IG-0014",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/18/2026 6:15:49 "
+    },
+    {
+      "tag": "",
+      "task": "T-00032-0466",
+      "system": "PS5-61-09 - Outdoor Power Distribution Board - PS5-61-IG-0014",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/18/2026 6:13:32 "
+    },
+    {
       "tag": "PS5-09-TIT-8402",
       "task": "T-00067-2801",
       "system": "PS5-09-03 - HVAC for Generator Building",
@@ -16665,24 +16689,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/11/2026 2:24:40 "
-    },
-    {
-      "tag": "PS5 - DIESEL FUEL STORAGE AND PUMP AREA_Earthing",
-      "task": "T-00247-0137",
-      "system": "PS5-63-01 - Electrical Earthing",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/11/2026 2:21:01 "
-    },
-    {
-      "tag": "",
-      "task": "T-00241-0471",
-      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/11/2026 2:13:25 "
     }
   ]
 }
