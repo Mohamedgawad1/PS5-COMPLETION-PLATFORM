@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-18 21:22:21",
+  "updated": "2026-12-18 21:25:35",
   "total_tasks_ps5": 14097,
   "eit_total": 10375,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4679,
     "T": 1085
   },
-  "closed": 8951,
-  "open": 1424,
-  "today_closed": 13,
+  "closed": 8953,
+  "open": 1422,
+  "today_closed": 15,
   "closed_by_discipline": {
     "I": 4114,
-    "E": 4299,
+    "E": 4301,
     "T": 538
   },
   "open_by_discipline": {
-    "E": 380,
+    "E": 378,
     "I": 497,
     "T": 547
   },
@@ -228,15 +228,27 @@
     },
     {
       "label": "2026-12-18",
-      "E": 3,
+      "E": 5,
       "I": 8,
       "T": 2,
-      "Total": 13
+      "Total": 15
     }
   ],
-  "closed_this_week": 90,
-  "closed_this_month": 471,
+  "closed_this_week": 92,
+  "closed_this_month": 473,
   "today_milestone": [
+    {
+      "milestone": "Milestone A",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 1
+    },
+    {
+      "milestone": "Milestone B",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 1
+    },
     {
       "milestone": "Milestone C",
       "disc": "E",
@@ -256,19 +268,19 @@
       "count": 2
     }
   ],
-  "today_milestone_total": 11,
+  "today_milestone_total": 13,
   "milestone_summary": [
     {
       "label": "Milestone A",
       "raw": "PS5 - Milestone A",
       "total": 273,
-      "closed": 263,
-      "remaining": 10,
-      "pct": 96.3,
+      "closed": 264,
+      "remaining": 9,
+      "pct": 96.7,
       "status": {
-        "Closed": 263,
+        "Closed": 264,
         "Submitted": 0,
-        "To be completed": 10,
+        "To be completed": 9,
         "Other": 0
       }
     },
@@ -276,13 +288,13 @@
       "label": "Milestone B",
       "raw": "PS5 - Milestone B",
       "total": 1735,
-      "closed": 1713,
-      "remaining": 22,
-      "pct": 98.7,
+      "closed": 1714,
+      "remaining": 21,
+      "pct": 98.8,
       "status": {
-        "Closed": 1713,
+        "Closed": 1714,
         "Submitted": 0,
-        "To be completed": 22,
+        "To be completed": 21,
         "Other": 0
       }
     },
@@ -4114,9 +4126,9 @@
       "sid": "PS5-63-01",
       "name": "PS5-63-01 - Electrical Earthing",
       "total": 68,
-      "closed": 58,
-      "open": 10,
-      "pct": 85.3,
+      "closed": 59,
+      "open": 9,
+      "pct": 86.8,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 68,
@@ -4124,7 +4136,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 58,
+        "E": 59,
         "I": 0,
         "T": 0
       }
@@ -4152,17 +4164,17 @@
       "sid": "PS5-63-03",
       "name": "PS5-63-03 - Electrical Earthing - Generator Building",
       "total": 4,
-      "closed": 3,
-      "open": 1,
-      "pct": 75.0,
-      "status": "IN PROGRESS",
+      "closed": 4,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 4,
         "I": 0,
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 3,
+        "E": 4,
         "I": 0,
         "T": 0
       }
@@ -10833,7 +10845,7 @@
     "T-00039-0309": "Closed",
     "T-00039-0310": "Closed",
     "T-00039-0311": "Closed",
-    "T-00039-0312": "Open",
+    "T-00039-0312": "Closed",
     "T-00039-0313": "Closed",
     "T-00039-0314": "Closed",
     "T-00039-0315": "Closed",
@@ -10844,7 +10856,7 @@
     "T-00040-0056": "Open",
     "T-00040-0057": "Open",
     "T-00040-0058": "Closed",
-    "T-00040-0059": "Open",
+    "T-00040-0059": "Closed",
     "T-00040-0060": "Closed",
     "T-00040-0061": "Closed",
     "T-00040-0062": "Closed",
@@ -15611,6 +15623,24 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-84-OB-0005_Lightning",
+      "task": "T-00040-0059",
+      "system": "PS5-63-03 - Electrical Earthing - Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/18/2026 6:25:00 "
+    },
+    {
+      "tag": "PS5-86-OB-0001_Earthing",
+      "task": "T-00039-0312",
+      "system": "PS5-63-01 - Electrical Earthing",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/18/2026 6:24:46 "
+    },
+    {
       "tag": "",
       "task": "T-00241-0466",
       "system": "PS5-61-09 - Outdoor Power Distribution Board - PS5-61-IG-0014",
@@ -16671,24 +16701,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/11/2026 2:27:41 "
-    },
-    {
-      "tag": "PS5-09-LB-0008-CX01",
-      "task": "T-00071-0025",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/11/2026 2:27:07 "
-    },
-    {
-      "tag": "PS5 - FENCE EAST AREA_Earthing",
-      "task": "T-00247-0140",
-      "system": "PS5-63-01 - Electrical Earthing",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/11/2026 2:24:40 "
     }
   ]
 }
