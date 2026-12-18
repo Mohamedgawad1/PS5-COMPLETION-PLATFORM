@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-17 17:28:54",
+  "updated": "2026-12-18 07:25:48",
   "total_tasks_ps5": 14097,
   "eit_total": 10375,
   "eit_by_discipline": {
@@ -9,27 +9,20 @@
     "E": 4679,
     "T": 1085
   },
-  "closed": 8936,
-  "open": 1439,
-  "today_closed": 16,
+  "closed": 8938,
+  "open": 1437,
+  "today_closed": 0,
   "closed_by_discipline": {
     "I": 4106,
-    "E": 4295,
+    "E": 4297,
     "T": 535
   },
   "open_by_discipline": {
-    "E": 384,
+    "E": 382,
     "I": 505,
     "T": 550
   },
   "daily": [
-    {
-      "label": "2026-11-18",
-      "E": 17,
-      "I": 50,
-      "T": 0,
-      "Total": 67
-    },
     {
       "label": "2026-11-19",
       "E": 25,
@@ -228,35 +221,23 @@
     },
     {
       "label": "2026-12-17",
-      "E": 4,
+      "E": 6,
       "I": 5,
       "T": 7,
-      "Total": 16
-    }
-  ],
-  "closed_this_week": 75,
-  "closed_this_month": 456,
-  "today_milestone": [
-    {
-      "milestone": "Milestone C",
-      "disc": "T",
-      "discipline": "Telecom (T)",
-      "count": 1
+      "Total": 18
     },
     {
-      "milestone": "Milestone G",
-      "disc": "E",
-      "discipline": "Electrical (E)",
-      "count": 4
-    },
-    {
-      "milestone": "Milestone H",
-      "disc": "I",
-      "discipline": "Instrumentation (I)",
-      "count": 5
+      "label": "2026-12-18",
+      "E": 0,
+      "I": 0,
+      "T": 0,
+      "Total": 0
     }
   ],
-  "today_milestone_total": 10,
+  "closed_this_week": 77,
+  "closed_this_month": 458,
+  "today_milestone": [],
+  "today_milestone_total": 0,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -346,13 +327,13 @@
       "label": "Milestone G",
       "raw": "PS5 - Milestone G",
       "total": 907,
-      "closed": 888,
-      "remaining": 19,
-      "pct": 97.9,
+      "closed": 890,
+      "remaining": 17,
+      "pct": 98.1,
       "status": {
-        "Closed": 888,
+        "Closed": 890,
         "Submitted": 0,
-        "To be completed": 19,
+        "To be completed": 17,
         "Other": 0
       }
     },
@@ -3772,9 +3753,9 @@
       "sid": "PS5-62-01",
       "name": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
       "total": 64,
-      "closed": 56,
-      "open": 8,
-      "pct": 87.5,
+      "closed": 58,
+      "open": 6,
+      "pct": 90.6,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 64,
@@ -3782,7 +3763,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 56,
+        "E": 58,
         "I": 0,
         "T": 0
       }
@@ -13284,7 +13265,7 @@
     "T-00031-1348": "Open",
     "T-00031-1349": "Closed",
     "T-00031-1350": "Closed",
-    "T-00031-1351": "Open",
+    "T-00031-1351": "Closed",
     "T-00031-1352": "Open",
     "T-00031-1353": "Closed",
     "T-00031-1354": "Closed",
@@ -13438,7 +13419,7 @@
     "T-00240-1348": "Open",
     "T-00240-1349": "Closed",
     "T-00240-1350": "Closed",
-    "T-00240-1351": "Open",
+    "T-00240-1351": "Closed",
     "T-00240-1352": "Open",
     "T-00240-1353": "Closed",
     "T-00240-1354": "Closed",
@@ -15611,6 +15592,24 @@
   },
   "recent_closed": [
     {
+      "tag": "",
+      "task": "T-00031-1351",
+      "system": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/17/2026 2:42:37 "
+    },
+    {
+      "tag": "",
+      "task": "T-00240-1351",
+      "system": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/17/2026 2:39:27 "
+    },
+    {
       "tag": "PS5-08-85DC-0011-CJ01",
       "task": "T-00621-3412",
       "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
@@ -16671,24 +16670,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/10/2026 2:48:11 "
-    },
-    {
-      "tag": "",
-      "task": "T-00031-1291",
-      "system": "PS5-62-07 - CRO Generator Electrical Building Emergency Lighting DB  - PS5-05-IG-0026",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/10/2026 2:47:01 "
-    },
-    {
-      "tag": "",
-      "task": "T-00240-1344",
-      "system": "PS5-62-11 - CRO Generator Electrical Building Normal L&SP DB  - PS5-61-IG-0016",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/10/2026 2:42:23 "
     }
   ]
 }
