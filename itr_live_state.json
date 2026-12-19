@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-19 09:57:15",
+  "updated": "2026-12-19 10:00:14",
   "total_tasks_ps5": 14097,
   "eit_total": 10375,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4679,
     "T": 1085
   },
-  "closed": 8954,
-  "open": 1421,
-  "today_closed": 0,
+  "closed": 8955,
+  "open": 1420,
+  "today_closed": 1,
   "closed_by_discipline": {
     "I": 4114,
-    "E": 4302,
+    "E": 4303,
     "T": 538
   },
   "open_by_discipline": {
-    "E": 377,
+    "E": 376,
     "I": 497,
     "T": 547
   },
@@ -228,16 +228,23 @@
     },
     {
       "label": "2026-12-19",
-      "E": 0,
+      "E": 1,
       "I": 0,
       "T": 0,
-      "Total": 0
+      "Total": 1
     }
   ],
-  "closed_this_week": 93,
-  "closed_this_month": 474,
-  "today_milestone": [],
-  "today_milestone_total": 0,
+  "closed_this_week": 94,
+  "closed_this_month": 475,
+  "today_milestone": [
+    {
+      "milestone": "Milestone I",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 1
+    }
+  ],
+  "today_milestone_total": 1,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -291,8 +298,8 @@
       "status": {
         "Closed": 3130,
         "Submitted": 0,
-        "To be completed": 341,
-        "Other": 3
+        "To be completed": 340,
+        "Other": 4
       }
     },
     {
@@ -355,14 +362,14 @@
       "label": "Milestone I",
       "raw": "PS5 - Milestone I",
       "total": 788,
-      "closed": 216,
-      "remaining": 572,
-      "pct": 27.4,
+      "closed": 217,
+      "remaining": 571,
+      "pct": 27.5,
       "status": {
-        "Closed": 216,
+        "Closed": 217,
         "Submitted": 1,
         "To be completed": 565,
-        "Other": 6
+        "Other": 5
       }
     }
   ],
@@ -1948,9 +1955,9 @@
       "sid": "PS5-50-01",
       "name": "PS5-50-01 - Water Well Submersible Pumps (3100)",
       "total": 12,
-      "closed": 7,
-      "open": 5,
-      "pct": 58.3,
+      "closed": 8,
+      "open": 4,
+      "pct": 66.7,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 5,
@@ -1958,7 +1965,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 2,
+        "E": 3,
         "I": 5,
         "T": 0
       }
@@ -13797,7 +13804,7 @@
     "T-00608-0408": "Closed",
     "T-00608-0409": "Closed",
     "T-00608-0410": "Closed",
-    "T-00608-0411": "Open",
+    "T-00608-0411": "Closed",
     "T-00608-0412": "Open",
     "T-00608-0413": "Closed",
     "T-00608-0414": "Closed",
@@ -15592,6 +15599,15 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-50-IE-0001-CL01",
+      "task": "T-00608-0411",
+      "system": "PS5-50-01 - Water Well Submersible Pumps (3100)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/19/2026 6:58:05 "
+    },
+    {
       "tag": "PS5-86-OB-0004_Lightning",
       "task": "T-00040-0065",
       "system": "PS5-63-01 - Electrical Earthing",
@@ -16661,15 +16677,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/11/2026 2:29:29 "
-    },
-    {
-      "tag": "PS5-53-LA-0001-CX01",
-      "task": "T-00071-0026",
-      "system": "PS5-53-04 - Water Treatment Purification Package",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/11/2026 2:28:20 "
     }
   ]
 }
