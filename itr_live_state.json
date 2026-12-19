@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-19 10:04:04",
+  "updated": "2026-12-19 10:07:03",
   "total_tasks_ps5": 14097,
   "eit_total": 10375,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4679,
     "T": 1085
   },
-  "closed": 8957,
-  "open": 1418,
-  "today_closed": 3,
+  "closed": 8959,
+  "open": 1416,
+  "today_closed": 5,
   "closed_by_discipline": {
     "I": 4114,
-    "E": 4305,
+    "E": 4307,
     "T": 538
   },
   "open_by_discipline": {
-    "E": 374,
+    "E": 372,
     "I": 497,
     "T": 547
   },
@@ -228,20 +228,20 @@
     },
     {
       "label": "2026-12-19",
-      "E": 3,
+      "E": 5,
       "I": 0,
       "T": 0,
-      "Total": 3
+      "Total": 5
     }
   ],
-  "closed_this_week": 96,
-  "closed_this_month": 477,
+  "closed_this_week": 98,
+  "closed_this_month": 479,
   "today_milestone": [
     {
       "milestone": "Milestone D",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 2
+      "count": 4
     },
     {
       "milestone": "Milestone I",
@@ -250,7 +250,7 @@
       "count": 1
     }
   ],
-  "today_milestone_total": 3,
+  "today_milestone_total": 5,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -298,13 +298,13 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3474,
-      "closed": 3132,
-      "remaining": 342,
+      "closed": 3134,
+      "remaining": 340,
       "pct": 90.2,
       "status": {
-        "Closed": 3132,
+        "Closed": 3134,
         "Submitted": 0,
-        "To be completed": 339,
+        "To be completed": 337,
         "Other": 3
       }
     },
@@ -1543,9 +1543,9 @@
       "sid": "PS5-09-03",
       "name": "PS5-09-03 - HVAC for Generator Building",
       "total": 1004,
-      "closed": 757,
-      "open": 247,
-      "pct": 75.4,
+      "closed": 759,
+      "open": 245,
+      "pct": 75.6,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 380,
@@ -1553,7 +1553,7 @@
         "T": 4
       },
       "closed_by_discipline": {
-        "E": 315,
+        "E": 317,
         "I": 440,
         "T": 2
       }
@@ -13094,8 +13094,8 @@
     "T-00075-0399": "Open",
     "T-00075-0400": "Open",
     "T-00238-0819": "Closed",
-    "T-00238-0820": "Open",
-    "T-00238-0821": "Open",
+    "T-00238-0820": "Closed",
+    "T-00238-0821": "Closed",
     "T-00067-2728": "Open",
     "T-00067-2729": "Open",
     "T-00067-2730": "Open",
@@ -15605,6 +15605,24 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-61-IH-0004D",
+      "task": "T-00238-0821",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/19/2026 7:05:31 "
+    },
+    {
+      "tag": "PS5-61-IH-0004C",
+      "task": "T-00238-0820",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/19/2026 7:04:20 "
+    },
+    {
       "tag": "PS5-61-IH-0004B",
       "task": "T-00238-0561",
       "system": "PS5-09-03 - HVAC for Generator Building",
@@ -16665,24 +16683,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/11/2026 2:32:33 "
-    },
-    {
-      "tag": "PS5-82-LA-0001-CX01",
-      "task": "T-00071-0031",
-      "system": "PS5-82-03 - Sewage Treatment Plant Package (UCP)",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/11/2026 2:31:39 "
-    },
-    {
-      "tag": "PS5-74-LB-5101-CX01",
-      "task": "T-00071-0030",
-      "system": "PS5-74-02 - N2 Generation Skid (UCP)",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/11/2026 2:30:35 "
     }
   ]
 }
