@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-18 21:57:28",
+  "updated": "2026-12-19 07:41:14",
   "total_tasks_ps5": 14097,
   "eit_total": 10375,
   "eit_by_discipline": {
@@ -11,7 +11,7 @@
   },
   "closed": 8954,
   "open": 1421,
-  "today_closed": 16,
+  "today_closed": 0,
   "closed_by_discipline": {
     "I": 4114,
     "E": 4302,
@@ -23,13 +23,6 @@
     "T": 547
   },
   "daily": [
-    {
-      "label": "2026-11-19",
-      "E": 25,
-      "I": 25,
-      "T": 0,
-      "Total": 50
-    },
     {
       "label": "2026-11-20",
       "E": 34,
@@ -232,43 +225,19 @@
       "I": 8,
       "T": 2,
       "Total": 16
+    },
+    {
+      "label": "2026-12-19",
+      "E": 0,
+      "I": 0,
+      "T": 0,
+      "Total": 0
     }
   ],
   "closed_this_week": 93,
   "closed_this_month": 474,
-  "today_milestone": [
-    {
-      "milestone": "Milestone A",
-      "disc": "E",
-      "discipline": "Electrical (E)",
-      "count": 2
-    },
-    {
-      "milestone": "Milestone B",
-      "disc": "E",
-      "discipline": "Electrical (E)",
-      "count": 1
-    },
-    {
-      "milestone": "Milestone C",
-      "disc": "E",
-      "discipline": "Electrical (E)",
-      "count": 1
-    },
-    {
-      "milestone": "Milestone D",
-      "disc": "I",
-      "discipline": "Instrumentation (I)",
-      "count": 8
-    },
-    {
-      "milestone": "Milestone G",
-      "disc": "E",
-      "discipline": "Electrical (E)",
-      "count": 2
-    }
-  ],
-  "today_milestone_total": 14,
+  "today_milestone": [],
+  "today_milestone_total": 0,
   "milestone_summary": [
     {
       "label": "Milestone A",
