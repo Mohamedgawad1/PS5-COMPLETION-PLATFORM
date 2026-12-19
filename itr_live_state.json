@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-18 21:25:35",
+  "updated": "2026-12-18 21:32:47",
   "total_tasks_ps5": 14097,
   "eit_total": 10375,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4679,
     "T": 1085
   },
-  "closed": 8953,
-  "open": 1422,
-  "today_closed": 15,
+  "closed": 8954,
+  "open": 1421,
+  "today_closed": 16,
   "closed_by_discipline": {
     "I": 4114,
-    "E": 4301,
+    "E": 4302,
     "T": 538
   },
   "open_by_discipline": {
-    "E": 378,
+    "E": 377,
     "I": 497,
     "T": 547
   },
@@ -228,20 +228,20 @@
     },
     {
       "label": "2026-12-18",
-      "E": 5,
+      "E": 6,
       "I": 8,
       "T": 2,
-      "Total": 15
+      "Total": 16
     }
   ],
-  "closed_this_week": 92,
-  "closed_this_month": 473,
+  "closed_this_week": 93,
+  "closed_this_month": 474,
   "today_milestone": [
     {
       "milestone": "Milestone A",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 1
+      "count": 2
     },
     {
       "milestone": "Milestone B",
@@ -268,19 +268,19 @@
       "count": 2
     }
   ],
-  "today_milestone_total": 13,
+  "today_milestone_total": 14,
   "milestone_summary": [
     {
       "label": "Milestone A",
       "raw": "PS5 - Milestone A",
       "total": 273,
-      "closed": 264,
-      "remaining": 9,
-      "pct": 96.7,
+      "closed": 265,
+      "remaining": 8,
+      "pct": 97.1,
       "status": {
-        "Closed": 264,
+        "Closed": 265,
         "Submitted": 0,
-        "To be completed": 9,
+        "To be completed": 8,
         "Other": 0
       }
     },
@@ -4126,9 +4126,9 @@
       "sid": "PS5-63-01",
       "name": "PS5-63-01 - Electrical Earthing",
       "total": 68,
-      "closed": 59,
-      "open": 9,
-      "pct": 86.8,
+      "closed": 60,
+      "open": 8,
+      "pct": 88.2,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 68,
@@ -4136,7 +4136,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 59,
+        "E": 60,
         "I": 0,
         "T": 0
       }
@@ -10862,7 +10862,7 @@
     "T-00040-0062": "Closed",
     "T-00040-0063": "Open",
     "T-00040-0064": "Closed",
-    "T-00040-0065": "Open",
+    "T-00040-0065": "Closed",
     "T-00247-0134": "Closed",
     "T-00247-0135": "Open",
     "T-00247-0136": "Closed",
@@ -15623,6 +15623,15 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-86-OB-0004_Lightning",
+      "task": "T-00040-0065",
+      "system": "PS5-63-01 - Electrical Earthing",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/18/2026 6:26:45 "
+    },
+    {
       "tag": "PS5-84-OB-0005_Lightning",
       "task": "T-00040-0059",
       "system": "PS5-63-03 - Electrical Earthing - Generator Building",
@@ -16692,15 +16701,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/11/2026 2:28:20 "
-    },
-    {
-      "tag": "PS5 - FENCE SOUTH WEST AREA_Earthing",
-      "task": "T-00247-0141",
-      "system": "PS5-63-01 - Electrical Earthing",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/11/2026 2:27:41 "
     }
   ]
 }
