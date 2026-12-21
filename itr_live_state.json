@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-20 17:30:32",
+  "updated": "2026-12-21 07:25:47",
   "total_tasks_ps5": 14097,
   "eit_total": 10375,
   "eit_by_discipline": {
@@ -9,27 +9,20 @@
     "E": 4679,
     "T": 1085
   },
-  "closed": 8964,
-  "open": 1411,
+  "closed": 8971,
+  "open": 1404,
   "today_closed": 0,
   "closed_by_discipline": {
-    "I": 4118,
-    "E": 4308,
+    "I": 4121,
+    "E": 4312,
     "T": 538
   },
   "open_by_discipline": {
-    "E": 371,
-    "I": 493,
+    "E": 367,
+    "I": 490,
     "T": 547
   },
   "daily": [
-    {
-      "label": "2026-11-21",
-      "E": 6,
-      "I": 9,
-      "T": 4,
-      "Total": 19
-    },
     {
       "label": "2026-11-22",
       "E": 11,
@@ -228,14 +221,21 @@
     },
     {
       "label": "2026-12-20",
+      "E": 4,
+      "I": 3,
+      "T": 0,
+      "Total": 7
+    },
+    {
+      "label": "2026-12-21",
       "E": 0,
       "I": 0,
       "T": 0,
       "Total": 0
     }
   ],
-  "closed_this_week": 103,
-  "closed_this_month": 484,
+  "closed_this_week": 0,
+  "closed_this_month": 491,
   "today_milestone": [],
   "today_milestone_total": 0,
   "milestone_summary": [
@@ -285,14 +285,14 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3474,
-      "closed": 3138,
-      "remaining": 336,
-      "pct": 90.3,
+      "closed": 3143,
+      "remaining": 331,
+      "pct": 90.5,
       "status": {
-        "Closed": 3138,
+        "Closed": 3143,
         "Submitted": 0,
-        "To be completed": 333,
-        "Other": 3
+        "To be completed": 329,
+        "Other": 2
       }
     },
     {
@@ -327,13 +327,13 @@
       "label": "Milestone G",
       "raw": "PS5 - Milestone G",
       "total": 907,
-      "closed": 892,
-      "remaining": 15,
-      "pct": 98.3,
+      "closed": 894,
+      "remaining": 13,
+      "pct": 98.6,
       "status": {
-        "Closed": 892,
+        "Closed": 894,
         "Submitted": 0,
-        "To be completed": 15,
+        "To be completed": 13,
         "Other": 0
       }
     },
@@ -1530,9 +1530,9 @@
       "sid": "PS5-09-03",
       "name": "PS5-09-03 - HVAC for Generator Building",
       "total": 1004,
-      "closed": 763,
-      "open": 241,
-      "pct": 76.0,
+      "closed": 768,
+      "open": 236,
+      "pct": 76.5,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 380,
@@ -1540,8 +1540,8 @@
         "T": 4
       },
       "closed_by_discipline": {
-        "E": 317,
-        "I": 444,
+        "E": 319,
+        "I": 447,
         "T": 2
       }
     },
@@ -3753,9 +3753,9 @@
       "sid": "PS5-62-01",
       "name": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
       "total": 64,
-      "closed": 58,
-      "open": 6,
-      "pct": 90.6,
+      "closed": 60,
+      "open": 4,
+      "pct": 93.8,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 64,
@@ -3763,7 +3763,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 58,
+        "E": 60,
         "I": 0,
         "T": 0
       }
@@ -12383,8 +12383,8 @@
     "T-00024-3670": "Closed",
     "T-00024-3671": "Closed",
     "T-00024-3672": "Closed",
-    "T-00024-3673": "Open",
-    "T-00024-3674": "Open",
+    "T-00024-3673": "Closed",
+    "T-00024-3674": "Closed",
     "T-00024-3675": "Closed",
     "T-00024-3676": "Closed",
     "T-00024-3677": "Closed",
@@ -12930,7 +12930,7 @@
     "T-00254-11711": "Closed",
     "T-00254-11712": "Closed",
     "T-00254-11713": "Closed",
-    "T-00254-11714": "Open",
+    "T-00254-11714": "Closed",
     "T-00254-11715": "Closed",
     "T-00254-11716": "Closed",
     "T-00254-11717": "Closed",
@@ -13084,8 +13084,8 @@
     "T-00238-0820": "Closed",
     "T-00238-0821": "Closed",
     "T-00067-2728": "Open",
-    "T-00067-2729": "Open",
-    "T-00067-2730": "Open",
+    "T-00067-2729": "Closed",
+    "T-00067-2730": "Closed",
     "T-00067-2731": "Closed",
     "T-00067-2732": "Closed",
     "T-00067-2733": "Closed",
@@ -13274,7 +13274,7 @@
     "T-00031-1357": "Open",
     "T-00031-1358": "Closed",
     "T-00031-1359": "Closed",
-    "T-00031-1360": "Open",
+    "T-00031-1360": "Closed",
     "T-00031-1361": "Closed",
     "T-00031-1362": "Closed",
     "T-00031-1363": "Closed",
@@ -13428,7 +13428,7 @@
     "T-00240-1357": "Open",
     "T-00240-1358": "Closed",
     "T-00240-1359": "Closed",
-    "T-00240-1360": "Open",
+    "T-00240-1360": "Closed",
     "T-00240-1361": "Closed",
     "T-00240-1362": "Closed",
     "T-00240-1363": "Closed",
@@ -15592,6 +15592,69 @@
   },
   "recent_closed": [
     {
+      "tag": "",
+      "task": "T-00031-1360",
+      "system": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/20/2026 5:12:22 "
+    },
+    {
+      "tag": "",
+      "task": "T-00240-1360",
+      "system": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/20/2026 5:03:57 "
+    },
+    {
+      "tag": "PS5-09-AH-8403",
+      "task": "T-00067-2730",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/20/2026 4:52:44 "
+    },
+    {
+      "tag": "PS5-09-AH-8402",
+      "task": "T-00067-2729",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/20/2026 4:46:49 "
+    },
+    {
+      "tag": "PS5-09-IES-8403B-CD01",
+      "task": "T-00024-3674",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/20/2026 4:43:20 "
+    },
+    {
+      "tag": "PS5-09-IES-8403A-CD01",
+      "task": "T-00024-3673",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/20/2026 4:41:54 "
+    },
+    {
+      "tag": "PS5-09-FD-0033-CU01",
+      "task": "T-00254-11714",
+      "system": "PS5-09-03 - HVAC for Generator Building",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/20/2026 4:36:31 "
+    },
+    {
       "tag": "PS5-84-OB-0005",
       "task": "T-00042-0169",
       "system": "PS5-84-01 - Generator Building",
@@ -16607,69 +16670,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/12/2026 12:39:32"
-    },
-    {
-      "tag": "PS5-08-52CM-0075-CA01",
-      "task": "T-00624-0807",
-      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/12/2026 12:38:23"
-    },
-    {
-      "tag": "PS5-08-52CM-0071-CA01",
-      "task": "T-00621-3120",
-      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/12/2026 12:38:15"
-    },
-    {
-      "tag": "PS5-08-52CM-0076-CA01",
-      "task": "T-00624-0808",
-      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/12/2026 12:37:20"
-    },
-    {
-      "tag": "PS5-08-52CM-0077-CA01",
-      "task": "T-00624-0809",
-      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/12/2026 12:37:15"
-    },
-    {
-      "tag": "PS5-08-52CM-0078-CA01",
-      "task": "T-00624-0810",
-      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/12/2026 12:33:54"
-    },
-    {
-      "tag": "PS5-61-IG-0012B-CX01",
-      "task": "T-00618-0368",
-      "system": "PS5-25-03 - Crude Oil Export Pump B",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/12/2026 12:32:55"
-    },
-    {
-      "tag": "PS5-08-52CM-0071-CA01",
-      "task": "T-00624-0803",
-      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/12/2026 12:32:44"
     }
   ]
 }
