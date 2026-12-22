@@ -1,16 +1,16 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-22 10:33:36",
-  "total_tasks_ps5": 14097,
-  "eit_total": 10375,
+  "updated": "2026-12-22 10:39:00",
+  "total_tasks_ps5": 14103,
+  "eit_total": 10381,
   "eit_by_discipline": {
     "I": 4611,
-    "E": 4679,
+    "E": 4685,
     "T": 1085
   },
   "closed": 8971,
-  "open": 1404,
+  "open": 1410,
   "today_closed": 0,
   "closed_by_discipline": {
     "I": 4121,
@@ -18,7 +18,7 @@
     "T": 538
   },
   "open_by_discipline": {
-    "E": 367,
+    "E": 373,
     "I": 490,
     "T": 547
   },
@@ -340,15 +340,15 @@
     {
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
-      "total": 3258,
+      "total": 3264,
       "closed": 3154,
-      "remaining": 104,
-      "pct": 96.8,
+      "remaining": 110,
+      "pct": 96.6,
       "status": {
         "Closed": 3154,
         "Submitted": 0,
-        "To be completed": 99,
-        "Other": 5
+        "To be completed": 103,
+        "Other": 7
       }
     },
     {
@@ -4854,13 +4854,13 @@
     {
       "sid": "PS5-79-07",
       "name": "PS5-79-07 - Electrical Heat Tracing Transformer/Distribution Board 7 (PS5-79-IG-0007)",
-      "total": 72,
+      "total": 74,
       "closed": 72,
-      "open": 0,
-      "pct": 100.0,
-      "status": "COMPLETE",
+      "open": 2,
+      "pct": 97.3,
+      "status": "IN PROGRESS",
       "by_discipline": {
-        "E": 71,
+        "E": 73,
         "I": 1,
         "T": 0
       },
@@ -4873,13 +4873,13 @@
     {
       "sid": "PS5-79-08",
       "name": "PS5-79-08 - Electrical Heat Tracing Transformer/Distribution Board 8 (PS5-79-IG-0008)",
-      "total": 72,
+      "total": 74,
       "closed": 72,
-      "open": 0,
-      "pct": 100.0,
-      "status": "COMPLETE",
+      "open": 2,
+      "pct": 97.3,
+      "status": "IN PROGRESS",
       "by_discipline": {
-        "E": 71,
+        "E": 73,
         "I": 1,
         "T": 0
       },
@@ -4892,13 +4892,13 @@
     {
       "sid": "PS5-79-09",
       "name": "PS5-79-09 - Electrical Heat Tracing Transformer/Distribution Board 9 (PS5-79-IG-0009)",
-      "total": 72,
+      "total": 74,
       "closed": 72,
-      "open": 0,
-      "pct": 100.0,
-      "status": "COMPLETE",
+      "open": 2,
+      "pct": 97.3,
+      "status": "IN PROGRESS",
       "by_discipline": {
-        "E": 71,
+        "E": 73,
         "I": 1,
         "T": 0
       },
@@ -11188,6 +11188,7 @@
     "T-00035-1560": "Closed",
     "T-00035-1561": "Closed",
     "T-00035-1562": "Closed",
+    "T-00035-1563": "Open",
     "T-00035-1564": "Closed",
     "T-00035-1565": "Closed",
     "T-00035-1566": "Closed",
@@ -11219,6 +11220,7 @@
     "T-00035-1592": "Closed",
     "T-00035-1593": "Closed",
     "T-00035-1594": "Closed",
+    "T-00035-1595": "Open",
     "T-00035-1596": "Closed",
     "T-00035-1597": "Closed",
     "T-00035-1598": "Closed",
@@ -11250,6 +11252,7 @@
     "T-00035-1624": "Closed",
     "T-00035-1625": "Closed",
     "T-00035-1626": "Closed",
+    "T-00035-1627": "Open",
     "T-00035-1628": "Closed",
     "T-00035-1629": "Closed",
     "T-00035-1630": "Closed",
@@ -11551,6 +11554,7 @@
     "T-00244-1560": "Closed",
     "T-00244-1561": "Closed",
     "T-00244-1562": "Closed",
+    "T-00244-1563": "Open",
     "T-00244-1564": "Closed",
     "T-00244-1565": "Closed",
     "T-00244-1566": "Closed",
@@ -11582,6 +11586,7 @@
     "T-00244-1592": "Closed",
     "T-00244-1593": "Closed",
     "T-00244-1594": "Closed",
+    "T-00244-1595": "Open",
     "T-00244-1596": "Closed",
     "T-00244-1597": "Closed",
     "T-00244-1598": "Closed",
@@ -11613,6 +11618,7 @@
     "T-00244-1624": "Closed",
     "T-00244-1625": "Closed",
     "T-00244-1626": "Closed",
+    "T-00244-1627": "Open",
     "T-00244-1628": "Closed",
     "T-00244-1629": "Closed",
     "T-00244-1630": "Closed",
