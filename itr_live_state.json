@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-22 16:48:45",
+  "updated": "2026-12-22 17:06:05",
   "total_tasks_ps5": 14103,
   "eit_total": 10381,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4685,
     "T": 1085
   },
-  "closed": 8971,
-  "open": 1410,
-  "today_closed": 0,
+  "closed": 8978,
+  "open": 1403,
+  "today_closed": 7,
   "closed_by_discipline": {
-    "I": 4121,
+    "I": 4128,
     "E": 4312,
     "T": 538
   },
   "open_by_discipline": {
     "E": 373,
-    "I": 490,
+    "I": 483,
     "T": 547
   },
   "daily": [
@@ -229,15 +229,22 @@
     {
       "label": "2026-12-22",
       "E": 0,
-      "I": 0,
+      "I": 7,
       "T": 0,
-      "Total": 0
+      "Total": 7
     }
   ],
-  "closed_this_week": 0,
-  "closed_this_month": 491,
-  "today_milestone": [],
-  "today_milestone_total": 0,
+  "closed_this_week": 7,
+  "closed_this_month": 498,
+  "today_milestone": [
+    {
+      "milestone": "Milestone H",
+      "disc": "I",
+      "discipline": "Instrumentation (I)",
+      "count": 7
+    }
+  ],
+  "today_milestone_total": 7,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -341,26 +348,26 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3154,
-      "remaining": 110,
-      "pct": 96.6,
+      "closed": 3161,
+      "remaining": 103,
+      "pct": 96.8,
       "status": {
-        "Closed": 3154,
+        "Closed": 3161,
         "Submitted": 0,
-        "To be completed": 103,
-        "Other": 7
+        "To be completed": 95,
+        "Other": 8
       }
     },
     {
       "label": "Milestone I",
       "raw": "PS5 - Milestone I",
       "total": 788,
-      "closed": 217,
-      "remaining": 571,
-      "pct": 27.5,
+      "closed": 218,
+      "remaining": 570,
+      "pct": 27.7,
       "status": {
-        "Closed": 217,
-        "Submitted": 2,
+        "Closed": 218,
+        "Submitted": 1,
         "To be completed": 563,
         "Other": 6
       }
@@ -1568,10 +1575,10 @@
       "sid": "PS5-25-01",
       "name": "PS5-25-01 - Export Pipeline Pig Receiver",
       "total": 100,
-      "closed": 96,
-      "open": 4,
-      "pct": 96.0,
-      "status": "IN PROGRESS",
+      "closed": 100,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 15,
         "I": 85,
@@ -1579,7 +1586,7 @@
       },
       "closed_by_discipline": {
         "E": 15,
-        "I": 81,
+        "I": 85,
         "T": 0
       }
     },
@@ -1682,9 +1689,9 @@
       "sid": "PS5-25-07",
       "name": "PS5-25-07 - Export Pipeline Pig Launcher",
       "total": 85,
-      "closed": 81,
-      "open": 4,
-      "pct": 95.3,
+      "closed": 84,
+      "open": 1,
+      "pct": 98.8,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 12,
@@ -1693,7 +1700,7 @@
       },
       "closed_by_discipline": {
         "E": 12,
-        "I": 69,
+        "I": 72,
         "T": 0
       }
     },
@@ -13176,14 +13183,14 @@
     "T-00284-0210": "Open",
     "T-00284-0211": "Open",
     "T-00284-0212": "Open",
-    "T-00067-2929": "Open",
-    "T-00067-2930": "Open",
-    "T-00067-2931": "Open",
-    "T-00067-2932": "Open",
+    "T-00067-2929": "Closed",
+    "T-00067-2930": "Closed",
+    "T-00067-2931": "Closed",
+    "T-00067-2932": "Closed",
     "T-00067-2933": "Open",
-    "T-00067-2934": "Open",
-    "T-00067-2935": "Open",
-    "T-00067-2936": "Open",
+    "T-00067-2934": "Closed",
+    "T-00067-2935": "Closed",
+    "T-00067-2936": "Closed",
     "T-00031-1264": "Open",
     "T-00031-1265": "Open",
     "T-00031-1266": "Open",
@@ -15598,6 +15605,69 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-23-SPZM-0003D",
+      "task": "T-00067-2932",
+      "system": "PS5-25-01 - Export Pipeline Pig Receiver",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/22/2026 1:58:35 "
+    },
+    {
+      "tag": "PS5-23-SPZM-0003C",
+      "task": "T-00067-2931",
+      "system": "PS5-25-01 - Export Pipeline Pig Receiver",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/22/2026 1:57:38 "
+    },
+    {
+      "tag": "PS5-23-SPZM-0003B",
+      "task": "T-00067-2930",
+      "system": "PS5-25-01 - Export Pipeline Pig Receiver",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/22/2026 1:56:24 "
+    },
+    {
+      "tag": "PS5-23-SPZM-0004B",
+      "task": "T-00067-2934",
+      "system": "PS5-25-07 - Export Pipeline Pig Launcher",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/22/2026 1:55:35 "
+    },
+    {
+      "tag": "PS5-23-SPZM-0003A",
+      "task": "T-00067-2929",
+      "system": "PS5-25-01 - Export Pipeline Pig Receiver",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/22/2026 1:54:22 "
+    },
+    {
+      "tag": "PS5-23-SPZM-0004C",
+      "task": "T-00067-2935",
+      "system": "PS5-25-07 - Export Pipeline Pig Launcher",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/22/2026 1:54:09 "
+    },
+    {
+      "tag": "PS5-23-SPZM-0004D",
+      "task": "T-00067-2936",
+      "system": "PS5-25-07 - Export Pipeline Pig Launcher",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/22/2026 1:52:50 "
+    },
+    {
       "tag": "",
       "task": "T-00031-1360",
       "system": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
@@ -16613,69 +16683,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/12/2026 2:11:27 "
-    },
-    {
-      "tag": "PS5-08-52CM-0076-CA01",
-      "task": "T-00621-3125",
-      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/12/2026 2:08:59 "
-    },
-    {
-      "tag": "PS5-08-52CM-0075-CA01",
-      "task": "T-00621-3124",
-      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/12/2026 2:05:54 "
-    },
-    {
-      "tag": "PS5-08-52CM-0074-CA01",
-      "task": "T-00621-3123",
-      "system": "PS5-08-52b - Process & Security CCTV (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/12/2026 12:47:45"
-    },
-    {
-      "tag": "PS5-08-52CM-0073-CA01",
-      "task": "T-00621-3122",
-      "system": "PS5-08-52b - Process & Security CCTV (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/12/2026 12:44:31"
-    },
-    {
-      "tag": "PS5-08-52CM-0074-CA01",
-      "task": "T-00624-0806",
-      "system": "PS5-08-52b - Process & Security CCTV (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/12/2026 12:41:07"
-    },
-    {
-      "tag": "PS5-08-52CM-0072-CA01",
-      "task": "T-00621-3121",
-      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/12/2026 12:41:03"
-    },
-    {
-      "tag": "PS5-08-52CM-0073-CA01",
-      "task": "T-00624-0805",
-      "system": "PS5-08-52b - Process & Security CCTV (Not required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/12/2026 12:39:32"
     }
   ]
 }
