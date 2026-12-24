@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-23 17:36:48",
+  "updated": "2026-12-24 07:44:17",
   "total_tasks_ps5": 14103,
   "eit_total": 10381,
   "eit_by_discipline": {
@@ -9,27 +9,20 @@
     "E": 4685,
     "T": 1085
   },
-  "closed": 8982,
-  "open": 1399,
-  "today_closed": 4,
+  "closed": 8984,
+  "open": 1397,
+  "today_closed": 0,
   "closed_by_discipline": {
     "I": 4128,
-    "E": 4312,
-    "T": 542
-  },
-  "open_by_discipline": {
-    "E": 373,
-    "I": 483,
+    "E": 4313,
     "T": 543
   },
+  "open_by_discipline": {
+    "E": 372,
+    "I": 483,
+    "T": 542
+  },
   "daily": [
-    {
-      "label": "2026-11-24",
-      "E": 12,
-      "I": 22,
-      "T": 0,
-      "Total": 34
-    },
     {
       "label": "2026-11-25",
       "E": 10,
@@ -228,14 +221,21 @@
     },
     {
       "label": "2026-12-23",
+      "E": 1,
+      "I": 0,
+      "T": 5,
+      "Total": 6
+    },
+    {
+      "label": "2026-12-24",
       "E": 0,
       "I": 0,
-      "T": 4,
-      "Total": 4
+      "T": 0,
+      "Total": 0
     }
   ],
-  "closed_this_week": 11,
-  "closed_this_month": 502,
+  "closed_this_week": 13,
+  "closed_this_month": 504,
   "today_milestone": [],
   "today_milestone_total": 0,
   "milestone_summary": [
@@ -341,13 +341,13 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3161,
-      "remaining": 103,
-      "pct": 96.8,
+      "closed": 3162,
+      "remaining": 102,
+      "pct": 96.9,
       "status": {
-        "Closed": 3161,
+        "Closed": 3162,
         "Submitted": 0,
-        "To be completed": 95,
+        "To be completed": 94,
         "Other": 8
       }
     },
@@ -523,17 +523,17 @@
       "sid": "PS5-02-01",
       "name": "PS5-02-01 - Miscellaneous Safety equipment",
       "total": 4,
-      "closed": 3,
-      "open": 1,
-      "pct": 75.0,
-      "status": "IN PROGRESS",
+      "closed": 4,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 4,
         "I": 0,
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 3,
+        "E": 4,
         "I": 0,
         "T": 0
       }
@@ -1112,9 +1112,9 @@
       "sid": "PS5-08-01b",
       "name": "PS5-08-01b - PAGA (Not required for SU)",
       "total": 134,
-      "closed": 39,
-      "open": 95,
-      "pct": 29.1,
+      "closed": 40,
+      "open": 94,
+      "pct": 29.9,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1124,7 +1124,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 39
+        "T": 40
       }
     },
     {
@@ -11755,7 +11755,7 @@
     "T-00042-0168": "Open",
     "T-00042-0169": "Closed",
     "T-00023-9120": "Closed",
-    "T-00023-9121": "Open",
+    "T-00023-9121": "Closed",
     "T-00023-9122": "Open",
     "T-00023-9128": "Open",
     "T-00023-9131": "Closed",
@@ -14371,7 +14371,7 @@
     "T-00621-2796": "Closed",
     "T-00621-2797": "Closed",
     "T-00621-2798": "Closed",
-    "T-00621-2799": "Open",
+    "T-00621-2799": "Closed",
     "T-00621-2800": "Closed",
     "T-00621-2801": "Closed",
     "T-00621-2802": "Closed",
@@ -15598,6 +15598,24 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-02-SWSI-0003-CL01",
+      "task": "T-00023-9121",
+      "system": "PS5-02-01 - Miscellaneous Safety equipment",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/23/2026 2:38:02 "
+    },
+    {
+      "tag": "PS5-08-01BT-0002-CR02",
+      "task": "T-00621-2799",
+      "system": "PS5-08-01b - PAGA (Not required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/23/2026 2:36:50 "
+    },
+    {
       "tag": "PS5-08-85DC-0004-CJ01",
       "task": "T-00621-3405",
       "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
@@ -16658,24 +16676,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/14/2026 5:16:25 "
-    },
-    {
-      "tag": "PS5-09-HE-8401A-CU01",
-      "task": "T-00069-11704",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/14/2026 5:15:30 "
-    },
-    {
-      "tag": "PS5-09-AH-8402-CU02",
-      "task": "T-00069-11577",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/14/2026 5:14:15 "
     }
   ]
 }
