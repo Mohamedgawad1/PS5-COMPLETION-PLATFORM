@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-24 16:46:49",
+  "updated": "2026-12-24 16:52:36",
   "total_tasks_ps5": 14103,
   "eit_total": 10381,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4685,
     "T": 1085
   },
-  "closed": 8984,
-  "open": 1397,
-  "today_closed": 0,
+  "closed": 8986,
+  "open": 1395,
+  "today_closed": 2,
   "closed_by_discipline": {
     "I": 4128,
-    "E": 4313,
+    "E": 4315,
     "T": 543
   },
   "open_by_discipline": {
-    "E": 372,
+    "E": 370,
     "I": 483,
     "T": 542
   },
@@ -228,16 +228,23 @@
     },
     {
       "label": "2026-12-24",
-      "E": 0,
+      "E": 2,
       "I": 0,
       "T": 0,
-      "Total": 0
+      "Total": 2
     }
   ],
-  "closed_this_week": 13,
-  "closed_this_month": 504,
-  "today_milestone": [],
-  "today_milestone_total": 0,
+  "closed_this_week": 15,
+  "closed_this_month": 506,
+  "today_milestone": [
+    {
+      "milestone": "Milestone E",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 2
+    }
+  ],
+  "today_milestone_total": 2,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -299,13 +306,13 @@
       "label": "Milestone E",
       "raw": "PS5 - Milestone E",
       "total": 1550,
-      "closed": 1525,
-      "remaining": 25,
-      "pct": 98.4,
+      "closed": 1527,
+      "remaining": 23,
+      "pct": 98.5,
       "status": {
-        "Closed": 1525,
+        "Closed": 1527,
         "Submitted": 0,
-        "To be completed": 24,
+        "To be completed": 22,
         "Other": 1
       }
     },
@@ -3335,17 +3342,17 @@
       "sid": "PS5-60-68",
       "name": "PS5-60-68 - Fuel Conditioning Module PS5-60-UZ-8900G",
       "total": 46,
-      "closed": 44,
-      "open": 2,
-      "pct": 95.7,
-      "status": "IN PROGRESS",
+      "closed": 46,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 38,
         "I": 8,
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 36,
+        "E": 38,
         "I": 8,
         "T": 0
       }
@@ -11771,14 +11778,14 @@
     "T-00023-9141": "Closed",
     "T-00023-9142": "Closed",
     "T-00023-9143": "Closed",
-    "T-00023-9144": "Open",
+    "T-00023-9144": "Closed",
     "T-00023-9145": "Closed",
     "T-00023-9146": "Closed",
     "T-00023-9147": "Closed",
     "T-00023-9148": "Closed",
     "T-00023-9149": "Closed",
     "T-00023-9150": "Closed",
-    "T-00023-9151": "Open",
+    "T-00023-9151": "Closed",
     "T-00023-9152": "Closed",
     "T-00023-9153": "Closed",
     "T-00023-9154": "Closed",
@@ -15598,6 +15605,24 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-60-BE-0028G-CL01",
+      "task": "T-00023-9151",
+      "system": "PS5-60-68 - Fuel Conditioning Module PS5-60-UZ-8900G",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/24/2026 1:48:26 "
+    },
+    {
+      "tag": "PS5-60-BE-0027G-CL01",
+      "task": "T-00023-9144",
+      "system": "PS5-60-68 - Fuel Conditioning Module PS5-60-UZ-8900G",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/24/2026 1:47:32 "
+    },
+    {
       "tag": "PS5-02-SWSI-0003-CL01",
       "task": "T-00023-9121",
       "system": "PS5-02-01 - Miscellaneous Safety equipment",
@@ -16658,24 +16683,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/14/2026 5:19:05 "
-    },
-    {
-      "tag": "PS5-09-PDIT-8207-CU01",
-      "task": "T-00069-11738",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/14/2026 5:17:30 "
-    },
-    {
-      "tag": "PS5-09-HE-8401B-CU01",
-      "task": "T-00069-11705",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/14/2026 5:16:25 "
     }
   ]
 }
