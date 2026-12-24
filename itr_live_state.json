@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-24 17:18:14",
+  "updated": "2026-12-24 17:23:49",
   "total_tasks_ps5": 14103,
   "eit_total": 10381,
   "eit_by_discipline": {
@@ -261,8 +261,8 @@
       "pct": 97.1,
       "status": {
         "Closed": 265,
-        "Submitted": 0,
-        "To be completed": 8,
+        "Submitted": 1,
+        "To be completed": 7,
         "Other": 0
       }
     },
