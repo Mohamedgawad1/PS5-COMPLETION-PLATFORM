@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-26 08:52:45",
+  "updated": "2026-12-26 08:55:48",
   "total_tasks_ps5": 14103,
   "eit_total": 10381,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4685,
     "T": 1085
   },
-  "closed": 8994,
-  "open": 1387,
-  "today_closed": 1,
+  "closed": 8995,
+  "open": 1386,
+  "today_closed": 2,
   "closed_by_discipline": {
     "I": 4128,
-    "E": 4317,
+    "E": 4318,
     "T": 549
   },
   "open_by_discipline": {
-    "E": 368,
     "I": 483,
+    "E": 367,
     "T": 536
   },
   "daily": [
@@ -228,23 +228,23 @@
     },
     {
       "label": "2026-12-26",
-      "E": 1,
+      "E": 2,
       "I": 0,
       "T": 0,
-      "Total": 1
+      "Total": 2
     }
   ],
-  "closed_this_week": 23,
-  "closed_this_month": 514,
+  "closed_this_week": 24,
+  "closed_this_month": 515,
   "today_milestone": [
     {
       "milestone": "Milestone D",
       "disc": "E",
       "discipline": "Electrical (E)",
-      "count": 1
+      "count": 2
     }
   ],
-  "today_milestone_total": 1,
+  "today_milestone_total": 2,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -292,14 +292,14 @@
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
       "total": 3474,
-      "closed": 3144,
-      "remaining": 330,
+      "closed": 3145,
+      "remaining": 329,
       "pct": 90.5,
       "status": {
-        "Closed": 3144,
+        "Closed": 3145,
         "Submitted": 2,
         "To be completed": 326,
-        "Other": 2
+        "Other": 1
       }
     },
     {
@@ -3513,9 +3513,9 @@
       "sid": "PS5-61-01",
       "name": "PS5-61-01 - 33kV Switchboard EITS Building (PS5-61-IJ-0001)",
       "total": 74,
-      "closed": 69,
-      "open": 5,
-      "pct": 93.2,
+      "closed": 70,
+      "open": 4,
+      "pct": 94.6,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 74,
@@ -3523,7 +3523,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 69,
+        "E": 70,
         "I": 0,
         "T": 0
       }
@@ -5363,7 +5363,7 @@
     "T-00243-0041": "Closed",
     "T-00243-0042": "Closed",
     "T-00243-0043": "Closed",
-    "T-00243-0044": "Open",
+    "T-00243-0044": "Closed",
     "T-00018-0121": "Closed",
     "T-00018-0122": "Closed",
     "T-00018-0123": "Closed",
@@ -15605,6 +15605,15 @@
   },
   "recent_closed": [
     {
+      "tag": "PS5-63-NER-0011",
+      "task": "T-00243-0044",
+      "system": "PS5-61-01 - 33kV Switchboard EITS Building (PS5-61-IJ-0001)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/26/2026 5:54:47 "
+    },
+    {
       "tag": "PS5-63-NER-0010",
       "task": "T-00243-0043",
       "system": "PS5-61-01 - 33kV Switchboard EITS Building (PS5-61-IJ-0001)",
@@ -16674,15 +16683,6 @@
       "disc": "E - Electrical",
       "cat": "PCOM - Precommissioning",
       "approved": "12/14/2026 7:13:13 "
-    },
-    {
-      "tag": "PS5-03-BI-2510-CC01",
-      "task": "T-00614-0900",
-      "system": "PS5-03-03 - FZ-03 - Buildings Area",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/14/2026 5:30:16 "
     }
   ]
 }
