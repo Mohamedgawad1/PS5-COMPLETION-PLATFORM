@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-26 09:37:00",
+  "updated": "2026-12-26 10:46:02",
   "total_tasks_ps5": 14103,
   "eit_total": 10381,
   "eit_by_discipline": {
@@ -277,42 +277,42 @@
     {
       "label": "Milestone C",
       "raw": "PS5 - Milestone C",
-      "total": 958,
-      "closed": 674,
-      "remaining": 284,
+      "total": 954,
+      "closed": 672,
+      "remaining": 282,
       "pct": 70.4,
       "status": {
-        "Closed": 674,
+        "Closed": 672,
         "Submitted": 0,
-        "To be completed": 284,
+        "To be completed": 282,
         "Other": 0
       }
     },
     {
       "label": "Milestone D",
       "raw": "PS5 - Milestone D",
-      "total": 3474,
+      "total": 3470,
       "closed": 3145,
-      "remaining": 329,
-      "pct": 90.5,
+      "remaining": 325,
+      "pct": 90.6,
       "status": {
         "Closed": 3145,
         "Submitted": 2,
-        "To be completed": 326,
+        "To be completed": 322,
         "Other": 1
       }
     },
     {
       "label": "Milestone E",
       "raw": "PS5 - Milestone E",
-      "total": 1550,
-      "closed": 1527,
-      "remaining": 23,
-      "pct": 98.5,
+      "total": 1554,
+      "closed": 1529,
+      "remaining": 25,
+      "pct": 98.4,
       "status": {
-        "Closed": 1527,
+        "Closed": 1529,
         "Submitted": 0,
-        "To be completed": 22,
+        "To be completed": 24,
         "Other": 1
       }
     },
@@ -361,14 +361,14 @@
     {
       "label": "Milestone I",
       "raw": "PS5 - Milestone I",
-      "total": 788,
+      "total": 792,
       "closed": 218,
-      "remaining": 570,
-      "pct": 27.7,
+      "remaining": 574,
+      "pct": 27.5,
       "status": {
         "Closed": 218,
         "Submitted": 1,
-        "To be completed": 563,
+        "To be completed": 567,
         "Other": 6
       }
     }
@@ -396,38 +396,38 @@
     {
       "sid": "PS5-01-02",
       "name": "PS5-01-02 - Fire Water Pump A",
-      "total": 33,
-      "closed": 32,
-      "open": 1,
-      "pct": 97.0,
-      "status": "IN PROGRESS",
+      "total": 31,
+      "closed": 31,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 6,
-        "I": 27,
+        "I": 25,
         "T": 0
       },
       "closed_by_discipline": {
         "E": 6,
-        "I": 26,
+        "I": 25,
         "T": 0
       }
     },
     {
       "sid": "PS5-01-03",
       "name": "PS5-01-03 - Fire Water Pump B",
-      "total": 29,
-      "closed": 28,
-      "open": 1,
-      "pct": 96.6,
-      "status": "IN PROGRESS",
+      "total": 27,
+      "closed": 27,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 6,
-        "I": 23,
+        "I": 21,
         "T": 0
       },
       "closed_by_discipline": {
         "E": 6,
-        "I": 22,
+        "I": 21,
         "T": 0
       }
     },
@@ -966,19 +966,19 @@
     {
       "sid": "PS5-04-02",
       "name": "PS5-04-02 - Office Building SIS/FGS System",
-      "total": 9,
-      "closed": 0,
-      "open": 9,
-      "pct": 0.0,
-      "status": "OPEN",
+      "total": 13,
+      "closed": 2,
+      "open": 11,
+      "pct": 15.4,
+      "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
-        "I": 9,
+        "I": 13,
         "T": 0
       },
       "closed_by_discipline": {
         "E": 0,
-        "I": 0,
+        "I": 2,
         "T": 0
       }
     },
@@ -3512,13 +3512,13 @@
     {
       "sid": "PS5-61-01",
       "name": "PS5-61-01 - 33kV Switchboard EITS Building (PS5-61-IJ-0001)",
-      "total": 74,
+      "total": 70,
       "closed": 70,
-      "open": 4,
-      "pct": 94.6,
-      "status": "IN PROGRESS",
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
-        "E": 74,
+        "E": 70,
         "I": 0,
         "T": 0
       },
@@ -3569,13 +3569,13 @@
     {
       "sid": "PS5-61-04",
       "name": "PS5-61-04 - 0.4kV Switchboard Office & Facilities Building (PS5-61-IK-0005)",
-      "total": 23,
+      "total": 27,
       "closed": 6,
-      "open": 17,
-      "pct": 26.1,
+      "open": 21,
+      "pct": 22.2,
       "status": "IN PROGRESS",
       "by_discipline": {
-        "E": 23,
+        "E": 27,
         "I": 0,
         "T": 0
       },
