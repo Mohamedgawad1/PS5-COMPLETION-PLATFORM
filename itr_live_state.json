@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-26 15:15:23",
+  "updated": "2026-12-26 15:52:15",
   "total_tasks_ps5": 14103,
   "eit_total": 10381,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4685,
     "T": 1085
   },
-  "closed": 8995,
-  "open": 1386,
-  "today_closed": 2,
+  "closed": 9000,
+  "open": 1381,
+  "today_closed": 7,
   "closed_by_discipline": {
     "I": 4128,
-    "E": 4318,
+    "E": 4323,
     "T": 549
   },
   "open_by_discipline": {
     "I": 483,
-    "E": 367,
+    "E": 362,
     "T": 536
   },
   "daily": [
@@ -228,23 +228,29 @@
     },
     {
       "label": "2026-12-26",
-      "E": 2,
+      "E": 7,
       "I": 0,
       "T": 0,
-      "Total": 2
+      "Total": 7
     }
   ],
-  "closed_this_week": 24,
-  "closed_this_month": 515,
+  "closed_this_week": 29,
+  "closed_this_month": 520,
   "today_milestone": [
     {
       "milestone": "Milestone D",
       "disc": "E",
       "discipline": "Electrical (E)",
       "count": 2
+    },
+    {
+      "milestone": "Milestone H",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 5
     }
   ],
-  "today_milestone_total": 2,
+  "today_milestone_total": 7,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -348,14 +354,14 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3162,
-      "remaining": 102,
-      "pct": 96.9,
+      "closed": 3167,
+      "remaining": 97,
+      "pct": 97.0,
       "status": {
-        "Closed": 3162,
+        "Closed": 3167,
         "Submitted": 0,
-        "To be completed": 80,
-        "Other": 22
+        "To be completed": 79,
+        "Other": 18
       }
     },
     {
@@ -4786,9 +4792,9 @@
       "sid": "PS5-79-03",
       "name": "PS5-79-03 - Electrical Heat Tracing Transformer/Distribution Board 3 (PS5-79-IG-0003)",
       "total": 68,
-      "closed": 62,
-      "open": 6,
-      "pct": 91.2,
+      "closed": 63,
+      "open": 5,
+      "pct": 92.6,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 67,
@@ -4796,7 +4802,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 61,
+        "E": 62,
         "I": 1,
         "T": 0
       }
@@ -4805,9 +4811,9 @@
       "sid": "PS5-79-04",
       "name": "PS5-79-04 - Electrical Heat Tracing Transformer/Distribution Board 4 (PS5-79-IG-0004)",
       "total": 64,
-      "closed": 62,
-      "open": 2,
-      "pct": 96.9,
+      "closed": 63,
+      "open": 1,
+      "pct": 98.4,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 63,
@@ -4815,7 +4821,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 61,
+        "E": 62,
         "I": 1,
         "T": 0
       }
@@ -4824,9 +4830,9 @@
       "sid": "PS5-79-05",
       "name": "PS5-79-05 - Electrical Heat Tracing Transformer/Distribution Board 5 (PS5-79-IG-0005)",
       "total": 66,
-      "closed": 64,
-      "open": 2,
-      "pct": 97.0,
+      "closed": 65,
+      "open": 1,
+      "pct": 98.5,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 65,
@@ -4834,7 +4840,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 63,
+        "E": 64,
         "I": 1,
         "T": 0
       }
@@ -4900,9 +4906,9 @@
       "sid": "PS5-79-09",
       "name": "PS5-79-09 - Electrical Heat Tracing Transformer/Distribution Board 9 (PS5-79-IG-0009)",
       "total": 74,
-      "closed": 72,
-      "open": 2,
-      "pct": 97.3,
+      "closed": 73,
+      "open": 1,
+      "pct": 98.6,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 73,
@@ -4910,7 +4916,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 71,
+        "E": 72,
         "I": 1,
         "T": 0
       }
@@ -4919,9 +4925,9 @@
       "sid": "PS5-79-10",
       "name": "PS5-79-10 - Electrical Heat Tracing Transformer/Distribution Board 10 (PS5-79-IG-0010)",
       "total": 70,
-      "closed": 68,
-      "open": 2,
-      "pct": 97.1,
+      "closed": 69,
+      "open": 1,
+      "pct": 98.6,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 69,
@@ -4929,7 +4935,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 67,
+        "E": 68,
         "I": 1,
         "T": 0
       }
@@ -11076,7 +11082,7 @@
     "T-00035-1441": "Closed",
     "T-00035-1442": "Closed",
     "T-00035-1443": "Closed",
-    "T-00035-1444": "Open",
+    "T-00035-1444": "Closed",
     "T-00035-1445": "Closed",
     "T-00035-1446": "Closed",
     "T-00035-1447": "Closed",
@@ -11103,7 +11109,7 @@
     "T-00035-1468": "Closed",
     "T-00035-1469": "Closed",
     "T-00035-1470": "Closed",
-    "T-00035-1471": "Open",
+    "T-00035-1471": "Closed",
     "T-00035-1472": "Closed",
     "T-00035-1473": "Closed",
     "T-00035-1474": "Closed",
@@ -11131,7 +11137,7 @@
     "T-00035-1496": "Closed",
     "T-00035-1497": "Closed",
     "T-00035-1498": "Closed",
-    "T-00035-1499": "Open",
+    "T-00035-1499": "Closed",
     "T-00035-1500": "Open",
     "T-00035-1501": "Closed",
     "T-00035-1502": "Closed",
@@ -11259,7 +11265,7 @@
     "T-00035-1624": "Closed",
     "T-00035-1625": "Closed",
     "T-00035-1626": "Closed",
-    "T-00035-1627": "Open",
+    "T-00035-1627": "Closed",
     "T-00035-1628": "Closed",
     "T-00035-1629": "Closed",
     "T-00035-1630": "Closed",
@@ -11289,7 +11295,7 @@
     "T-00035-1654": "Closed",
     "T-00035-1655": "Closed",
     "T-00035-1656": "Closed",
-    "T-00035-1657": "Open",
+    "T-00035-1657": "Closed",
     "T-00035-1658": "Closed",
     "T-00035-1659": "Closed",
     "T-00035-1660": "Closed",
@@ -15605,6 +15611,51 @@
   },
   "recent_closed": [
     {
+      "tag": "",
+      "task": "T-00035-1657",
+      "system": "PS5-79-10 - Electrical Heat Tracing Transformer/Distribution Board 10 (PS5-79-IG-0010)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/26/2026 12:24:52"
+    },
+    {
+      "tag": "",
+      "task": "T-00035-1627",
+      "system": "PS5-79-09 - Electrical Heat Tracing Transformer/Distribution Board 9 (PS5-79-IG-0009)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/26/2026 12:24:21"
+    },
+    {
+      "tag": "",
+      "task": "T-00035-1499",
+      "system": "PS5-79-05 - Electrical Heat Tracing Transformer/Distribution Board 5 (PS5-79-IG-0005)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/26/2026 12:23:42"
+    },
+    {
+      "tag": "",
+      "task": "T-00035-1471",
+      "system": "PS5-79-04 - Electrical Heat Tracing Transformer/Distribution Board 4 (PS5-79-IG-0004)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/26/2026 12:23:07"
+    },
+    {
+      "tag": "",
+      "task": "T-00035-1444",
+      "system": "PS5-79-03 - Electrical Heat Tracing Transformer/Distribution Board 3 (PS5-79-IG-0003)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/26/2026 12:22:36"
+    },
+    {
       "tag": "PS5-63-NER-0011",
       "task": "T-00243-0044",
       "system": "PS5-61-01 - 33kV Switchboard EITS Building (PS5-61-IJ-0001)",
@@ -16638,51 +16689,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/15/2026 2:14:42 "
-    },
-    {
-      "tag": "PS5-61-IK-0006",
-      "task": "T-00230-0036",
-      "system": "PS5-61-06 - 0.4kV Switchboard Power Generator Building (PS5-61-IK-0006)",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 8:38:08 "
-    },
-    {
-      "tag": "PS5-09-TIT-8402-CU01",
-      "task": "T-00069-11758",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 7:40:14 "
-    },
-    {
-      "tag": "PS5-09-TIT-8401-CU01",
-      "task": "T-00069-11757",
-      "system": "PS5-09-03 - HVAC for Generator Building",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 7:39:31 "
-    },
-    {
-      "tag": "PS5-08-85DC-0015-CJ01",
-      "task": "T-00621-3416",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/14/2026 9:00:00 "
-    },
-    {
-      "tag": "",
-      "task": "T-00241-0460",
-      "system": "PS5-61-09 - Outdoor Power Distribution Board - PS5-61-IG-0014",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/14/2026 7:13:13 "
     }
   ]
 }
