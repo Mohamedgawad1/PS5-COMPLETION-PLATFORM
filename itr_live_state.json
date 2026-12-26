@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-25 17:29:01",
+  "updated": "2026-12-26 07:28:45",
   "total_tasks_ps5": 14103,
   "eit_total": 10381,
   "eit_by_discipline": {
@@ -11,7 +11,7 @@
   },
   "closed": 8993,
   "open": 1388,
-  "today_closed": 4,
+  "today_closed": 0,
   "closed_by_discipline": {
     "I": 4128,
     "E": 4316,
@@ -23,13 +23,6 @@
     "T": 536
   },
   "daily": [
-    {
-      "label": "2026-11-26",
-      "E": 13,
-      "I": 12,
-      "T": 0,
-      "Total": 25
-    },
     {
       "label": "2026-11-27",
       "E": 17,
@@ -232,19 +225,19 @@
       "I": 0,
       "T": 4,
       "Total": 4
+    },
+    {
+      "label": "2026-12-26",
+      "E": 0,
+      "I": 0,
+      "T": 0,
+      "Total": 0
     }
   ],
   "closed_this_week": 22,
   "closed_this_month": 513,
-  "today_milestone": [
-    {
-      "milestone": "Milestone F",
-      "disc": "T",
-      "discipline": "Telecom (T)",
-      "count": 4
-    }
-  ],
-  "today_milestone_total": 4,
+  "today_milestone": [],
+  "today_milestone_total": 0,
   "milestone_summary": [
     {
       "label": "Milestone A",
