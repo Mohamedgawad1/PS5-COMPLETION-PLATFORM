@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-28 09:43:39",
+  "updated": "2026-12-28 10:01:41",
   "total_tasks_ps5": 14103,
   "eit_total": 10381,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4685,
     "T": 1085
   },
-  "closed": 9000,
-  "open": 1381,
+  "closed": 8998,
+  "open": 1383,
   "today_closed": 0,
   "closed_by_discipline": {
     "I": 4128,
-    "E": 4323,
+    "E": 4321,
     "T": 549
   },
   "open_by_discipline": {
     "I": 483,
-    "E": 362,
+    "E": 364,
     "T": 536
   },
   "daily": [
@@ -341,13 +341,13 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3167,
-      "remaining": 97,
+      "closed": 3165,
+      "remaining": 99,
       "pct": 97.0,
       "status": {
-        "Closed": 3167,
+        "Closed": 3165,
         "Submitted": 0,
-        "To be completed": 78,
+        "To be completed": 80,
         "Other": 19
       }
     },
@@ -4247,17 +4247,17 @@
       "sid": "PS5-71-04",
       "name": "PS5-71-04 - CFO Storage Tank",
       "total": 82,
-      "closed": 82,
-      "open": 0,
-      "pct": 100.0,
-      "status": "COMPLETE",
+      "closed": 80,
+      "open": 2,
+      "pct": 97.6,
+      "status": "IN PROGRESS",
       "by_discipline": {
         "E": 22,
         "I": 60,
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 22,
+        "E": 20,
         "I": 60,
         "T": 0
       }
@@ -5460,13 +5460,13 @@
     "T-00033-0044": "Closed",
     "T-00033-0045": "Closed",
     "T-00033-0046": "Open",
-    "T-00033-0047": "Closed",
+    "T-00033-0047": "Open",
     "T-00033-0048": "Closed",
     "T-00033-0049": "Closed",
     "T-00242-0044": "Closed",
     "T-00242-0045": "Closed",
     "T-00242-0046": "Open",
-    "T-00242-0047": "Closed",
+    "T-00242-0047": "Open",
     "T-00242-0048": "Closed",
     "T-00242-0049": "Closed",
     "T-00046-0291": "Closed",
