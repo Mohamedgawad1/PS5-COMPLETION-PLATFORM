@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-29 15:10:28",
+  "updated": "2026-12-29 15:53:32",
   "total_tasks_ps5": 14103,
   "eit_total": 10381,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4685,
     "T": 1085
   },
-  "closed": 8999,
-  "open": 1382,
-  "today_closed": 1,
+  "closed": 9000,
+  "open": 1381,
+  "today_closed": 2,
   "closed_by_discipline": {
     "I": 4128,
-    "E": 4322,
+    "E": 4323,
     "T": 549
   },
   "open_by_discipline": {
     "I": 483,
-    "E": 363,
+    "E": 362,
     "T": 536
   },
   "daily": [
@@ -228,14 +228,14 @@
     },
     {
       "label": "2026-12-29",
-      "E": 1,
+      "E": 2,
       "I": 0,
       "T": 0,
-      "Total": 1
+      "Total": 2
     }
   ],
-  "closed_this_week": 1,
-  "closed_this_month": 521,
+  "closed_this_week": 2,
+  "closed_this_month": 522,
   "today_milestone": [
     {
       "milestone": "Milestone H",
@@ -1328,17 +1328,17 @@
       "sid": "PS5-08-52a",
       "name": "PS5-08-52a - Process & Security CCTV (Required for SU)",
       "total": 51,
-      "closed": 50,
-      "open": 1,
-      "pct": 98.0,
-      "status": "IN PROGRESS",
+      "closed": 51,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 1,
         "I": 0,
         "T": 50
       },
       "closed_by_discipline": {
-        "E": 0,
+        "E": 1,
         "I": 0,
         "T": 50
       }
@@ -15413,7 +15413,7 @@
     "T-00233-11061": "Closed",
     "T-00233-11062": "Closed",
     "T-00233-11063": "Closed",
-    "T-00608-1068": "Open",
+    "T-00608-1068": "Closed",
     "T-00610-0598": "Closed",
     "T-00610-0599": "Closed",
     "T-00610-0600": "Closed",
@@ -15604,6 +15604,15 @@
     "T-00240-1408": "Open"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-08-52BT-0131-CS01",
+      "task": "T-00608-1068",
+      "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/29/2026 12:46:24"
+    },
     {
       "tag": "",
       "task": "T-00035-1500",
@@ -16674,15 +16683,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/15/2026 2:19:47 "
-    },
-    {
-      "tag": "PS5-61-IK-0006-CX01",
-      "task": "T-00618-0371",
-      "system": "PS5-61-06 - 0.4kV Switchboard Power Generator Building (PS5-61-IK-0006)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 2:16:54 "
     }
   ]
 }
