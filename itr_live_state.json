@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-30 14:50:23",
+  "updated": "2026-12-30 19:03:16",
   "total_tasks_ps5": 14103,
   "eit_total": 10381,
   "eit_by_discipline": {
@@ -9,17 +9,17 @@
     "E": 4685,
     "T": 1085
   },
-  "closed": 9000,
-  "open": 1381,
-  "today_closed": 0,
+  "closed": 9010,
+  "open": 1371,
+  "today_closed": 10,
   "closed_by_discipline": {
     "I": 4128,
-    "E": 4323,
+    "E": 4333,
     "T": 549
   },
   "open_by_discipline": {
     "I": 483,
-    "E": 362,
+    "E": 352,
     "T": 536
   },
   "daily": [
@@ -228,16 +228,23 @@
     },
     {
       "label": "2026-12-30",
-      "E": 0,
+      "E": 10,
       "I": 0,
       "T": 0,
-      "Total": 0
+      "Total": 10
     }
   ],
-  "closed_this_week": 2,
-  "closed_this_month": 522,
-  "today_milestone": [],
-  "today_milestone_total": 0,
+  "closed_this_week": 12,
+  "closed_this_month": 532,
+  "today_milestone": [
+    {
+      "milestone": "Milestone H",
+      "disc": "E",
+      "discipline": "Electrical (E)",
+      "count": 10
+    }
+  ],
+  "today_milestone_total": 10,
   "milestone_summary": [
     {
       "label": "Milestone A",
@@ -341,14 +348,14 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3166,
-      "remaining": 98,
-      "pct": 97.0,
+      "closed": 3176,
+      "remaining": 88,
+      "pct": 97.3,
       "status": {
-        "Closed": 3166,
+        "Closed": 3176,
         "Submitted": 0,
         "To be completed": 79,
-        "Other": 19
+        "Other": 9
       }
     },
     {
@@ -4779,9 +4786,9 @@
       "sid": "PS5-79-03",
       "name": "PS5-79-03 - Electrical Heat Tracing Transformer/Distribution Board 3 (PS5-79-IG-0003)",
       "total": 68,
-      "closed": 63,
-      "open": 5,
-      "pct": 92.6,
+      "closed": 64,
+      "open": 4,
+      "pct": 94.1,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 67,
@@ -4789,7 +4796,7 @@
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 62,
+        "E": 63,
         "I": 1,
         "T": 0
       }
@@ -4798,17 +4805,17 @@
       "sid": "PS5-79-04",
       "name": "PS5-79-04 - Electrical Heat Tracing Transformer/Distribution Board 4 (PS5-79-IG-0004)",
       "total": 64,
-      "closed": 63,
-      "open": 1,
-      "pct": 98.4,
-      "status": "IN PROGRESS",
+      "closed": 64,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 63,
         "I": 1,
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 62,
+        "E": 63,
         "I": 1,
         "T": 0
       }
@@ -4817,17 +4824,17 @@
       "sid": "PS5-79-05",
       "name": "PS5-79-05 - Electrical Heat Tracing Transformer/Distribution Board 5 (PS5-79-IG-0005)",
       "total": 66,
-      "closed": 65,
-      "open": 1,
-      "pct": 98.5,
-      "status": "IN PROGRESS",
+      "closed": 66,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 65,
         "I": 1,
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 64,
+        "E": 65,
         "I": 1,
         "T": 0
       }
@@ -4912,17 +4919,17 @@
       "sid": "PS5-79-10",
       "name": "PS5-79-10 - Electrical Heat Tracing Transformer/Distribution Board 10 (PS5-79-IG-0010)",
       "total": 70,
-      "closed": 69,
-      "open": 1,
-      "pct": 98.6,
-      "status": "IN PROGRESS",
+      "closed": 70,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 69,
         "I": 1,
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 68,
+        "E": 69,
         "I": 1,
         "T": 0
       }
@@ -4931,17 +4938,17 @@
       "sid": "PS5-79-11",
       "name": "PS5-79-11 - Electrical Heat Tracing Transformer/Distribution Board 11 (PS5-79-IG-0011)",
       "total": 70,
-      "closed": 64,
-      "open": 6,
-      "pct": 91.4,
-      "status": "IN PROGRESS",
+      "closed": 70,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 69,
         "I": 1,
         "T": 0
       },
       "closed_by_discipline": {
-        "E": 63,
+        "E": 69,
         "I": 1,
         "T": 0
       }
@@ -11310,9 +11317,9 @@
     "T-00035-1682": "Closed",
     "T-00035-1683": "Closed",
     "T-00035-1684": "Closed",
-    "T-00035-1685": "Open",
-    "T-00035-1686": "Open",
-    "T-00035-1687": "Open",
+    "T-00035-1685": "Closed",
+    "T-00035-1686": "Closed",
+    "T-00035-1687": "Closed",
     "T-00035-1688": "Closed",
     "T-00035-1689": "Closed",
     "T-00035-1690": "Closed",
@@ -11435,7 +11442,7 @@
     "T-00244-1441": "Closed",
     "T-00244-1442": "Closed",
     "T-00244-1443": "Closed",
-    "T-00244-1444": "Open",
+    "T-00244-1444": "Closed",
     "T-00244-1445": "Closed",
     "T-00244-1446": "Closed",
     "T-00244-1447": "Closed",
@@ -11462,7 +11469,7 @@
     "T-00244-1468": "Closed",
     "T-00244-1469": "Closed",
     "T-00244-1470": "Closed",
-    "T-00244-1471": "Open",
+    "T-00244-1471": "Closed",
     "T-00244-1472": "Closed",
     "T-00244-1473": "Closed",
     "T-00244-1474": "Closed",
@@ -11490,7 +11497,7 @@
     "T-00244-1496": "Closed",
     "T-00244-1497": "Closed",
     "T-00244-1498": "Closed",
-    "T-00244-1499": "Open",
+    "T-00244-1499": "Closed",
     "T-00244-1500": "Open",
     "T-00244-1501": "Closed",
     "T-00244-1502": "Closed",
@@ -11648,7 +11655,7 @@
     "T-00244-1654": "Closed",
     "T-00244-1655": "Closed",
     "T-00244-1656": "Closed",
-    "T-00244-1657": "Open",
+    "T-00244-1657": "Closed",
     "T-00244-1658": "Closed",
     "T-00244-1659": "Closed",
     "T-00244-1660": "Closed",
@@ -11676,9 +11683,9 @@
     "T-00244-1682": "Closed",
     "T-00244-1683": "Closed",
     "T-00244-1684": "Closed",
-    "T-00244-1685": "Open",
-    "T-00244-1686": "Open",
-    "T-00244-1687": "Open",
+    "T-00244-1685": "Closed",
+    "T-00244-1686": "Closed",
+    "T-00244-1687": "Closed",
     "T-00244-1688": "Closed",
     "T-00244-1689": "Closed",
     "T-00244-1690": "Closed",
@@ -15598,6 +15605,96 @@
   },
   "recent_closed": [
     {
+      "tag": "",
+      "task": "T-00244-1687",
+      "system": "PS5-79-11 - Electrical Heat Tracing Transformer/Distribution Board 11 (PS5-79-IG-0011)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/30/2026 3:06:51 "
+    },
+    {
+      "tag": "",
+      "task": "T-00244-1686",
+      "system": "PS5-79-11 - Electrical Heat Tracing Transformer/Distribution Board 11 (PS5-79-IG-0011)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/30/2026 3:06:26 "
+    },
+    {
+      "tag": "",
+      "task": "T-00244-1685",
+      "system": "PS5-79-11 - Electrical Heat Tracing Transformer/Distribution Board 11 (PS5-79-IG-0011)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/30/2026 3:06:02 "
+    },
+    {
+      "tag": "",
+      "task": "T-00244-1657",
+      "system": "PS5-79-10 - Electrical Heat Tracing Transformer/Distribution Board 10 (PS5-79-IG-0010)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/30/2026 3:05:33 "
+    },
+    {
+      "tag": "",
+      "task": "T-00244-1499",
+      "system": "PS5-79-05 - Electrical Heat Tracing Transformer/Distribution Board 5 (PS5-79-IG-0005)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/30/2026 3:05:01 "
+    },
+    {
+      "tag": "",
+      "task": "T-00244-1471",
+      "system": "PS5-79-04 - Electrical Heat Tracing Transformer/Distribution Board 4 (PS5-79-IG-0004)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/30/2026 3:04:31 "
+    },
+    {
+      "tag": "",
+      "task": "T-00244-1444",
+      "system": "PS5-79-03 - Electrical Heat Tracing Transformer/Distribution Board 3 (PS5-79-IG-0003)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/30/2026 3:04:03 "
+    },
+    {
+      "tag": "",
+      "task": "T-00035-1687",
+      "system": "PS5-79-11 - Electrical Heat Tracing Transformer/Distribution Board 11 (PS5-79-IG-0011)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/30/2026 3:03:29 "
+    },
+    {
+      "tag": "",
+      "task": "T-00035-1686",
+      "system": "PS5-79-11 - Electrical Heat Tracing Transformer/Distribution Board 11 (PS5-79-IG-0011)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/30/2026 3:03:02 "
+    },
+    {
+      "tag": "",
+      "task": "T-00035-1685",
+      "system": "PS5-79-11 - Electrical Heat Tracing Transformer/Distribution Board 11 (PS5-79-IG-0011)",
+      "loop": "",
+      "disc": "E - Electrical",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/30/2026 3:02:32 "
+    },
+    {
       "tag": "PS5-08-52BT-0131-CS01",
       "task": "T-00608-1068",
       "system": "PS5-08-52a - Process & Security CCTV (Required for SU)",
@@ -16586,96 +16683,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/15/2026 2:36:32 "
-    },
-    {
-      "tag": "PS5-08-85BT-1909-CJ01",
-      "task": "T-00621-3396",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 2:34:59 "
-    },
-    {
-      "tag": "PS5-71-TIT-4103",
-      "task": "T-00067-2161",
-      "system": "PS5-71-04 - CFO Storage Tank",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 2:33:56 "
-    },
-    {
-      "tag": "PS5-71-TIT-4202",
-      "task": "T-00067-2157",
-      "system": "PS5-71-12 - CFO Service Tank",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 2:33:52 "
-    },
-    {
-      "tag": "PS5-71-TIT-4102",
-      "task": "T-00067-2163",
-      "system": "PS5-71-04 - CFO Storage Tank",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 2:31:17 "
-    },
-    {
-      "tag": "PS5-08-85BT-0015-CJ01",
-      "task": "T-00621-3339",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 2:31:01 "
-    },
-    {
-      "tag": "PS5-08-85BT-0013-CJ01",
-      "task": "T-00621-3337",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 2:28:25 "
-    },
-    {
-      "tag": "PS5-08-85BT-0011-CJ01",
-      "task": "T-00621-3335",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 2:26:19 "
-    },
-    {
-      "tag": "PS5-08-85BT-0010-CJ01",
-      "task": "T-00621-3334",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 2:23:47 "
-    },
-    {
-      "tag": "PS5-08-85BT-0007-CJ01",
-      "task": "T-00621-3331",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 2:21:27 "
-    },
-    {
-      "tag": "PS5-08-85BT-0005-CJ01",
-      "task": "T-00621-3329",
-      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
-      "loop": "",
-      "disc": "T - Telecom",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 2:19:47 "
     }
   ]
 }
