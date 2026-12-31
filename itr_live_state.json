@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-31 11:57:42",
+  "updated": "2026-12-31 12:03:23",
   "total_tasks_ps5": 14103,
   "eit_total": 10381,
   "eit_by_discipline": {
@@ -9,18 +9,18 @@
     "E": 4685,
     "T": 1085
   },
-  "closed": 9010,
-  "open": 1371,
-  "today_closed": 0,
+  "closed": 9012,
+  "open": 1369,
+  "today_closed": 2,
   "closed_by_discipline": {
     "I": 4128,
     "E": 4333,
-    "T": 549
+    "T": 551
   },
   "open_by_discipline": {
     "I": 483,
     "E": 352,
-    "T": 536
+    "T": 534
   },
   "daily": [
     {
@@ -230,12 +230,12 @@
       "label": "2026-12-31",
       "E": 0,
       "I": 0,
-      "T": 0,
-      "Total": 0
+      "T": 2,
+      "Total": 2
     }
   ],
-  "closed_this_week": 12,
-  "closed_this_month": 532,
+  "closed_this_week": 14,
+  "closed_this_month": 534,
   "today_milestone": [],
   "today_milestone_total": 0,
   "milestone_summary": [
@@ -1435,9 +1435,9 @@
       "sid": "PS5-08-85a",
       "name": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
       "total": 92,
-      "closed": 88,
-      "open": 4,
-      "pct": 95.7,
+      "closed": 90,
+      "open": 2,
+      "pct": 97.8,
       "status": "IN PROGRESS",
       "by_discipline": {
         "E": 0,
@@ -1447,7 +1447,7 @@
       "closed_by_discipline": {
         "E": 0,
         "I": 0,
-        "T": 88
+        "T": 90
       }
     },
     {
@@ -15482,8 +15482,8 @@
     "T-00621-5358": "Open",
     "T-00621-5359": "Open",
     "T-00621-5360": "Open",
-    "T-00621-5361": "Open",
-    "T-00621-5362": "Open",
+    "T-00621-5361": "Closed",
+    "T-00621-5362": "Closed",
     "T-00028-0594": "Open",
     "T-00238-0869": "Open",
     "T-00028-0595": "Open",
@@ -15597,6 +15597,24 @@
     "T-00240-1408": "Open"
   },
   "recent_closed": [
+    {
+      "tag": "PS5-08-85AP-0004-CA01",
+      "task": "T-00621-5362",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/31/2026 9:00:22 "
+    },
+    {
+      "tag": "PS5-08-85AP-0003-CA01",
+      "task": "T-00621-5361",
+      "system": "PS5-08-85a - Access Control, POB & e-Mustering (Required for SU)",
+      "loop": "",
+      "disc": "T - Telecom",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/31/2026 8:58:48 "
+    },
     {
       "tag": "",
       "task": "T-00244-1687",
@@ -16658,24 +16676,6 @@
       "disc": "T - Telecom",
       "cat": "PCOM - Precommissioning",
       "approved": "12/15/2026 2:38:55 "
-    },
-    {
-      "tag": "",
-      "task": "T-00032-0460",
-      "system": "PS5-61-09 - Outdoor Power Distribution Board - PS5-61-IG-0014",
-      "loop": "",
-      "disc": "E - Electrical",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 2:37:18 "
-    },
-    {
-      "tag": "PS5-71-TIT-4203",
-      "task": "T-00067-2147",
-      "system": "PS5-71-12 - CFO Service Tank",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 2:36:32 "
     }
   ]
 }
