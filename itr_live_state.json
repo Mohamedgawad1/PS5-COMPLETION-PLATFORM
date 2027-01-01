@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2026-12-31 17:11:36",
+  "updated": "2027-01-01 07:34:57",
   "total_tasks_ps5": 14103,
   "eit_total": 10381,
   "eit_by_discipline": {
@@ -11,7 +11,7 @@
   },
   "closed": 9012,
   "open": 1369,
-  "today_closed": 2,
+  "today_closed": 0,
   "closed_by_discipline": {
     "I": 4128,
     "E": 4333,
@@ -23,13 +23,6 @@
     "T": 534
   },
   "daily": [
-    {
-      "label": "2026-12-02",
-      "E": 6,
-      "I": 14,
-      "T": 38,
-      "Total": 58
-    },
     {
       "label": "2026-12-03",
       "E": 21,
@@ -232,10 +225,17 @@
       "I": 0,
       "T": 2,
       "Total": 2
+    },
+    {
+      "label": "2027-01-01",
+      "E": 0,
+      "I": 0,
+      "T": 0,
+      "Total": 0
     }
   ],
   "closed_this_week": 14,
-  "closed_this_month": 534,
+  "closed_this_month": 0,
   "today_milestone": [],
   "today_milestone_total": 0,
   "milestone_summary": [
