@@ -1,7 +1,7 @@
 {
   "source": "Smart Completions (live authenticated pull)",
   "scope": "PS5 / CPP AGI / PCOM (ITR tests) / E&I&T / vTasks_TestsPlanned",
-  "updated": "2027-01-02 11:14:26",
+  "updated": "2027-01-02 11:20:29",
   "total_tasks_ps5": 14103,
   "eit_total": 10381,
   "eit_by_discipline": {
@@ -9,16 +9,16 @@
     "E": 4685,
     "T": 1085
   },
-  "closed": 9014,
-  "open": 1367,
+  "closed": 9015,
+  "open": 1366,
   "today_closed": 0,
   "closed_by_discipline": {
-    "I": 4128,
+    "I": 4129,
     "E": 4333,
     "T": 553
   },
   "open_by_discipline": {
-    "I": 483,
+    "I": 482,
     "E": 352,
     "T": 532
   },
@@ -145,9 +145,9 @@
     {
       "label": "2026-12-21",
       "E": 0,
-      "I": 0,
+      "I": 1,
       "T": 0,
-      "Total": 0
+      "Total": 1
     },
     {
       "label": "2026-12-22",
@@ -341,13 +341,13 @@
       "label": "Milestone H",
       "raw": "PS5 - Milestone H",
       "total": 3264,
-      "closed": 3180,
-      "remaining": 84,
-      "pct": 97.4,
+      "closed": 3181,
+      "remaining": 83,
+      "pct": 97.5,
       "status": {
-        "Closed": 3180,
+        "Closed": 3181,
         "Submitted": 0,
-        "To be completed": 77,
+        "To be completed": 76,
         "Other": 7
       }
     },
@@ -1682,10 +1682,10 @@
       "sid": "PS5-25-07",
       "name": "PS5-25-07 - Export Pipeline Pig Launcher",
       "total": 85,
-      "closed": 84,
-      "open": 1,
-      "pct": 98.8,
-      "status": "IN PROGRESS",
+      "closed": 85,
+      "open": 0,
+      "pct": 100.0,
+      "status": "COMPLETE",
       "by_discipline": {
         "E": 12,
         "I": 73,
@@ -1693,7 +1693,7 @@
       },
       "closed_by_discipline": {
         "E": 12,
-        "I": 72,
+        "I": 73,
         "T": 0
       }
     },
@@ -13180,7 +13180,7 @@
     "T-00067-2930": "Closed",
     "T-00067-2931": "Closed",
     "T-00067-2932": "Closed",
-    "T-00067-2933": "Open",
+    "T-00067-2933": "Closed",
     "T-00067-2934": "Closed",
     "T-00067-2935": "Closed",
     "T-00067-2936": "Closed",
@@ -16003,6 +16003,15 @@
       "approved": "12/22/2026 1:52:50 "
     },
     {
+      "tag": "PS5-23-SPZM-0004A",
+      "task": "T-00067-2933",
+      "system": "PS5-25-07 - Export Pipeline Pig Launcher",
+      "loop": "",
+      "disc": "I - Instrumentation",
+      "cat": "PCOM - Precommissioning",
+      "approved": "12/21/2026 11:00:00"
+    },
+    {
       "tag": "",
       "task": "T-00031-1360",
       "system": "PS5-62-01 - Lighting Control Panel - PS5-62-IE-0001",
@@ -16667,15 +16676,6 @@
       "disc": "I - Instrumentation",
       "cat": "PCOM - Precommissioning",
       "approved": "12/15/2026 3:58:59 "
-    },
-    {
-      "tag": "PS5-50-IE-0001-CC01",
-      "task": "T-00614-1024",
-      "system": "PS5-50-01 - Water Well Submersible Pumps (3100)",
-      "loop": "",
-      "disc": "I - Instrumentation",
-      "cat": "PCOM - Precommissioning",
-      "approved": "12/15/2026 3:57:43 "
     }
   ]
 }
